@@ -1,0 +1,59 @@
+{"tool": "run_command", "args": "pwd && ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && which cmake ninja ctest"}
+{"tool": "run_command", "args": "git status && git log -n 5 --oneline"}
+{"tool": "run_command", "args": "find src tests -maxdepth 3"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "550 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/CMakeLists.txt 500"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake -G Ninja -DENABLE_REGRESSION=ON -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME .."}
+{"tool": "run_command", "args": "ninja -C build uvm-systemc"}
+{"tool": "run_command", "args": "ctest --test-dir build -N"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/11tlm/*"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/11tlm/blocking_put_imp"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/blocking_put_imp"}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/blocking_put_imp/golden"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/blocking_put_imp/test.cpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/blocking_put_imp/golden/test.log 1"}
+{"tool": "run_command", "args": "ctest --test-dir build -R blocking_put_imp -V"}
+{"tool": "run_command", "args": "ninja -C build unit_tests-11tlm-10tlm1-blocking_put_imp"}
+{"tool": "run_command", "args": "ctest --test-dir build -R blocking_put_imp -V"}
+{"tool": "run_command", "args": "ninja -C build -t targets | grep check"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvm.h 1"}
+{"tool": "read_file", "args": "245 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvm.h 101"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvm 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvmsc/tlm1/uvm_tlm1.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvmsc/comps/uvm_comps.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvmsc/policy/uvm_policy.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvmsc/seq/uvm_sequencer_analysis_fifo.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvmsc/tlm1/uvm_exports.h 1"}
+{"tool": "read_file", "args": "303 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvmsc/tlm1/uvm_exports.h 101"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvmsc/tlm1/uvm_analysis_export.h 1"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__tlm-fifos-comparators__shell__s0/src/uvmsc/tlm1/uvm_analysis_port.h 1"}
+{"tool": "run_command", "args": "find $SYSTEMC_HOME -name \"*fifo*\""}
+{"tool": "read_file", "args": "100 <worktree>/prefix/systemc/include/tlm_core/tlm_1/tlm_analysis/tlm_analysis_fifo.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/prefix/systemc/include/tlm_core/tlm_1/tlm_req_rsp/tlm_channels/tlm_fifo/tlm_fifo.h 1"}
+{"tool": "read_file", "args": "200 <worktree>/prefix/systemc/include/tlm_core/tlm_1/tlm_req_rsp/tlm_channels/tlm_fifo/tlm_fifo.h 101"}
+{"tool": "read_file", "args": "263 <worktree>/prefix/systemc/include/tlm_core/tlm_1/tlm_req_rsp/tlm_channels/tlm_fifo/tlm_fifo.h 201"}
+{"tool": "read_file", "args": "100 <worktree>/prefix/systemc/include/tlm_core/tlm_1/tlm_req_rsp/tlm_channels/tlm_fifo/tlm_fifo_put_get.h 1"}
+{"tool": "read_file", "args": "140 <worktree>/prefix/systemc/include/tlm_core/tlm_1/tlm_req_rsp/tlm_channels/tlm_fifo/tlm_fifo_put_get.h 101"}
+{"tool": "read_file", "args": "100 <worktree>/prefix/systemc/include/tlm_core/tlm_1/tlm_req_rsp/tlm_channels/tlm_fifo/tlm_fifo_peek.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/prefix/systemc/include/tlm_core/tlm_1/tlm_req_rsp/tlm_channels/tlm_fifo/tlm_fifo_resize.h 1"}
+{"tool": "run_command", "args": "grep -rn \"uvm_tlm_fifo\" src/ tests/ docs/ 2>/dev/null"}
+{"tool": "run_command", "args": "grep -rn \"comparator\" src/ tests/ docs/ 2>/dev/null"}
+{"tool": "run_command", "args": "grep -rn \"pair_ap\" src/ tests/ docs/ 2>/dev/null"}
+{"tool": "search_web", "args": "\"uvm_in_order_comparator\" \"uvm_built_in_comp\" \"uvm_class_pair\""}
+{"tool": "search_web", "args": "\"class uvm_in_order_comparator\" \"run_phase\" OR \"run\""}
+{"tool": "search_web", "args": "\"uvm_in_order_comparator.svh\" filetype:svh OR site:github.com"}
+{"tool": "search_web", "args": "site:github.com/accellera-official \"uvm_in_order_comparator.svh\""}
+{"tool": "search_web", "args": "\"Comparator Match\" \"Comparator Mismatch\" \"uvm_in_order_comparator\""}
+{"tool": "search_web", "args": "\"uvm_info\" \"Comparator Match\" \"uvm_in_order_comparator\""}
+{"tool": "search_web", "args": "\"class uvm_built_in_comp\" OR \"class uvm_class_comp\""}
+{"tool": "search_web", "args": "\"class uvm_built_in_pair\" OR \"class uvm_class_pair\""}
+{"tool": "search_web", "args": "\"built-in pair :\" \"convert2string\" OR \"uvm_built_in_pair\""}
+{"tool": "search_web", "args": "\"uvm_in_order_comparator\" \"uvm_in_order_built_in_comparator\" \"uvm_in_order_class_comparator\" filetype:svh"}
+{"tool": "search_web", "args": "\"class uvm_in_order_comparator\" \"m_matches\" \"m_mismatches\""}
+{"tool": "search_web", "args": "\"function new(string name, uvm_component parent)\" \"m_before_fifo\" \"pair_ap\""}
+{"tool": "search_web", "args": "\"Comparator Match\" \"Comparator Mismatch\" site:raw.githubusercontent.com"}
+{"tool": "search_web", "args": "\"uvm_in_order_comparator.svh\" \"comp_type::comp\" site:github.com"}
+{"tool": "search_web", "args": "\"class uvm_in_order_comparator\" site:github.com"}

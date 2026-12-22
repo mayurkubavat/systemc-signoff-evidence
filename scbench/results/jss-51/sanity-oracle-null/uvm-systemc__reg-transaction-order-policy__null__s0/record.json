@@ -1,0 +1,87 @@
+{
+  "task": "uvm-systemc:reg-transaction-order-policy",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "uvm-systemc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/40order_policy",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-02regs-40order_policy",
+          "seconds": 8.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__null__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.cpp",
+              "line": 148,
+              "col": 30,
+              "message": "expected class name"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__null__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.cpp",
+              "line": 151,
+              "col": 21,
+              "message": "member initializer 'uvm_reg_transaction_order_policy' does not name a non-static data member or base class"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__null__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.cpp",
+              "line": 160,
+              "col": 26,
+              "message": "expected class name"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__null__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.cpp",
+              "line": 163,
+              "col": 17,
+              "message": "member initializer 'uvm_reg_transaction_order_policy' does not name a non-static data member or base class"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__null__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.cpp",
+              "line": 224,
+              "col": 25,
+              "message": "no member named 'set_transaction_order_policy' in 'uvm::uvm_reg_map'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__null__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.cpp",
+              "line": 225,
+              "col": 57,
+              "message": "no member named 'get_transaction_order_policy' in 'uvm::uvm_reg_map'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__null__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.cpp",
+              "line": 234,
+              "col": 25,
+              "message": "no member named 'set_transaction_order_policy' in 'uvm::uvm_reg_map'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__null__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.cpp",
+              "line": 244,
+              "col": 25,
+              "message": "no member named 'set_transaction_order_policy' in 'uvm::uvm_reg_map'"
+            }
+          ],
+          "error_count": 8,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

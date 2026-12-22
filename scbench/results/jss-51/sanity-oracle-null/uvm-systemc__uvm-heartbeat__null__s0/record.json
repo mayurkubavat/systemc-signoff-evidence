@@ -1,0 +1,111 @@
+{
+  "task": "uvm-systemc:uvm-heartbeat",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "uvm-systemc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/12heartbeat",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-12heartbeat",
+          "seconds": 5.4,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp",
+              "line": 80,
+              "col": 1,
+              "message": "unknown type name 'uvm_heartbeat'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp",
+              "line": 90,
+              "col": 3,
+              "message": "unknown type name 'uvm_heartbeat'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp",
+              "line": 101,
+              "col": 15,
+              "message": "cannot initialize object parameter of type 'uvm::uvm_component' with an expression of type 'test'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp",
+              "line": 105,
+              "col": 61,
+              "message": "cannot initialize a parameter of type 'uvm_component *' with an rvalue of type 'test *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp",
+              "line": 133,
+              "col": 27,
+              "message": "cannot initialize a parameter of type 'uvm_object *' with an rvalue of type 'test *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp",
+              "line": 146,
+              "col": 74,
+              "message": "use of undeclared identifier 'UVM_ALL_ACTIVE'; did you mean 'UVM_ACTIVE'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp",
+              "line": 151,
+              "col": 17,
+              "message": "use of undeclared identifier 'UVM_ANY_ACTIVE'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp",
+              "line": 155,
+              "col": 17,
+              "message": "use of undeclared identifier 'UVM_ONE_ACTIVE'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp",
+              "line": 161,
+              "col": 17,
+              "message": "use of undeclared identifier 'UVM_ALL_ACTIVE'; did you mean 'UVM_ACTIVE'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp",
+              "line": 183,
+              "col": 19,
+              "message": "unknown type name 'uvm_heartbeat'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp",
+              "line": 195,
+              "col": 26,
+              "message": "cannot initialize a parameter of type 'uvm_object *' with an rvalue of type 'test *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-heartbeat__null__s0/src/uvmsc/factory/uvm_component_registry.h",
+              "line": 148,
+              "col": 10,
+              "message": "cannot initialize return object of type 'uvm_component *' with an lvalue of type 'test *'"
+            }
+          ],
+          "error_count": 12,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

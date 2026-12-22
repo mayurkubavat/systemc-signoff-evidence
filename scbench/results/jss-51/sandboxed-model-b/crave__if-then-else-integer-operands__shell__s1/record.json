@@ -1,0 +1,99 @@
+{
+  "task": "crave:if-then-else-integer-operands",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 170,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 2,
+      "manage_task": 8,
+      "read_file": 6,
+      "run_command": 24,
+      "schedule": 8
+    },
+    "tool_calls_total": 48,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 268870,
+      "output_tokens": 8457,
+      "thinking_tokens": 4231,
+      "cache_read_input_tokens": 2744320
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 906.5,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "if_then_else_int_t1",
+          "if_then_else_mixed_branches",
+          "if_then_int_t1"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 44.2,
+          "errors": [
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 543,
+              "col": 32,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 544,
+              "col": 35,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 545,
+              "col": 35,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 553,
+              "col": 76,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 559,
+              "col": 77,
+              "message": "no member named 'sign' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 559,
+              "col": 96,
+              "message": "no member named 'sign' in 'crave::Node'"
+            }
+          ],
+          "error_count": 6,
+          "warning_count": 152,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 18 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

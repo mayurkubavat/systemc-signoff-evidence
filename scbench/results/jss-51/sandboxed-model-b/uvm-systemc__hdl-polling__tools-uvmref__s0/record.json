@@ -1,0 +1,112 @@
+{
+  "task": "uvm-systemc:hdl-polling",
+  "arm": "tools-uvmref",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 208,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 2,
+      "mcp__scbench__build": 3,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 3,
+      "mcp__uvmref__uvm_ref_read": 1,
+      "mcp__uvmref__uvm_ref_search": 1,
+      "read_file": 11,
+      "run_command": 12,
+      "write_file": 5
+    },
+    "tool_calls_total": 39,
+    "num_turns": 59,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 233770,
+      "output_tokens": 15081,
+      "thinking_tokens": 4270,
+      "cache_read_input_tokens": 1810432
+    },
+    "duration_ms": 130346,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 133.2,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/examples/simple/factory/basic",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 8,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__hdl-polling__tools-uvmref__s0/build-grade/tests/Testing/uvm-systemc/examples/simple/factory/basic/test.log"
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/13hdl_polling",
+        "seconds": 0.3,
+        "uvm_counts": null,
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__hdl-polling__tools-uvmref__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/00basic/13hdl_polling/test.log",
+        "golden_diff": [
+          "--- 13hdl_polling/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,62 +1,16 @@",
+          " SystemC Simulation",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test test...",
+          "+UVM_WARNING @ 0 s: reporter [CBUNREG] Callback all cannot be registered with object (*) because callback type uvm::uvm_callback is not registered with object type uvm_object",
+          " the same object for the same path: 1",
+          "+UVM_WARNING @ 0 s: reporter [CBUNREG] Callback only_sig cannot be registered with object top.sig because callback type uvm::uvm_callback is not registered with object type uvm_hdl_polling",
+          " backdoor probe: 1",
+          "-5 ns: all: top.sig is 1 (64 bits)",
+          "-5 ns: only_sig: top.sig is 1 (64 bits)",
+          "-5 ns: changed to 1, ok 1",
+          "-10 ns: all: top.hidden is 101 (32 bits)",
+          "-15 ns: all: top.sig is 2 (64 bits)",
+          "-15 ns: only_sig: top.sig is 2 (64 bits)",
+          "-20 ns: all: top.hidden is 102 (32 bits)",
+          "-25 ns: all: top.sig is 3 (64 bits)",
+          "-25 ns: only_sig: top.sig is 3 (64 bits)",
+          "-30 ns: all: top.hidden is 103 (32 bits)",
+          "-35 ns: all: top.sig is 4 (64 bits)",
+          "-35 ns: only_sig: top.sig is 4 (64 bits)",
+          "-35 ns: the signal is 4",
+          "-35 ns: still 4, no wait",
+          "-40 ns: all: top.hidden is 104 (32 bits)",
+          "-45 ns: all: top.sig is 5 (64 bits)",
+          "-45 ns: only_sig: top.sig is 5 (64 bits)",
+          "-50 ns: all: top.hidden is 105 (32 bits)",
+          "-50 ns: the hidden value is 105 through the backdoor",
+          "-55 ns: all: top.sig is 6 (64 bits)",
+          "-55 ns: only_sig: top.sig is 6 (64 bits)",
+          "-60 ns: all: top.hidden is 106 (32 bits)",
+          "-65 ns: all: top.sig is 7 (64 bits)",
+          "-65 ns: only_sig: top.sig is 7 (64 bits)",
+          "-changes waited for: 4, paths: 1",
+          "-callbacks: all 13, only_sig 7",
+          "-the path can be polled again: 1",
+          "-75 ns: all: top.sig is 8 (64 bits)",
+          "-75 ns: only_sig: top.sig is 8 (64 bits)",
+          "-75 ns: all: top.sig2 is 8 (64 bits)",
+          "-85 ns: all: top.sig is 9 (64 bits)",
+          "... (diff truncated)"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 6 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

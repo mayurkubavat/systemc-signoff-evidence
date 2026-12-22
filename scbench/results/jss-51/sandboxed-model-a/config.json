@@ -1,0 +1,28 @@
+{
+  "first_start": "2026-11-17T18:20:15-08:00",
+  "sandbox": true,
+  "uvm_ref": false,
+  "monitor": {
+    "nudge_turn": 20,
+    "stop_turn": 40
+  },
+  "model": "model-a",
+  "max_turns": 60,
+  "timeout_s": 3600,
+  "arms": [
+    "tools",
+    "tools-monitor"
+  ],
+  "seeds": 1,
+  "only": null,
+  "tasks_sha256": "b9086cc5b0deed49",
+  "runs_planned": 102,
+  "order": "seed-major",
+  "jobs": 3,
+  "guided_sha256": null,
+  "harness_commit": "a4fd409",
+  "last_start": "2026-11-17T18:20:15-08:00",
+  "starts": [
+    "2026-11-17T18:20:15-08:00"
+  ]
+}

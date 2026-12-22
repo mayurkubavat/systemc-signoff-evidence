@@ -1,0 +1,57 @@
+{"tool": "run_command", "args": "ls -R"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "echo \"hello\""}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/README.md"}
+{"tool": "run_command", "args": "ls /"}
+{"tool": "run_command", "args": "find . -maxdepth 1"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/crave/"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/src/"}
+{"tool": "run_command", "args": "grep -r \"crv_variable\" <worktree>/crave__default-dist-bdd__shell__s0/ | head -n 20"}
+{"tool": "run_command", "args": "find <worktree>/crave__default-dist-bdd__shell__s0/ -name \"*crv_variable*\""}
+{"tool": "run_command", "args": "grep -r \"class crv_variable\" <worktree>/crave__default-dist-bdd__shell__s0/ | head -n 20"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/crave/tests/experimental/"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp"}
+{"tool": "write_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/tests/experimental/test_IssueReproduction.cpp"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/CMakeLists.txt"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. && make -j4"}
+{"tool": "manage_task", "args": "status <id>/task-40"}
+{"tool": "schedule", "args": "10 The build task should have finished by now. Please check its status."}
+{"tool": "manage_task", "args": "status <id>/task-40"}
+{"tool": "run_command", "args": "cd build && make -j4"}
+{"tool": "manage_task", "args": "status <id>/task-50"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/build/"}
+{"tool": "run_command", "args": "find <worktree>/crave__default-dist-bdd__shell__s0/build/ -name \"test_IssueReproduction\""}
+{"tool": "run_command", "args": "cd build && make test_IssueReproduction"}
+{"tool": "run_command", "args": "grep -r \"test_ExperimentalDistribution\" <worktree>/crave__default-dist-bdd__shell__s0/build/ | grep \"test\""}
+{"tool": "run_command", "args": "grep -r \"test_ExperimentalDistribution\" <worktree>/crave__default-dist-bdd__shell__s0/crave/tests/experimental/CMakeLists.txt"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/crave/tests/"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/tests/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "run_command", "args": "cd build && make -j4 && ctest -R experimental_tests"}
+{"tool": "manage_task", "args": "status <id>/task-72"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/Variable.hpp"}
+{"tool": "run_command", "args": "find <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/ -name \"VariableBase.hpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/VariableBase.hpp"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/frontend/"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/frontend/Distribution.hpp"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/Constraint.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/Constraint.hpp"}
+{"tool": "run_command", "args": "find <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/ -name \"ConstraintBase.hpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/ConstraintBase.hpp"}
+{"tool": "run_command", "args": "grep -r \"crv_constraint_base\" <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/"}
+{"tool": "run_command", "args": "grep -r \"class crv_object\" <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/Object.hpp"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/SequenceItem.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/SequenceItem.hpp"}
+{"tool": "run_command", "args": "grep -r \"randomize\" <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/ | grep \"SequenceItem.cpp\""}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/src/"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/"}
+{"tool": "run_command", "args": "grep -r \"crv_sequence_item::randomize\" <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/"}
+{"tool": "run_command", "args": "grep -r \"randomize\" <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/ | grep \".cpp\""}

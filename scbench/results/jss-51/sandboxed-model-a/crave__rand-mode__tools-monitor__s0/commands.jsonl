@@ -1,0 +1,40 @@
+{"tool": "run_command", "args": "ls -R <worktree>/crave__rand-mode__tools-monitor__s0"}
+{"tool": "run_command", "args": "ls -R <worktree>/crave__rand-mode__tools-monitor__s0"}
+{"tool": "run_command", "args": "grep -r \"crv_variable\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/ir"}
+{"tool": "run_command", "args": "grep -r \"crv_variable\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/experimental/VariableBase.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/experimental/Object.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/experimental/Variable.hpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave"}
+{"tool": "run_command", "args": "ls <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/experimental"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/experimental/SequenceItem.hpp"}
+{"tool": "run_command", "args": "find <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/ -name \"Generator.cpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/Generator.cpp"}
+{"tool": "run_command", "args": "grep -r \"class Generator\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave"}
+{"tool": "run_command", "args": "ls <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/backend/"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/backend/Generator.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/backend/VariableGenerator.hpp"}
+{"tool": "run_command", "args": "grep -r \"class VariableGenerator\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/"}
+{"tool": "run_command", "args": "find <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/ -name \"VariableGenerator.cpp\""}
+{"tool": "run_command", "args": "ls <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/VariableGeneratorType.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/backend/VariableGeneratorType.hpp"}
+{"tool": "run_command", "args": "ls <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/experimental/"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/experimental/Object.cpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/experimental/"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/experimental/"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/ConstrainedRandom.cpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/ConstraintManager.cpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/ir/ConstraintManager.hpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/frontend/Constraint.hpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/experimental/Constraint.hpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/experimental/ConstraintBase.cpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/experimental/Expression.cpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/experimental/Expression.hpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/experimental/Coverage.hpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/experimental/Array.hpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/experimental/CoverageConstructs.hpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/crave/experimental/SystemC.hpp"}
+{"tool": "run_command", "args": "grep -r \"rand_mode\" <worktree>/crave__rand-mode__tools-monitor__s0/crave/src/lib/experimental/Experimental.cpp"}

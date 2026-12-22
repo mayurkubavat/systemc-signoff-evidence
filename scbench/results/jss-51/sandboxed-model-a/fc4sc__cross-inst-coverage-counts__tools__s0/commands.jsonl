@@ -1,0 +1,20 @@
+{"tool": "run_command", "args": "find . -name \"*.cpp\" -o -name \"*.h\" -o -name \"*.hpp\" | xargs grep -l \"cross\""}
+{"tool": "run_command", "args": "ls -R | grep -v \"\\.git\""}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__cross-inst-coverage-counts__tools__s0"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/README.md"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/include"}
+{"tool": "run_command", "args": "find <worktree>/fc4sc__cross-inst-coverage-counts__tools__s0 -name \"cross.hpp\""}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/includes/fc4sc.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/includes/fc4sc_cross.hpp"}
+{"tool": "run_command", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/build/test/fc4sc/fc4sc_test --help"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "call_mcp_tool", "args": "{'test': 'cross_option.goal'} scbench run_test"}
+{"tool": "run_command", "args": "grep -r \"get_inst_coverage\" <worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/test/fc4sc"}
+{"tool": "run_command", "args": "ls <worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/test/fc4sc"}
+{"tool": "run_command", "args": "ls -R <worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/test/fc4sc"}
+{"tool": "run_command", "args": "ls -1 <worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/test/fc4sc"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/includes/fc4sc_cross.hpp"}
+{"tool": "call_mcp_tool", "args": "{'test': 'cross_option.goal'} scbench run_test"}

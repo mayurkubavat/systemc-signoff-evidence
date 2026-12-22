@@ -1,0 +1,2 @@
+# Review: fix/std-thread-unstarted-teardown (2026-11-16)
+Reviewer: independent reviewer; second independent review pending. Reviewed 487e2a6cd: fix holds (4800 stress runs, TSan no races). MEDIUM: pthreads backend same hang -> fixed 1f4ba25b7 (living_dead_bug 100/100). LOW: started thread at sc_simcontext::reset() still destroys a cv with a waiter (was segfault on all backends) -> documented eb31eb31b. Linux 916/916 + 35/35 on pthreads, std, QuickThreads; Mac std 915/916 (known test10), default 916/916. pthreads round not re-reviewed.

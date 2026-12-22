@@ -1,0 +1,63 @@
+{
+  "task": "crave:array-reductions",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 3,
+      "manage_task": 4,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 6,
+      "run_command": 40,
+      "write_file": 2
+    },
+    "tool_calls_total": 56,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 217460,
+      "output_tokens": 8562,
+      "thinking_tokens": 2197,
+      "cache_read_input_tokens": 1904640
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 303.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "array_bitwise_t1",
+          "array_bool_t1",
+          "array_product_t1",
+          "array_product_t2"
+        ],
+        "seconds": 0.3,
+        "summary": {
+          "passed_pct": 75,
+          "failed": 1,
+          "total": 4
+        },
+        "failed": [
+          "experimental_tests/Ex_Operators_t/array_bool_t1"
+        ],
+        "log_tail": "Running 1 test case...\n\nNew constraint item.arr.element[0].hard_cstr#0 in set 2\nNew constraint item.arr.element[1].hard_cstr#0 in set 2\nNew constraint item.arr.element[2].hard_cstr#0 in set 2\nNew constraint item.hard_cstr#0 in set 2\nNew constraint item.hard_cstr#1 in set 2\nNew constraint item.hard_cstr#2 in set 2\nMerge set 2 with set(s)\nPartition results of set(s)\n 2\n: \n  0 vector constraint(s):\n  1 constraint partition(s):\n    #1: [ item.hard_cstr#2 item.hard_cstr#1 item.hard_cstr#0 item.arr.element[2].hard_cstr#0 item.arr.element[1].hard_cstr#0 item.arr.element[0].hard_cstr#0 ]\nZ3 has been automatically selected\nCreate solver for partition [ item.hard_cstr#2 item.hard_cstr#1 item.hard_cstr#0 item.arr.element[2].hard_cstr#0 item.arr.element[1].hard_cstr#0 item.arr.element[0].hard_cstr#0 ]unknown location:0: \u001b[4;31;49mfatal error: in \"Ex_Operators_t/array_bool_t1\": memory access violation at address: 0x4: invalid permissions\u001b[0;39;49m\n<worktree>/crave__array-reductions__tools__s1/crave/tests/experimental/test_ExperimentalOperators.cpp:682: \u001b[1;36;49mlast checkpoint\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"experimental\"\n\u001b[0;39;49m\n\n\n75% tests passed, 1 tests failed out of 4\n\nTotal Test time (real) =   0.32 sec\n\nThe following tests FAILED:\n\t 78 - experimental_tests/Ex_Operators_t/array_bool_t1 (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 38 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "fail"
+}

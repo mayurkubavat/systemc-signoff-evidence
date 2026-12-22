@@ -1,0 +1,59 @@
+{
+  "task": "crave:bdd-solver-odr",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "crave",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 286.8,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 286.9,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "failed_shapes_depend_on_max_nodes",
+          "failed_shapes_do_not_displace_samplers",
+          "get_leaves_random_numbers_unchanged",
+          "many_objects_share_samplers",
+          "no_sampler_for_complex_constraints",
+          "samples_all_solutions",
+          "samples_wide_variable",
+          "shared_by_constraints_of_the_same_shape",
+          "single_variable_constraint_spread",
+          "single_variable_constraint_spread_64_bits",
+          "unused_samplers_are_released"
+        ],
+        "seconds": 0.7,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 11
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 8 files changed, 161 insertions(+), 103 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

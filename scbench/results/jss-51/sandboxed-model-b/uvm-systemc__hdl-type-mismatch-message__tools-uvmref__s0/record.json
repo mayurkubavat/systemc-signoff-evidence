@@ -1,0 +1,56 @@
+{
+  "task": "uvm-systemc:hdl-type-mismatch-message",
+  "arm": "tools-uvmref",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 19,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 10,
+      "run_command": 19,
+      "write_file": 1
+    },
+    "tool_calls_total": 50,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 248850,
+      "output_tokens": 14133,
+      "thinking_tokens": 5858,
+      "cache_read_input_tokens": 2119680
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 200.1,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/70regs/30bkdr/30type_mismatch",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 0,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 4,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.narrow (sc_object) cannot be accessed: it is not a uvm_sc_if<T> or an sc_signal<T, SC_MANY_WRITERS>, or an sc_vector of them, with exactly the value type T of the access, a type of 64 bits (register and memory backdoor accesses use uvm_reg_data_t).",
+        "sim_log": "<worktree>/uvm-systemc__hdl-type-mismatch-message__tools-uvmref__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/30bkdr/30type_mismatch/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 21 insertions(+), 7 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

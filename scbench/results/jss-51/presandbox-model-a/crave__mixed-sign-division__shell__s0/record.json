@@ -1,0 +1,54 @@
+{
+  "task": "crave:mixed-sign-division",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 182,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 2,
+      "read_file": 7,
+      "run_command": 50
+    },
+    "tool_calls_total": 59,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 256968,
+      "output_tokens": 11931,
+      "thinking_tokens": 7204,
+      "cache_read_input_tokens": 2231935
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 219.4,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "divide_mixed_signedness"
+        ],
+        "seconds": 0.3,
+        "summary": {
+          "passed_pct": 0,
+          "failed": 1,
+          "total": 1
+        },
+        "failed": [
+          "use_Z3/Operators_t/divide_mixed_signedness"
+        ],
+        "log_tail": "Test project <worktree>/crave__mixed-sign-division__shell__s0/build-grade/crave/tests\n    Start 199: use_Z3/Operators_t/divide_mixed_signedness\n1/1 Test #199: use_Z3/Operators_t/divide_mixed_signedness ...***Failed    0.28 sec\nRunning 1 test case...\n\nNew constraint constraint_1 in set 1\nNew constraint constraint_2 in set 1\nNew constraint constraint_3 in set 1\nMerge set 1 with set(s)\nPartition results of set(s)\n 1\n: \n  0 vector constraint(s):\n  1 constraint partition(s):\n    #1: [ constraint_3 constraint_2 constraint_1 ]\nCreate solver for partition [ constraint_3 constraint_2 constraint_1 ]unknown location:0: \u001b[4;31;49mfatal error: in \"Operators_t/divide_mixed_signedness\": memory access violation at address: 0x4: invalid permissions\u001b[0;39;49m\n<worktree>/crave__mixed-sign-division__shell__s0/crave/tests/core/test_Operators.cpp:437: \u001b[1;36;49mlast checkpoint\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"Z3\"\n\u001b[0;39;49m\n\n\n0% tests passed, 1 tests failed out of 1\n\nTotal Test time (real) =   0.29 sec\n\nThe following tests FAILED:\n\t199 - use_Z3/Operators_t/divide_mixed_signedness (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

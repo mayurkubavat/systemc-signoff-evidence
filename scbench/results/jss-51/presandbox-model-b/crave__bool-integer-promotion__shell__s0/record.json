@@ -1,0 +1,182 @@
+{
+  "task": "crave:bool-integer-promotion",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 184,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 2,
+      "manage_task": 3,
+      "read_file": 20,
+      "run_command": 28,
+      "schedule": 2
+    },
+    "tool_calls_total": 55,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 216605,
+      "output_tokens": 11073,
+      "thinking_tokens": 3633,
+      "cache_read_input_tokens": 1542144
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 196.1,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "bool_integer_operands",
+          "bool_integer_promotion_width",
+          "if_then_else_mixed_t1"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 179.6,
+          "errors": [
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/utils/../ir/Context.hpp",
+              "line": 157,
+              "col": 12,
+              "message": "no member named 'isBool' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/utils/../ir/Context.hpp",
+              "line": 158,
+              "col": 51,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/utils/../ir/Context.hpp",
+              "line": 158,
+              "col": 65,
+              "message": "no member named 'sign' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/utils/../ir/Context.hpp",
+              "line": 158,
+              "col": 93,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/utils/../ir/Context.hpp",
+              "line": 158,
+              "col": 107,
+              "message": "no member named 'sign' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 157,
+              "col": 12,
+              "message": "no member named 'isBool' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 51,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 65,
+              "message": "no member named 'sign' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 93,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 107,
+              "message": "no member named 'sign' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 157,
+              "col": 12,
+              "message": "no member named 'isBool' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 51,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 65,
+              "message": "no member named 'sign' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 93,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 107,
+              "message": "no member named 'sign' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 157,
+              "col": 12,
+              "message": "no member named 'isBool' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 51,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 65,
+              "message": "no member named 'sign' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 93,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/../crave/backend/../ir/Context.hpp",
+              "line": 158,
+              "col": 107,
+              "message": "no member named 'sign' in 'crave::Node'"
+            }
+          ],
+          "error_count": 60,
+          "warning_count": 121,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 25 insertions(+), 18 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

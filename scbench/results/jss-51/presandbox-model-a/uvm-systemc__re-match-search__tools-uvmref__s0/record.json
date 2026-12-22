@@ -1,0 +1,40 @@
+{
+  "task": "uvm-systemc:re-match-search",
+  "arm": "tools-uvmref",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 3,
+    "events": 95,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 1,
+      "mcp__scbench__build": 1,
+      "mcp__scbench__list_tests": 1,
+      "mcp__uvmref__uvm_ref_read": 1,
+      "mcp__uvmref__uvm_ref_search": 1,
+      "read_file": 6,
+      "run_command": 16,
+      "write_file": 1
+    },
+    "tool_calls_total": 28,
+    "num_turns": 30,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 107563,
+      "output_tokens": 5897,
+      "thinking_tokens": 3658,
+      "cache_read_input_tokens": 822950
+    },
+    "duration_ms": 65818,
+    "terminal_reason": "error",
+    "status": "rate_limited",
+    "error": "limit: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 110h40m25s. error: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 110h40m25s.\nCLI_ERROR: {\"short_error\":\"RESOURCE_EXHAUSTED (code 429): Individual quota reache",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 68.9,
+    "graded_status": "rate_limited"
+  },
+  "status": "rate_limited",
+  "error": "limit: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 110h40m25s. error: Individual quota reached. Please upgrade your subscription to increase your limits. Resets in 110h40m25s.\nCLI_ERROR: {\"short_error\":\"RESOURCE_EXHAUSTED (code 429): Individual quota reache"
+}

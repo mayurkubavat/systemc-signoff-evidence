@@ -1,0 +1,69 @@
+{
+  "task": "fc4sc:covergroup-options-methods",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 242,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "define_subagent": 2,
+      "manage_subagents": 3,
+      "read_file": 10,
+      "run_command": 27,
+      "schedule": 1,
+      "send_message": 5
+    },
+    "tool_calls_total": 48,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 418282,
+      "output_tokens": 9224,
+      "thinking_tokens": 1054,
+      "cache_read_input_tokens": 3842048
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 611.1,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "cvp_get_coverage.across_instances",
+          "cvp_get_coverage.covergroup_type_coverage_agrees",
+          "cvp_get_coverage.single_instance_equals_inst_coverage",
+          "detect_overlap.silent_by_default",
+          "detect_overlap.warns_for_overlapping_bins",
+          "detect_overlap.warns_when_set_after_sampling",
+          "detect_overlap.warns_when_stopped",
+          "set_inst_name.renames_instance",
+          "set_inst_name.renames_instance_in_scope"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 11.2,
+          "errors": [],
+          "error_count": 0,
+          "warning_count": 226,
+          "linker_errors": [],
+          "log_tail": "      |            ^\n<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_base.hpp:450:20: note: overridden virtual function is here\n  450 |   virtual uint64_t get_weight() = 0;\n      |                    ^\nIn file included from <worktree>/fc4sc__covergroup-options-methods__shell__s0/test/fc4sc/scope_test.cpp:18:\nIn file included from <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc.hpp:56:\n<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_cross.hpp:408:12: warning: 'size' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]\n  408 |   uint64_t size() const\n      |            ^\n<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_base.hpp:453:20: note: overridden virtual function is here\n  453 |   virtual uint64_t size() const = 0;\n      |                    ^\nIn file included from <worktree>/fc4sc__covergroup-options-methods__shell__s0/test/fc4sc/scope_test.cpp:18:\nIn file included from <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc.hpp:56:\n<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_cross.hpp:425:50: warning: 'get_cross_bins' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]\n  425 |   const std::map<std::vector<size_t>, uint64_t>& get_cross_bins() const\n      |                                                  ^\n<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_base.hpp:588:58: note: overridden virtual function is here\n  588 |   virtual const std::map<std::vector<size_t>, uint64_t>& get_cross_bins() const = 0;\n      |                                                          ^\nIn file included from <worktree>/fc4sc__covergroup-options-methods__shell__s0/test/fc4sc/scope_test.cpp:18:\nIn file included from <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc.hpp:56:\n<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_cross.hpp:436:34: warning: 'get_cross_coverpoints' overrides a member function but is not marked 'override' [-Winconsistent-missing-override]\n  436 |   const std::vector<cvp_base *>& get_cross_coverpoints() const\n      |                                  ^\n<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_base.hpp:591:42: note: overridden virtual function is here\n  591 |   virtual const std::vector<cvp_base *>& get_cross_coverpoints() const = 0;\n      |                                          ^\n46 warnings generated.\nninja: build stopped: subcommand failed."
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 95 insertions(+), 32 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

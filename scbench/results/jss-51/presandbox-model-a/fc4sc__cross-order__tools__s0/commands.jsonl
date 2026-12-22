@@ -1,0 +1,30 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_cross.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_coverpoint.hpp"}
+{"tool": "run_command", "args": "cd test && ./fetch-googletest.sh && mkdir build && cd build && cmake .. && make"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "call_mcp_tool", "args": "{'test': 'cvp_get_bin_hit_count_test.basic'} scbench run_test"}
+{"tool": "call_mcp_tool", "args": "{'test': 'dynamic_covergroup.cross_test'} scbench run_test"}
+{"tool": "run_command", "args": "ls -F examples/fir"}
+{"tool": "run_command", "args": "ls -F examples/fir/src"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/examples/fir/src/fir.cpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/examples/fir/src/fir.h"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_covergroup.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_coverpoint.hpp 510"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_master.hpp"}
+{"tool": "run_command", "args": "grep -r \"define COVERPOINT\" ."}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_base.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_base.hpp 165"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_covergroup.hpp 80"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_cross.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_cross.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_bin.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/includes/fc4sc_coverpoint.hpp"}
+{"tool": "call_mcp_tool", "args": "{'test': 'dynamic_covergroup.cross_test'} scbench run_test"}
+{"tool": "call_mcp_tool", "args": "{'test': 'cvp_get_bin_hit_count_test.basic'} scbench run_test"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/examples/fir/coverage_results_gold.xml"}
+{"tool": "run_command", "args": "grep -r \"cross\" test"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__tools__s0/test/fc4sc/dynamic_bin_test.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench run_regression"}

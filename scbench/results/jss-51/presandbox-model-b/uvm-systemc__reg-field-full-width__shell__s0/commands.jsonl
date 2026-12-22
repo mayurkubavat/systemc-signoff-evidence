@@ -1,0 +1,66 @@
+{"tool": "run_command", "args": "rg -n \"greater than field|Specified value\" src/ tests/"}
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && which cmake ninja ctest"}
+{"tool": "run_command", "args": "rg -n \"m_size|get_n_bits|uvm_reg_data_t|1ULL|1 <<|1<<|<< m_size|<< n_bits\" src/uvmsc/reg/"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "200 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/CMakeLists.txt 121"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=<worktree>/prefix/systemc"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=<worktree>/prefix/systemc -DENABLE_REGRESSION=ON"}
+{"tool": "run_command", "args": "cmake --build build"}
+{"tool": "run_command", "args": "ctest --test-dir build -R reg -N"}
+{"tool": "run_command", "args": "ctest --test-dir build -R 70regs --output-on-failure"}
+{"tool": "run_command", "args": "rg -n \"add_custom_target|check\" CMakeLists.txt tests/CMakeLists.txt"}
+{"tool": "run_command", "args": "ninja -C build -t targets | grep 70regs"}
+{"tool": "run_command", "args": "cmake --build build --target unit_tests-70regs-01fields-01reset unit_tests-70regs-01fields-02policy unit_tests-70regs-01fields-04write unit_tests-70regs-01fields-10maxsize unit_tests-70regs-02regs-10maxsize unit_tests-70regs-02regs-20compare_mismatch unit_tests-70regs-05mem-10maxsize unit_tests-70regs-05mem-20mem_access unit_tests-70regs-30bkdr-01hdl unit_tests-70regs-30bkdr-10paths && ctest --test-dir build -R 70regs --output-on-failure"}
+{"tool": "run_command", "args": "rg -n \"uvm_mask_size|uvm_reg_data_t|UVM_REG_DATA_WIDTH\" src/uvmsc/reg/"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_reg_model.cpp 120"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_reg_model.h 1"}
+{"tool": "read_file", "args": "575 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_reg_field.cpp 510"}
+{"tool": "read_file", "args": "940 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_reg_field.cpp 875"}
+{"tool": "read_file", "args": "1545 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_reg_field.cpp 1495"}
+{"tool": "read_file", "args": "310 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_vreg_field.cpp 255"}
+{"tool": "read_file", "args": "630 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_vreg_field.cpp 590"}
+{"tool": "run_command", "args": "rg -n \"std::hex\" src/uvmsc/reg/"}
+{"tool": "run_command", "args": "rg -n \">>|<<\" src/uvmsc/reg/ | rg -v \"str <<|m_str <<|value_s <<|s <<|str1 <<|os <<|strm <<|out <<|cerr <<|cout <<|std::endl|std::hex|std::dec|<< \\\"|<< '|<< std::\""}
+{"tool": "run_command", "args": "python3 -c '\nimport glob, re\nfor path in sorted(glob.glob(\"src/uvmsc/reg/**/*.cpp\", recursive=True) + glob.glob(\"src/uvmsc/reg/**/*.h\", recursive=True)):\n    with open(path) as f:\n        for i, line in enumerate(f, 1):\n            s = line.strip()\n            if s.startswith(\"//\") or s.startswith(\"*\"): continue\n            if \">>\" in s or (\"<<\" in s and not re.match(r\"^(<<|str|m_str|os|out|s|str1|value_s|inf|strm|std::cout|std::cerr)\", s)):\n                if \">>\" in s or not \"<<\" in s or (\"<<\" in s and no\u2026"}
+{"tool": "read_file", "args": "385 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_vreg_field.cpp 310"}
+{"tool": "read_file", "args": "530 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_vreg_field.cpp 490"}
+{"tool": "read_file", "args": "495 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_vreg_field.cpp 429"}
+{"tool": "read_file", "args": "795 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_vreg_field.cpp 729"}
+{"tool": "read_file", "args": "150 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/01fields/10maxsize/test.cpp 1"}
+{"tool": "read_file", "args": "150 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/01fields/04write/test.cpp 1"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_vreg_field.h 60"}
+{"tool": "read_file", "args": "170 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_reg_field.cpp 105"}
+{"tool": "read_file", "args": "730 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_reg_field.cpp 705"}
+{"tool": "read_file", "args": "1400 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_reg_field.cpp 1345"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_reg_field.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_reg_field.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_reg_field.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_vreg_field.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_vreg_field.cpp"}
+{"tool": "run_command", "args": "rg -n \"70regs\" tests/CMakeLists.txt tests/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/70regs/01fields/04write/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/01fields/04write/reg_agent.h 1"}
+{"tool": "run_command", "args": "rg -n \"golden\" cmake/"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/70regs/01fields/10maxsize/golden/ && cat tests/tests/uvm-systemc/unit_tests/70regs/01fields/10maxsize/golden/test.log"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/01fields/11fullwidth/test.cpp"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=<worktree>/prefix/systemc -DENABLE_REGRESSION=ON && cmake --build build --target unit_tests-70regs-01fields-11fullwidth && ./build/tests/unit_tests-70regs-01fields-11fullwidth"}
+{"tool": "read_file", "args": "186 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/CMakeLists.txt 101"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/01fields/11fullwidth/golden/test.log"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=<worktree>/prefix/systemc -DENABLE_REGRESSION=ON && cmake --build build --target uvm-systemc unit_tests-70regs-01fields-11fullwidth && ./build/tests/unit_tests-70regs-01fields-11fullwidth"}
+{"tool": "read_file", "args": "214 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/01fields/04write/reg_agent.h 100"}
+{"tool": "read_file", "args": "260 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_vreg.cpp 210"}
+{"tool": "read_file", "args": "212 <worktree>/uvm-systemc__reg-field-full-width__shell__s0/src/uvmsc/reg/uvm_vreg.cpp 175"}
+{"tool": "run_command", "args": "rg -n \"m_region\" src/uvmsc/reg/uvm_vreg.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/01fields/11fullwidth/test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/01fields/11fullwidth/test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/01fields/11fullwidth/test.cpp"}
+{"tool": "run_command", "args": "cmake --build build --target unit_tests-70regs-01fields-11fullwidth && ./build/tests/unit_tests-70regs-01fields-11fullwidth"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/01fields/11fullwidth/test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/01fields/11fullwidth/test.cpp"}
+{"tool": "run_command", "args": "cmake --build build --target unit_tests-70regs-01fields-11fullwidth && ./build/tests/unit_tests-70regs-01fields-11fullwidth"}
+{"tool": "run_command", "args": "ctest --test-dir build -R 11fullwidth --output-on-failure"}
+{"tool": "run_command", "args": "cp build/tests/Testing/uvm-systemc/unit_tests/70regs/01fields/11fullwidth/test.log.stripped tests/tests/uvm-systemc/unit_tests/70regs/01fields/11fullwidth/golden/test.log && ctest --test-dir build -R 11fullwidth --output-on-failure"}
+{"tool": "run_command", "args": "ctest --test-dir build -R \"70regs/01fields\" --output-on-failure"}
+{"tool": "run_command", "args": "git status && git diff src/"}

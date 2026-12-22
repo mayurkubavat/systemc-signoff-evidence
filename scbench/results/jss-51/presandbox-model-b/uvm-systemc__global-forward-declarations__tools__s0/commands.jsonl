@@ -1,0 +1,32 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "grep -r \"uvm_object\" src | grep \"class\" | head -n 20"}
+{"tool": "run_command", "args": "find src -name \"uvm_event.h\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "run_command", "args": "grep -r \"class uvm_object;\" src | grep -v \"namespace\" | grep -v \"friend\""}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/repro.cpp"}
+{"tool": "run_command", "args": "g++ -Isrc repro.cpp -o repro"}
+{"tool": "run_command", "args": "find / -name \"systemc\" 2>/dev/null | head -n 5"}
+{"tool": "run_command", "args": "g++ -std=c++11 -Isrc -I/usr/local/systemc-3.0.0/include repro.cpp -o repro"}
+{"tool": "run_command", "args": "g++ -std=c++17 -Isrc -I/usr/local/systemc-3.0.0/include repro.cpp -o repro"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/policy/uvm_packer.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_set_before_get_dap.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_set_before_get_dap.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_set_before_get_dap.h"}
+{"tool": "read_file", "args": "45 <worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_set_before_get_dap.h 35"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_get_to_lock_dap.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_get_to_lock_dap.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_simple_lock_dap.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_simple_lock_dap.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "read_file", "args": "40 <worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/base/uvm_event.h 30"}
+{"tool": "run_command", "args": "g++ -std=c++17 -Isrc -I/usr/local/systemc-3.0.0/include repro.cpp -o repro"}
+{"tool": "run_command", "args": "rm repro repro.cpp"}
+{"tool": "run_command", "args": "grep \"uvm_printer\" src/uvmsc/dap/uvm_set_before_get_dap.h"}
+{"tool": "run_command", "args": "grep \"uvm_event_callback\" src/uvmsc/dap/uvm_set_before_get_dap.h"}
+{"tool": "run_command", "args": "grep -r \"class uvm_object;\" src | grep -v \"namespace\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/misc/uvm_status_container.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/phasing/uvm_phase.h"}
+{"tool": "run_command", "args": "grep -r \"class uvm_object;\" src | grep -v \"namespace\""}
+{"tool": "read_file", "args": "40 <worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/misc/uvm_status_container.h 30"}
+{"tool": "run_command", "args": "grep -r \"class uvm_object;\" src | grep -v \"namespace\""}
+{"tool": "read_file", "args": "45 <worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_set_before_get_dap.h 30"}

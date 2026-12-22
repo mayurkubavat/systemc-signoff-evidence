@@ -1,0 +1,2 @@
+# Review: batch B CRAVE (2026-11-16)
+Reviewer: independent reviewer; second independent review pending. feature/randc, feature/sv-signedness (opt-in), fix/mixed-sign-division (new). R1: soft pins randc -> fixed; 16-bit randc 59x slow -> cached feasible values; dist on randc -> throws; SV unary widening documented; Z3 crash on mixed-sign division -> new branch. R2: division wrapped for u/s -> widened by one bit, exhaustive 8-bit match with C++ on Z3 and Cudd. 344/344 + 25/25; default-mode example output unchanged.

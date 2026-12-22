@@ -1,0 +1,190 @@
+{
+  "task": "fc4sc:covergroup-options-methods",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 185,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 18,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 2,
+      "read_file": 17,
+      "run_command": 9,
+      "run_workflow": 5
+    },
+    "tool_calls_total": 52,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 341939,
+      "output_tokens": 24785,
+      "thinking_tokens": 3972,
+      "cache_read_input_tokens": 3854336
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 167.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "cvp_get_coverage.across_instances",
+          "cvp_get_coverage.covergroup_type_coverage_agrees",
+          "cvp_get_coverage.single_instance_equals_inst_coverage",
+          "detect_overlap.silent_by_default",
+          "detect_overlap.warns_for_overlapping_bins",
+          "detect_overlap.warns_when_set_after_sampling",
+          "detect_overlap.warns_when_stopped",
+          "set_inst_name.renames_instance",
+          "set_inst_name.renames_instance_in_scope"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 0.8,
+          "errors": [
+            {
+              "file": "ression.cpp",
+              "line": 38,
+              "col": 20,
+              "message": "field type 'cross<bool, bool>' is an abstract class"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvp_general_expression.cpp",
+              "line": 49,
+              "col": 3,
+              "message": "cannot initialize object parameter of type 'fc4sc::covergroup' with an expression of type 'general_expression_cvg'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvp_general_expression.cpp",
+              "line": 52,
+              "col": 3,
+              "message": "cannot initialize object parameter of type 'fc4sc::covergroup' with an expression of type 'general_expression_cvg'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvp_general_expression.cpp",
+              "line": 54,
+              "col": 23,
+              "message": "no matching member function for call to 'get_inst_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/includes/fc4sc_coverpoint.hpp",
+              "line": 622,
+              "col": 25,
+              "message": "non-virtual member function marked 'override' hides virtual member functions"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp",
+              "line": 45,
+              "col": 17,
+              "message": "cannot initialize object parameter of type 'fc4sc::covergroup' with an expression of type 'cvg_0_weight_test'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp",
+              "line": 67,
+              "col": 17,
+              "message": "no matching member function for call to 'get_inst_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp",
+              "line": 68,
+              "col": 17,
+              "message": "no matching member function for call to 'get_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp",
+              "line": 71,
+              "col": 17,
+              "message": "no matching member function for call to 'get_inst_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp",
+              "line": 76,
+              "col": 17,
+              "message": "no matching member function for call to 'get_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp",
+              "line": 80,
+              "col": 3,
+              "message": "cannot initialize object parameter of type 'const fc4sc::covergroup' with an expression of type 'cvg_0_weight_test'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp",
+              "line": 81,
+              "col": 3,
+              "message": "cannot initialize object parameter of type 'fc4sc::covergroup' with an expression of type 'cvg_0_weight_test'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp",
+              "line": 85,
+              "col": 17,
+              "message": "no matching member function for call to 'get_inst_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp",
+              "line": 86,
+              "col": 17,
+              "message": "no matching member function for call to 'get_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp",
+              "line": 88,
+              "col": 17,
+              "message": "no matching member function for call to 'get_inst_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp",
+              "line": 93,
+              "col": 17,
+              "message": "no matching member function for call to 'get_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/includes/fc4sc_coverpoint.hpp",
+              "line": 622,
+              "col": 25,
+              "message": "non-virtual member function marked 'override' hides virtual member functions"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvp_get_bin_hit_count_test.cpp",
+              "line": 38,
+              "col": 17,
+              "message": "cannot initialize object parameter of type 'fc4sc::covergroup' with an expression of type 'cvp_get_bin_hit_count_test'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/includes/fc4sc_coverpoint.hpp",
+              "line": 622,
+              "col": 25,
+              "message": "non-virtual member function marked 'override' hides virtual member functions"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s1/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 55,
+              "col": 18,
+              "message": "field type 'cross<int, int>' is an abstract class"
+            }
+          ],
+          "error_count": 51,
+          "warning_count": 148,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 190 insertions(+), 44 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

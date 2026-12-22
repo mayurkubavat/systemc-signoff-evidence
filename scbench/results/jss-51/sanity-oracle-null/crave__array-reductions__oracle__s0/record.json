@@ -1,0 +1,52 @@
+{
+  "task": "crave:array-reductions",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "crave",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 85.9,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 86.0,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "array_bitwise_t1",
+          "array_bool_t1",
+          "array_product_t1",
+          "array_product_t2"
+        ],
+        "seconds": 0.3,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 4
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 86 insertions(+)"
+    ]
+  },
+  "status": "pass"
+}

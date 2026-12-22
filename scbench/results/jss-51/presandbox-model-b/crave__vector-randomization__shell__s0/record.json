@@ -1,0 +1,61 @@
+{
+  "task": "crave:vector-randomization",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 212,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 2,
+      "read_file": 30,
+      "run_command": 42
+    },
+    "tool_calls_total": 74,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 380319,
+      "output_tokens": 42760,
+      "thinking_tokens": 36149,
+      "cache_read_input_tokens": 3414910
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 533.3,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "vector_element_spread",
+          "vector_element_spread_64_bits",
+          "vector_index_constraint",
+          "vector_shared_sampler",
+          "vector_size_only",
+          "vector_sorted"
+        ],
+        "seconds": 0.5,
+        "summary": {
+          "passed_pct": 50,
+          "failed": 3,
+          "total": 6
+        },
+        "failed": [
+          "experimental_tests/Vector_Constraint_t/vector_element_spread",
+          "experimental_tests/Vector_Constraint_t/vector_element_spread_64_bits",
+          "experimental_tests/Vector_Constraint_t/vector_size_only"
+        ],
+        "log_tail": "New constraint item.hard_cstr1#0 in set 2\nMerge set 2 with set(s)\nPartition results of set(s)\n 2\n: \n  0 vector constraint(s):\n  1 constraint partition(s):\n    #1: [ item.hard_cstr1#0 item.hard_cstr#0 item.var.hard_cstr#0 ]\nZ3 has been automatically selected\nCreate solver for partition [ item.hard_cstr1#0 item.hard_cstr#0 item.var.hard_cstr#0 ]\nPartition is solvable with 0 soft constraint(s) deactivated:\nGet BDD samplers for constraints involving single variable\n  Skip var #2 due to existing distribution constraints\nCreate coverage solver for partition [ item.hard_cstr1#0 item.hard_cstr#0 item.var.hard_cstr#0 ]\nSolve constraints in partition [ item.hard_cstr1#0 item.hard_cstr#0 item.var.hard_cstr#0 ]\nDone solving partition [ item.hard_cstr1#0 item.hard_cstr#0 item.var.hard_cstr#0 ]<worktree>/crave__vector-randomization__shell__s0/crave/tests/experimental/test_ExperimentalVector_Constraint.cpp:429: \u001b[4;31;49mfatal error: in \"Vector_Constraint_t/vector_size_only\": critical check item.v.size() == item.length has failed [0 != 1]\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"experimental\"\n\u001b[0;39;49m\n\n\n50% tests passed, 3 tests failed out of 6\n\nTotal Test time (real) =   0.51 sec\n\nThe following tests FAILED:\n\t167 - experimental_tests/Vector_Constraint_t/vector_element_spread (Failed)\n\t168 - experimental_tests/Vector_Constraint_t/vector_element_spread_64_bits (Failed)\n\t172 - experimental_tests/Vector_Constraint_t/vector_size_only (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

@@ -1,0 +1,49 @@
+{
+  "task": "uvm-systemc:sequence-randomization",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "uvm-systemc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      }
+    ],
+    "seconds": 8.8,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 8.8,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/30seq/05randomize",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 9,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__sequence-randomization__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/30seq/05randomize/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 8 files changed, 186 insertions(+), 19 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

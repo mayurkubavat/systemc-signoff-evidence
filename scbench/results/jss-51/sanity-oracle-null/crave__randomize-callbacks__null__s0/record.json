@@ -1,0 +1,66 @@
+{
+  "task": "crave:randomize-callbacks",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "crave",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "pre_post_randomize",
+          "pre_post_randomize_with"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 271.4,
+          "errors": [
+            {
+              "file": "<worktree>/crave__randomize-callbacks__null__s0/crave/tests/experimental/test_ExperimentalSequenceItem.cpp",
+              "line": 329,
+              "col": 24,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__randomize-callbacks__null__s0/crave/tests/experimental/test_ExperimentalSequenceItem.cpp",
+              "line": 330,
+              "col": 25,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__randomize-callbacks__null__s0/crave/tests/experimental/test_ExperimentalSequenceItem.cpp",
+              "line": 344,
+              "col": 24,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__randomize-callbacks__null__s0/crave/tests/experimental/test_ExperimentalSequenceItem.cpp",
+              "line": 348,
+              "col": 25,
+              "message": "only virtual member functions can be marked 'override'"
+            }
+          ],
+          "error_count": 4,
+          "warning_count": 155,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

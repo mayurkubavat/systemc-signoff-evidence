@@ -1,0 +1,131 @@
+{
+  "task": "fc4sc:wildcard-bins",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 194,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "define_subagent": 1,
+      "edit_file": 3,
+      "manage_subagents": 1,
+      "manage_task": 14,
+      "read_file": 11,
+      "run_command": 17,
+      "write_file": 2
+    },
+    "tool_calls_total": 49,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 225502,
+      "output_tokens": 11909,
+      "thinking_tokens": 3842,
+      "cache_read_input_tokens": 1972224
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 162.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "wildcard_bin.bad_patterns",
+          "wildcard_bin.bad_sizes",
+          "wildcard_bin.binary_patterns",
+          "wildcard_bin.literal_extension",
+          "wildcard_bin.literal_patterns",
+          "wildcard_bin.sampling",
+          "wildcard_bin.signed_literals",
+          "wildcard_bin.signed_types",
+          "wildcard_bin.values"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 2.8,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__shell__s1/includes/fc4sc_wildcard.hpp",
+              "line": 135,
+              "col": 12,
+              "message": "no viable conversion from returned value of type 'vector<fc4sc::detail::interval_t<int>>' to function return type 'vector<std::pair<int, int>>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__shell__s1/includes/fc4sc_wildcard.hpp",
+              "line": 135,
+              "col": 12,
+              "message": "no viable conversion from returned value of type 'vector<fc4sc::detail::interval_t<unsigned char>>' to function return type 'vector<std::pair<unsigned char, unsigned char>>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__shell__s1/includes/fc4sc_wildcard.hpp",
+              "line": 35,
+              "col": 9,
+              "message": "no matching function for call to 'generate_intervals'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__shell__s1/includes/fc4sc_wildcard.hpp",
+              "line": 135,
+              "col": 12,
+              "message": "no viable conversion from returned value of type 'vector<fc4sc::detail::interval_t<signed char>>' to function return type 'vector<std::pair<signed char, signed char>>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__shell__s1/includes/fc4sc_wildcard.hpp",
+              "line": 35,
+              "col": 9,
+              "message": "no matching function for call to 'generate_intervals'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__shell__s1/includes/fc4sc_wildcard.hpp",
+              "line": 135,
+              "col": 12,
+              "message": "no viable conversion from returned value of type 'vector<fc4sc::detail::interval_t<long long>>' to function return type 'vector<std::pair<long long, long long>>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__shell__s1/includes/fc4sc_wildcard.hpp",
+              "line": 135,
+              "col": 12,
+              "message": "no viable conversion from returned value of type 'vector<fc4sc::detail::interval_t<unsigned int>>' to function return type 'vector<std::pair<unsigned int, unsigned int>>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__shell__s1/includes/fc4sc_wildcard.hpp",
+              "line": 135,
+              "col": 12,
+              "message": "no viable conversion from returned value of type 'vector<fc4sc::detail::interval_t<int>>' to function return type 'vector<std::pair<int, int>>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__shell__s1/includes/fc4sc_wildcard.hpp",
+              "line": 135,
+              "col": 12,
+              "message": "no viable conversion from returned value of type 'vector<fc4sc::detail::interval_t<short>>' to function return type 'vector<std::pair<short, short>>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__shell__s1/includes/fc4sc_wildcard.hpp",
+              "line": 35,
+              "col": 9,
+              "message": "no matching function for call to 'generate_intervals'"
+            }
+          ],
+          "error_count": 10,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 3 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

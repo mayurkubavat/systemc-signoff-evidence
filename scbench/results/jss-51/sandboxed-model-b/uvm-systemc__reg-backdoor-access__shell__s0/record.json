@@ -1,0 +1,32 @@
+{
+  "task": "uvm-systemc:reg-backdoor-access",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 1,
+    "non_json_lines": 0,
+    "tool_calls": {},
+    "tool_calls_total": 0,
+    "num_turns": 0,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 0,
+      "output_tokens": 0,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 0
+    },
+    "duration_ms": 0,
+    "terminal_reason": "error",
+    "status": "error",
+    "error": "agent did not start (no init event, exit 1): error: invalid model selection (--model \"model-b\" --effort \"\"): model model-b is not recognized as a known model or custom model in settings",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 99.6,
+    "sandbox": true,
+    "graded_status": "error"
+  },
+  "status": "error",
+  "error": "agent did not start (no init event, exit 1): error: invalid model selection (--model \"model-b\" --effort \"\"): model model-b is not recognized as a known model or custom model in settings"
+}

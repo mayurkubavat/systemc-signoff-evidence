@@ -1,0 +1,98 @@
+{
+  "task": "uvm-systemc:uvm-sequence-library",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 203,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 11,
+      "manage_task": 1,
+      "read_file": 31,
+      "run_command": 24,
+      "write_file": 3
+    },
+    "tool_calls_total": 70,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 201621,
+      "output_tokens": 47090,
+      "thinking_tokens": 28579,
+      "cache_read_input_tokens": 3988956
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 399.6,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/02sequence_library",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 17,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 1
+        },
+        "first_uvm_problem": "UVM_FATAL <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/src/uvmsc/phasing/uvm_phase.cpp(1539) @ 9200 s: reporter [PH_TIMEOUT] Default timeout of 9200 s hit, indicating a probable testbench issue",
+        "sim_log": "<worktree>/uvm-systemc__uvm-sequence-library__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/30seq/02sequence_library/test.log",
+        "golden_diff": [
+          "--- 02sequence_library/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -3,92 +3,78 @@",
+          " ok: the library has the two sequences which were added by type",
+          " ok: the sequences are in the order in which they were added",
+          " ok: another library type has its own sequences",
+          "-caught SEQLIB/BAD_SEQ_TYPE",
+          "-ok: a sequence is added once, and only a sequence is added",
+          "-caught SEQ_LIB/GET_SEQ",
+          "-ok: there is no sequence beyond the last one",
+          "+FAILED: a sequence is added once, and only a sequence is added",
+          "+FAILED: there is no sequence beyond the last one",
+          " ok: a sequence added to one library is not in the next one",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [SEQLIB/START] Starting sequence library seq_lib in unknown phase: 6 iterations in mode UVM_SEQ_LIB_RANDC",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 60 ns: reporter [SEQLIB/END] Ending sequence library in phase unknown",
+          "-driven: seq_c seq_a seq_b seq_c seq_b seq_a",
+          "-ok: six sequences were executed",
+          "-ok: random cyclic selection runs every sequence twice in six",
+          "-ok: the library counts the sequences it executed",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 60 ns: reporter [SEQLIB/START] Starting sequence library seq_lib in unknown phase: 5 iterations in mode UVM_SEQ_LIB_RAND",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 110 ns: reporter [SEQLIB/END] Ending sequence library in phase unknown",
+          "-driven: seq_b seq_a seq_a seq_b seq_b",
+          "+UVM_INFO @ 0 s: test.sqr@@lib [SEQLIB/START] Starting sequence library seq_lib in UVM_SEQ_LIB_RANDC mode: 6 iterations",
+          "+caught SEQLIB/BAD_SEQ",
+          "+UVM_INFO @ 50 ns: test.sqr@@lib [SEQLIB/END] Ending sequence library seq_lib after 5 iterations",
+          "+driven: seq_a seq_b seq_c seq_c seq_b",
+          "+FAILED: six sequences were executed",
+          "+FAILED: random cyclic selection runs every sequence twice in six",
+          "+FAILED: the library counts the sequences it executed",
+          "+UVM_INFO @ 50 ns: test.sqr@@lib2 [SEQLIB/START] Starting sequence library seq_lib in UVM_SEQ_LIB_RAND mode: 15 iterations",
+          "+UVM_INFO @ 200 ns: test.sqr@@lib2 [SEQLIB/END] Ending sequence library seq_lib after 15 iterations",
+          "+driven: seq_a seq_a seq_b seq_b seq_b seq_a seq_b seq_a seq_b seq_a seq_a seq_b seq_a seq_a seq_b",
+          " ok: the number of sequences is between the minimum and the maximum",
+          " ok: random selection runs the sequences of the library",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 110 ns: reporter [SEQLIB/START] Starting sequence library seq_lib in unknown phase: 5 iterations in mode UVM_SEQ_LIB_USER",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 160 ns: reporter [SEQLIB/END] Ending sequence library in phase unknown",
+          "-driven: seq_a seq_c seq_a seq_c seq_a",
+          "-ok: user selection goes through the sequences in turn by default",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 160 ns: reporter [SEQLIB/START] Starting sequence library seq_lib in unknown phase: 3 iterations in mode UVM_SEQ_LIB_ITEM",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 190 ns: reporter [SEQLIB/END] Ending sequence library in phase unknown",
+          "... (diff truncated)"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 53 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

@@ -1,0 +1,58 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "grep -r \"get_registers\" src/uvmsc | grep \".h\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "python3 -m scbench.list_tests"}
+{"tool": "run_command", "args": "ls /usr/local/bin/scbench || ls /usr/bin/scbench"}
+{"tool": "run_command", "args": "grep -r \"uvm_reg_map\" tests | head -n 20"}
+{"tool": "run_command", "args": "find src/uvmsc/reg -name \"uvm_reg_block.h\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -r \"m_regs =\" src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "run_command", "args": "grep -n \"m_regs\" src/uvmsc/reg/uvm_reg_block.cpp | head -n 20"}
+{"tool": "read_file", "args": "1860 <worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp 1840"}
+{"tool": "run_command", "args": "grep \"class uvm_reg_map\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_regs_info\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_regs_info\" src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "run_command", "args": "grep -n \"class uvm_reg\" src/uvmsc/reg/uvm_reg.h"}
+{"tool": "run_command", "args": "grep \"m_regs =\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep \"m_regs\" src/uvmsc/reg/uvm_reg_block.h | grep \"std::map\""}
+{"tool": "run_command", "args": "grep -n \"m_regsT m_regs;\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_regs_info\" src/uvmsc/reg/uvm_reg_map.h | grep \"m_regs_info_t\""}
+{"tool": "run_command", "args": "grep -n \"m_mems\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_mems_info\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_blks\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_maps\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_submaps\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_vregs\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_submap_rights\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_parent_maps\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_regs_by_offset\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_mems_by_offset\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "find src/uvmsc/reg -name \"uvm_reg_block.cpp\""}
+{"tool": "run_command", "args": "grep -n \"m_regs\\[rg\\] = id++;\" src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "run_command", "args": "grep -n \"m_regs =\" src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "run_command", "args": "grep -n \"m_regsT m_regs;\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_regsT\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_regs_info_t\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_memsT\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_mems_info_t\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_submaps_t\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_mapsT\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_blksT\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_vregsT\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_parent_maps_t\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_submap_rights_t\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_regs_by_offset_t\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_regs_by_offset_wo_t\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "grep -n \"m_mems_by_offset_t\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "sed -i '354c\\   std::vector<std::pair<uvm_reg*, unsigned int>> m_regs;' src/uvmsc/reg/uvm_reg_block.h && sed -i '351,353d' src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "sed -i 's/typedef std::map<uvm_reg\\*, unsigned int> m_regsT;//g' src/uvmsc/reg/uvm_reg_block.h\nsed -i 's/typedef m_regsT::iterator m_regs_itt;//g' src/uvmsc/reg/uvm_reg_block.h\nsed -i 's/typedef m_regsT::const_iterator m_regs_citt;//g' src/uvmsc/reg/uvm_reg_block.h\nsed -i 's/m_regsT m_regs;/std::vector<std::pair<uvm_reg*, unsigned int>> m_regs;/g' src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_regs\" src/uvmsc/reg/uvm_reg_block.h | head -n 10"}
+{"tool": "run_command", "args": "grep -n \"m_regs\" src/uvmsc/reg/uvm_reg_block.cpp | head -n 20"}
+{"tool": "run_command", "args": "grep -n \"typedef .* m_regs_itt;\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_regs_itt\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "grep -n \"m_regs_itt\" src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "run_command", "args": "grep -n \"m_regsT\" src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "head -n 360 src/uvmsc/reg/uvm_reg_block.h | tail -n 20"}
+{"tool": "run_command", "args": "cat <<EOF >> src/uvmsc/reg/uvm_reg_block.h\n\n  typedef std::vector<std::pair<uvm_reg*, unsigned int>>::iterator m_regs_itt;\n  typedef std::vector<std::pair<uvm_reg*, unsigned int>>::const_iterator m_regs_citt;\nEOF\nsed -i '351,353d' src/uvmsc/reg/uvm_reg_block.h\nsed -i '351a\\  typedef std::vector<std::pair<uvm_reg*, unsigned int>>::iterator m_regs_itt;\\n  typedef std::vector<std::pair<uvm_reg*, unsigned int>>::const_iterator m_regs_citt;\\n  std::vector<std::pair<uvm_reg*, unsigned int>> m_regs;' src/uvmsc/reg\u2026"}

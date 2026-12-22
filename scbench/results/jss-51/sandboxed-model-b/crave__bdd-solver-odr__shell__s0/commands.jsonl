@@ -1,0 +1,54 @@
+{"tool": "run_command", "args": "find . -maxdepth 3 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "/bin/ls -F <worktree>/crave__bdd-solver-odr__shell__s0"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__bdd-solver-odr__shell__s0"}
+{"tool": "run_command", "args": "grep -r \"FactoryMetaSMT\" ."}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "grep -r \"CUDD\" ."}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "read_file", "args": "164 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitor.cpp 99"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "run_command", "args": "find . -name ConstrainedRandom.hpp"}
+{"tool": "run_command", "args": "ls -l crave/src/lib/"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "write_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/BddSampler.hpp"}
+{"tool": "run_command", "args": "cd build && cmake .. && make"}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake .. && make"}
+{"tool": "run_command", "args": "cd build && make"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/experimental/"}
+{"tool": "run_command", "args": "grep -r \"BddSampler\" <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/"}
+{"tool": "run_command", "args": "cat <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/BddSampler.hpp"}
+{"tool": "run_command", "args": "ls <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/ir/Node.hpp"}
+{"tool": "run_command", "args": "ls <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/ir/visitor/metaSMTNodeVisitor.hpp"}
+{"tool": "run_command", "args": "ls <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/VariableDefaultSolver.hpp"}
+{"tool": "run_command", "args": "ls <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "ls <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "run_command", "args": "grep -r \"FactorySolver\" <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/ | grep \".cpp\""}
+{"tool": "run_command", "args": "ls <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "cat <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "sed -i 's/static SolverTypes solver_type_;/static SolverTypes solver_type_;/' <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "sed -i 's/static SolverTypes solver_type_;/static SolverTypes solver_type_;/' <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "grep \"static SolverTypes solver_type_;\" <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "grep \"solver_type_\" <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "grep \"metaSMTVisitor\" <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "sed -i 's/static metaSMTVisitor\\* getNewInstance(SolverTypes type = solver_type_);/static metaSMTVisitor* getNewInstance(SolverTypes type = solver_type_);/' <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "sed -i 's/static metaSMTVisitor\\* getNewInstance() { return NULL; }/static metaSMTVisitor* getNewInstance() { return NULL; }/' <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "sed -i 's/static metaSMTVisitor\\* getNewInstance() { return NULL; }/static metaSMTVisitor* getNewInstance() { return NULL; }/' <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "sed -i 's/static metaSMTVisitor\\* getNewInstance() { return NULL; }/static metaSMTVisitor* getNewInstance() { return NULL; }/' <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "grep \"metaSMTVisitor\" <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "sed -i 's/static metaSMTVisitor\\* getNewInstance() { return NULL; }/static metaSMTVisitor* getNewInstance() { return NULL; }/' <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "grep \"metaSMTVisitor\" <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "sed -i 's/static metaSMTVisitor\\* getNewInstance() { return NULL; }/static metaSMTVisitor* getNewInstance() { return NULL; }/' <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "cat <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "cd build && cmake .. && make"}
+{"tool": "run_command", "args": "sed -i 's|/usr/local|${CMAKE_INSTALL_PREFIX}|g' crave/metaSMT/CMakeLists.txt"}
+{"tool": "run_command", "args": "grep -r \"/usr/local\" ."}
+{"tool": "run_command", "args": "cd build && rm -rf * && cmake -DCMAKE_INSTALL_PREFIX=$PWD/install .. && make install"}
+{"tool": "run_command", "args": "find . -name \"*.cmake\" | xargs grep \"gmp-6.2.1.tar.xz\""}
+{"tool": "run_command", "args": "mkdir -p <worktree>/crave__bdd-solver-odr__shell__s0/build/crave/metaSMT/gmp_ext-prefix/src/ && curl -L https://ftp.gnu.org/gnu/gmp/gmp-6.2.1.tar.xz -o <worktree>/crave__bdd-solver-odr__shell__s0/build/crave/metaSMT/gmp_ext-prefix/src/gmp-6.2.1.tar.xz"}
+{"tool": "run_command", "args": "cd build && make install"}
+{"tool": "run_command", "args": "sed -i 's|URL https://gmplib.org/download/gmp/gmp-6.2.1.tar.xz|URL file://<worktree>/crave__bdd-solver-odr__shell__s0/build/crave/metaSMT/gmp_ext-prefix/src/gmp-6.2.1.tar.xz|' crave/metaSMT/cmake/buildGMP.cmake"}
+{"tool": "run_command", "args": "cd build && make install"}

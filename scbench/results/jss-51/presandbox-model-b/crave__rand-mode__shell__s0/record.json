@@ -1,0 +1,81 @@
+{
+  "task": "crave:rand-mode",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 172,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 7,
+      "manage_task": 1,
+      "read_file": 10,
+      "run_command": 13,
+      "schedule": 2,
+      "write_file": 1
+    },
+    "tool_calls_total": 34,
+    "num_turns": 41,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 230760,
+      "output_tokens": 7508,
+      "thinking_tokens": 1542,
+      "cache_read_input_tokens": 1110016
+    },
+    "duration_ms": 182327,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 184.9,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "rand_mode_object",
+          "rand_mode_variable"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 72.0,
+          "errors": [
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 245,
+              "col": 10,
+              "message": "use of undeclared identifier 'rand_mode'; did you mean 'randomize'?"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 245,
+              "col": 10,
+              "message": "use of undeclared identifier 'rand_mode'; did you mean 'randomize'?"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/../src/crave/experimental/Variable.hpp",
+              "line": 245,
+              "col": 10,
+              "message": "use of undeclared identifier 'rand_mode'; did you mean 'randomize'?"
+            }
+          ],
+          "error_count": 3,
+          "warning_count": 155,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 5 files changed, 26 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

@@ -1,0 +1,50 @@
+{
+  "task": "systemc:signal-default-name",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 9,
+      "mcp__scbench__build": 1,
+      "read_file": 14,
+      "run_command": 34,
+      "write_file": 1
+    },
+    "tool_calls_total": 59,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 231355,
+      "output_tokens": 8832,
+      "thinking_tokens": 3649,
+      "cache_read_input_tokens": 1934371
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 135.3,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "systemc/communication/sc_signal/default_name",
+        "seconds": 0.3,
+        "uvm_counts": null,
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/systemc__signal-default-name__tools__s0/build-grade/tests/Testing/systemc/communication/sc_signal/default_name/default_name.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 5 insertions(+), 5 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

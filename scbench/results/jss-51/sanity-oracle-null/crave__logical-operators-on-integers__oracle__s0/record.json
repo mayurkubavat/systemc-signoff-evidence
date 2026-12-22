@@ -1,0 +1,50 @@
+{
+  "task": "crave:logical-operators-on-integers",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "crave",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 66.1,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 66.2,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "logical_int_operands_t1",
+          "logical_not_t3"
+        ],
+        "seconds": 0.3,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 2
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 40 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

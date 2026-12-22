@@ -1,0 +1,47 @@
+{"tool": "run_command", "args": "find . -name \"*tlm_req_rsp_channel*\""}
+{"tool": "run_command", "args": "ls -R | grep \"tlm\""}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "python3 -c \"import os; print(os.listdir('.'))\""}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1 -name \"uvm_tlm_req_rsp_channel.h\""}
+{"tool": "run_command", "args": "grep -r \"class uvm_tlm_req_rsp_channel\" <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/CMakeLists.txt"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h"}
+{"tool": "run_command", "args": "grep -r \"class uvm_analysis_port\" <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_analysis_port.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h"}
+{"tool": "run_command", "args": "mkdir -p <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build && cd <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build && cmake .. && make"}
+{"tool": "run_command", "args": "mkdir -p <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build && cd <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build && cmake .. && make"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/tests -name \"*tlm*\""}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/tests -name \"*tlm*\""}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1"}
+{"tool": "run_command", "args": "grep -r \"uvm_tlm_req_rsp_channel\" <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/tests"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/tests/tests/uvm-systemc/examples/simple/tlm1/bidir/bidir.h"}
+{"tool": "run_command", "args": "cd <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build && make && ctest -V"}
+{"tool": "run_command", "args": "cd <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build && cmake -DENABLE_REGRESSION=ON .. && make && ctest -V"}
+{"tool": "run_command", "args": "cd <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build && ctest -V -R uvm-systemc/unit_tests/11tlm/10tlm1/blocking_put_imp/Release"}
+{"tool": "run_command", "args": "ls -l <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build/tests/"}
+{"tool": "run_command", "args": "cd <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build && cmake -DENABLE_REGRESSION=ON -DBUILD_SHARED_LIBS=OFF .. && make && ctest -V"}
+{"tool": "run_command", "args": "cat <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build/tests/Testing/uvm-systemc/unit_tests/11tlm/10tlm1/blocking_put_imp/test.run-test.log"}
+{"tool": "run_command", "args": "ls -lR <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build/tests/ | grep \"blocking_put_imp\""}
+{"tool": "run_command", "args": "cd <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build && cmake -DENABLE_REGRESSION=ON -DBUILD_SHARED_LIBS=ON .. && make && ctest -V -R blocking_put_imp"}
+{"tool": "run_command", "args": "grep -r \"blocking_put_imp\" <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/blocking_put_imp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/blocking_put_imp/test.cpp"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build -name \"blocking_put_imp\" -type f -perm +111"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build -name \"blocking_put_imp\" -executable -type f"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build -name \"test\" -type f -executable"}
+{"tool": "run_command", "args": "cd <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build && cmake .. && make && ctest --rerun-failed --output-on-failure"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build -name \"blocking_put_imp\" -type f"}
+{"tool": "run_command", "args": "cd <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build && find . -name \"test\" -type f"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1 -name \"test\" -type f | grep \"/tests/tests\""}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/blocking_put_imp -name \"*.cpp\""}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build -name \"*.exe\" -o -name \"blocking_put_imp\""}
+{"tool": "run_command", "args": "ls -l <worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/build/tests/Testing/uvm-systemc/unit_tests/11tlm/10tlm1/blocking_put_imp/blocking_put_imp"}

@@ -1,0 +1,75 @@
+{
+  "task": "uvm-systemc:algorithmic-comparator",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "uvm-systemc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-20fifos-04algorithmic_comparator",
+          "seconds": 7.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 81,
+              "col": 11,
+              "message": "no template named 'uvm_algorithmic_comparator'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 96,
+              "col": 5,
+              "message": "excess elements in scalar initializer"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 97,
+              "col": 5,
+              "message": "cannot initialize a member subobject of type 'comp_type' (aka 'int') with an lvalue of type 'const char[25]'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 102,
+              "col": 27,
+              "message": "member reference base type 'comp_type' (aka 'int') is not a structure or union"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 103,
+              "col": 26,
+              "message": "member reference base type 'comp_type' (aka 'int') is not a structure or union"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 131,
+              "col": 39,
+              "message": "member reference base type 'comp_type' (aka 'int') is not a structure or union"
+            }
+          ],
+          "error_count": 6,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

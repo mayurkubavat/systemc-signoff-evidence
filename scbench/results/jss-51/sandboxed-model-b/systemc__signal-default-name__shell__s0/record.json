@@ -1,0 +1,178 @@
+{
+  "task": "systemc:signal-default-name",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 184,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 3,
+      "read_file": 7,
+      "run_command": 44,
+      "schedule": 1
+    },
+    "tool_calls_total": 55,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 307287,
+      "output_tokens": 13355,
+      "thinking_tokens": 5770,
+      "cache_read_input_tokens": 2105344
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 237.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "systemc/communication/sc_signal/default_name",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "systemc-communication-sc_signal-default_name",
+          "seconds": 1.0,
+          "errors": [
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 158,
+              "col": 72,
+              "message": "unknown type name '_t'"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 159,
+              "col": 5,
+              "message": "expected expression"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 160,
+              "col": 5,
+              "message": "expected member name or ';' after declaration specifiers"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 275,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 275,
+              "col": 37,
+              "message": "declaration of 'POL' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 278,
+              "col": 1,
+              "message": "no template named 'sc_signal_t'; did you mean '::sc_core::sc_signal'?"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 278,
+              "col": 1,
+              "message": "no template named 'sc_signal_t'; did you mean '::sc_core::sc_signal'?"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 278,
+              "col": 21,
+              "message": "nested name specifier 'sc_signal<T, POL>' for declaration does not refer into a class, class template or class template partial specialization"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 289,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 289,
+              "col": 37,
+              "message": "declaration of 'POL' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 292,
+              "col": 1,
+              "message": "no template named 'sc_signal_t'; did you mean '::sc_core::sc_signal'?"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 292,
+              "col": 1,
+              "message": "no template named 'sc_signal_t'; did you mean '::sc_core::sc_signal'?"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 292,
+              "col": 21,
+              "message": "nested name specifier 'sc_signal<T, POL>' for declaration does not refer into a class, class template or class template partial specialization"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 306,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 306,
+              "col": 37,
+              "message": "declaration of 'POL' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 309,
+              "col": 1,
+              "message": "no template named 'sc_signal_t'; did you mean '::sc_core::sc_signal'?"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 309,
+              "col": 1,
+              "message": "no template named 'sc_signal_t'; did you mean '::sc_core::sc_signal'?"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 309,
+              "col": 21,
+              "message": "nested name specifier 'sc_signal<T, POL>' for declaration does not refer into a class, class template or class template partial specialization"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 314,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h",
+              "line": 158,
+              "col": 72,
+              "message": "unknown type name '_t'"
+            }
+          ],
+          "error_count": 76,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 14 insertions(+), 42 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

@@ -1,0 +1,63 @@
+{
+  "task": "crave:bdd-solver-odr",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "crave",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "failed_shapes_depend_on_max_nodes",
+          "failed_shapes_do_not_displace_samplers",
+          "get_leaves_random_numbers_unchanged",
+          "many_objects_share_samplers",
+          "no_sampler_for_complex_constraints",
+          "samples_all_solutions",
+          "samples_wide_variable",
+          "shared_by_constraints_of_the_same_shape",
+          "single_variable_constraint_spread",
+          "single_variable_constraint_spread_64_bits",
+          "unused_samplers_are_released"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 143.2,
+          "errors": [
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__null__s0/crave/tests/core/test_BddSampler.cpp",
+              "line": 30,
+              "col": 10,
+              "message": "'lib/BddSampler.hpp' file not found"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__null__s0/crave/tests/core/test_Distribution.cpp",
+              "line": 30,
+              "col": 10,
+              "message": "'lib/BddSampler.hpp' file not found"
+            }
+          ],
+          "error_count": 2,
+          "warning_count": 153,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

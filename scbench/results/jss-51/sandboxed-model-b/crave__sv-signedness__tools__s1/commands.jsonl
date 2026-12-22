@@ -1,0 +1,47 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__sv-signedness__tools__s1"}
+{"tool": "run_command", "args": "whoami"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/CraveSettings.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/utils/CraveSettings.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/ConstrainedRandomInit.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ConstrainedRandom.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/ConstrainedRandom.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/utils/CraveSettings.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/CraveSettings.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ConstrainedRandom.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ConstrainedRandom.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/ConstrainedRandom.cpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/ConstrainedRandomInit.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "read_file", "args": "190 <worktree>/crave__sv-signedness__tools__s1/crave/src/lib/FixWidthVisitor.cpp 175"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ir/UserExpression.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ir/Node.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/Evaluator.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/Generator.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/ConstraintPartitioner.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/backend/Generator.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ir/ConstraintManager.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ir/ConstraintManager.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "write_file", "args": "<worktree>/crave__sv-signedness__tools__s1/crave/src/crave/ir/ConstraintManager.hpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "call_mcp_tool", "args": "{'test': 'basic_test'} scbench run_test"}
+{"tool": "call_mcp_tool", "args": "{} scbench run_regression"}

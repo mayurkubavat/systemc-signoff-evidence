@@ -1,0 +1,93 @@
+{
+  "task": "uvm-systemc:cmdline-config-bitstream",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 172,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 4,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 2,
+      "mcp__scbench__run_test": 2,
+      "read_file": 8,
+      "run_command": 23,
+      "write_file": 1
+    },
+    "tool_calls_total": 42,
+    "num_turns": 47,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 162777,
+      "output_tokens": 9561,
+      "thinking_tokens": 4679,
+      "cache_read_input_tokens": 1771389
+    },
+    "duration_ms": 96693,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 99.1,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/05cmdline/06config_bitstream",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 7,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 6,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR @ 0 s: reporter [UVM_CMDLINE_PROC] Invalid +uvm_set_config command\"test,bad,18446744073709551615\" : value \"18446744073709551615\" is not an integral value.",
+        "sim_log": "<worktree>/uvm-systemc__cmdline-config-bitstream__tools__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/05cmdline/06config_bitstream/test.log",
+        "golden_diff": [
+          "--- 06config_bitstream/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,12 +1,12 @@",
+          " SystemC Simulation",
+          " UVM_INFO @ 0 s: reporter [UVM_CMDLINE_PROC] Applying config setting from the command line: +uvm_set_config_int=test,number,1_000",
+          "-UVM_ERROR @ 0 s: reporter [UVM_CMDLINE_PROC] Invalid +uvm_set_config command\"test,bad,-_1\" : value \"-_1\" is not an integral value.",
+          "+UVM_INFO @ 0 s: reporter [UVM_CMDLINE_PROC] Applying config setting from the command line: +uvm_set_config_int=test,bad,-_1",
+          " UVM_ERROR @ 0 s: reporter [UVM_CMDLINE_PROC] Invalid +uvm_set_config command\"test,bad,18446744073709551615\" : value \"18446744073709551615\" is not an integral value.",
+          " UVM_INFO @ 0 s: reporter [UVM_CMDLINE_PROC] Applying config setting from the command line: +uvm_set_config_bitstream=test,mask,'hFFFF_FFFF",
+          " UVM_INFO @ 0 s: reporter [UVM_CMDLINE_PROC] Applying config setting from the command line: +uvm_set_config_bitstream=test,wide,0x123456789abcdef0",
+          " UVM_INFO @ 0 s: reporter [UVM_CMDLINE_PROC] Applying config setting from the command line: +uvm_set_config_bitstream=*,count,12",
+          " UVM_INFO @ 0 s: reporter [UVM_CMDLINE_PROC] Applying config setting from the command line: +uvm_set_config_bitstream=test,flags,'b1010",
+          "-UVM_INFO @ 0 s: reporter [UVM_CMDLINE_PROC] Applying config setting from the command line: +uvm_set_config_bitstream=test,all_ones,18446744073709551615",
+          "+UVM_ERROR @ 0 s: reporter [UVM_CMDLINE_PROC] Invalid +uvm_set_config command\"test,all_ones,18446744073709551615\" : value \"18446744073709551615\" is not an integral value.",
+          " UVM_ERROR @ 0 s: reporter [UVM_CMDLINE_PROC] Invalid +uvm_set_config command\"test,bad,_1\" : value \"_1\" is not an integral value.",
+          " UVM_ERROR @ 0 s: reporter [UVM_CMDLINE_PROC] Invalid +uvm_set_config command\"test,bad,many\" : value \"many\" is not an integral value.",
+          " UVM_ERROR @ 0 s: reporter [UVM_CMDLINE_PROC] Invalid +uvm_set_config command\"test,bad\" missing value: component is \"test\"  field is \"bad\"",
+          "@@ -20,12 +20,12 @@",
+          " count not found as int",
+          " flags as uvm_bitstream_t = 0xa",
+          " flags not found as int",
+          "-all_ones as uvm_bitstream_t = 0xffffffffffffffff",
+          "+all_ones not found as uvm_bitstream_t",
+          " all_ones not found as int",
+          " number as uvm_bitstream_t = 0x3e8",
+          " number as int = 1000",
+          "-bad not found as uvm_bitstream_t",
+          "-bad not found as int",
+          "+bad as uvm_bitstream_t = 0xffffffffffffffff",
+          "+bad as int = -1",
+          " ** UVM TEST PASSED **",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [UVM/REPORT/SERVER]",
+          " --- UVM Report Summary ---"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 40 insertions(+), 4 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

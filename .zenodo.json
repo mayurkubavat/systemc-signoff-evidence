@@ -1,6 +1,6 @@
 {
   "upload_type": "dataset",
-  "title": "systemc-signoff-evidence: review reports, measurement scripts and data for Proof Before Push",
+  "title": "systemc-signoff-evidence: sign-off audit reports, 51-task SCBench benchmark, sandboxed evaluation runner, and agent maintenance records across open SystemC verification libraries",
   "creators": [
     {
       "name": "Kubavat, Mayur",
@@ -8,15 +8,18 @@
       "affiliation": "Independent Researcher"
     }
   ],
-  "description": "Independent review reports, measurement scripts and data behind the report Proof Before Push, which applies a sign-off checklist (fail-then-pass test, baseline regression, clean build, independent review) to 58 change branches in four open SystemC verification libraries: SystemC, UVM-SystemC, CRAVE and FC4SC. Includes a manifest pinning each measured branch to its commit and instructions to reproduce Table 1. This release also contains SCBench: 15 maintenance tasks graded by hidden regression tests, the scbench-mcp verification tool server, the harness, and scrubbed results of a pilot with coding agents, with models labelled Model A, B and C. Version 1.2.0 isolates each agent workspace from the repository history (a first harness version let one model reach the reference changes; the audit and the affected runs are included), and reports that model's rerun.",
+  "description": "Sign-off audit evidence, verification scripts, benchmark tasks, sandboxed evaluation runner, and scrubbed per-run records across four open Accellera SystemC verification libraries: SystemC (IEEE 1666-2023), UVM-SystemC, CRAVE, and FC4SC. Version 2.0.0 expands the v1.2.0 archive (58 branches, 30 review topics, and the 15-task SCBench pilot) to a pinned 97-branch snapshot (44 review topics, 50 severity-coded high/medium findings, and macOS/Linux full-regression summaries) and a frozen 51-task benchmark scored by 147 hidden graded tests (including 11 CRAVE constrained-random tasks replayed onto a portable host build base and 9 FC4SC functional-coverage tasks), together with the macOS sandbox-exec filesystem isolation profile, read-only UVM reference MCP server (uvmref), turn-based progress monitor, 102 scripted oracle/null sanity runs, 169 pre-sandbox runs (164 graded) retained for leak-audit disclosure, and 336 sandboxed agent runs (315 graded) with neutral model labels (Model A, B, and C).",
   "license": "Apache-2.0",
   "keywords": [
     "SystemC",
     "UVM-SystemC",
-    "verification",
+    "CRAVE",
+    "FC4SC",
+    "design verification",
     "sign-off",
-    "regression"
+    "benchmark",
+    "Model Context Protocol"
   ],
   "access_right": "open",
-  "version": "1.2.0"
+  "version": "2.0.0"
 }

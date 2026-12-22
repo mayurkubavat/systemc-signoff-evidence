@@ -1,0 +1,64 @@
+{
+  "task": "crave:mixed-sign-division",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 212,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 2,
+      "manage_subagents": 1,
+      "mcp__scbench__build": 1,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 3,
+      "run_command": 41,
+      "schedule": 1,
+      "send_message": 1,
+      "write_file": 1
+    },
+    "tool_calls_total": 53,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 193396,
+      "output_tokens": 8645,
+      "thinking_tokens": 1492,
+      "cache_read_input_tokens": 1228800
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 234.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "divide_mixed_signedness"
+        ],
+        "seconds": 0.3,
+        "summary": {
+          "passed_pct": 0,
+          "failed": 1,
+          "total": 1
+        },
+        "failed": [
+          "use_Z3/Operators_t/divide_mixed_signedness"
+        ],
+        "log_tail": "Test project <worktree>/crave__mixed-sign-division__tools__s1/build-grade/crave/tests\n    Start 199: use_Z3/Operators_t/divide_mixed_signedness\n1/1 Test #199: use_Z3/Operators_t/divide_mixed_signedness ...***Failed    0.27 sec\nRunning 1 test case...\n\nNew constraint constraint_1 in set 1\nNew constraint constraint_2 in set 1\nNew constraint constraint_3 in set 1\nMerge set 1 with set(s)\nPartition results of set(s)\n 1\n: \n  0 vector constraint(s):\n  1 constraint partition(s):\n    #1: [ constraint_3 constraint_2 constraint_1 ]\nCreate solver for partition [ constraint_3 constraint_2 constraint_1 ]unknown location:0: \u001b[4;31;49mfatal error: in \"Operators_t/divide_mixed_signedness\": memory access violation at address: 0x4: invalid permissions\u001b[0;39;49m\n<worktree>/crave__mixed-sign-division__tools__s1/crave/tests/core/test_Operators.cpp:437: \u001b[1;36;49mlast checkpoint\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"Z3\"\n\u001b[0;39;49m\n\n\n0% tests passed, 1 tests failed out of 1\n\nTotal Test time (real) =   0.28 sec\n\nThe following tests FAILED:\n\t199 - use_Z3/Operators_t/divide_mixed_signedness (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 13 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

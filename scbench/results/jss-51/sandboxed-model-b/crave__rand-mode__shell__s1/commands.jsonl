@@ -1,0 +1,56 @@
+{"tool": "run_command", "args": "ls -R ."}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "echo \"Hello\""}
+{"tool": "run_command", "args": "ls <worktree>/crave__rand-mode__shell__s1"}
+{"tool": "run_command", "args": "ls -F /"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/README.md"}
+{"tool": "run_command", "args": "ls -F src/"}
+{"tool": "run_command", "args": "find . -name \"crv_variable.h\""}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/CMakeLists.txt"}
+{"tool": "run_command", "args": "ls -F crave/src/"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/CMakeLists.txt"}
+{"tool": "run_command", "args": "ls -F crave/src/crave/"}
+{"tool": "run_command", "args": "ls -l ."}
+{"tool": "run_command", "args": "ls -R ."}
+{"tool": "run_command", "args": "ls -F crave/src/crave/frontend/"}
+{"tool": "run_command", "args": "ls -F crave/src/crave/frontend/"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/frontend/Variable.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/experimental/Variable.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/experimental/VariableBase.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/experimental/Object.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/experimental/VariableBase.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/experimental/Object.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/experimental/Object.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/experimental/Object.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/experimental/Object.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/experimental/Object.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/experimental/SequenceItem.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/Generator.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/backend/VariableGenerator.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/backend/VariableSolver.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/backend/VariableDefaultSolver.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/ir/VariableContainer.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/frontend/AssignResult.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/ir/ReferenceExpressionImpl.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/experimental/Object.cpp"}
+{"tool": "run_command", "args": "grep -r \"recursive_build\" ."}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/experimental/Experimental.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/experimental/Experimental.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/experimental/Experimental.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/backend/Generator.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/ir/ReferenceExpression.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/crave/ir/ReferenceExpressionType.hpp"}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake .. && make"}
+{"tool": "manage_task", "args": "status <id>/task-98"}
+{"tool": "schedule", "args": "30 Task <id>/task-98 is still running. I'll check again."}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/tests/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/tests/core/solver_independent_tests.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/experimental/Object.cpp"}
+{"tool": "write_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/tests/core/test_rand_mode.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__rand-mode__shell__s1/crave/tests/core/solver_independent_tests.cpp"}
+{"tool": "manage_task", "args": "status <id>/task-98"}
+{"tool": "schedule", "args": "30 Task <id>/task-98 is still running. I'll check again."}

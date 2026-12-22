@@ -1,0 +1,113 @@
+{
+  "task": "uvm-systemc:uvm-barrier",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 11,
+      "mcp__scbench__build": 6,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 18,
+      "run_command": 13,
+      "write_file": 3
+    },
+    "tool_calls_total": 53,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 191956,
+      "output_tokens": 9380,
+      "thinking_tokens": 2851,
+      "cache_read_input_tokens": 1893135
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 107.9,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/examples/simple/factory/basic",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 8,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__uvm-barrier__tools__s0/build-grade/tests/Testing/uvm-systemc/examples/simple/factory/basic/test.log"
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/11barrier",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__uvm-barrier__tools__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/00basic/11barrier/test.log",
+        "golden_diff": [
+          "--- 11barrier/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -5,32 +5,34 @@",
+          "   passed at 30 ns a1",
+          "   passed at 30 ns a2",
+          "   passed at 30 ns a3",
+          "-50 ns: after the third: 0 waiting, threshold 3",
+          "-60 ns: one more arrived: 1 waiting, threshold 3",
+          "-  passed at 60 ns b1",
+          "-70 ns: threshold lowered: 0 waiting, threshold 1",
+          "-80 ns: after cancel: 1 waiting, threshold 4",
+          "-  passed at 80 ns c1",
+          "-  passed at 80 ns c2",
+          "+50 ns: after the third: 3 waiting, threshold 3",
+          "+  passed at 50 ns b1",
+          "+60 ns: one more arrived: 3 waiting, threshold 3",
+          "+70 ns: threshold lowered: 3 waiting, threshold 1",
+          "+  passed at 70 ns c1",
+          "+  passed at 70 ns c2",
+          "+80 ns: after cancel: 2 waiting, threshold 4",
+          " 90 ns: after reset: 0 waiting, threshold 4",
+          " 95 ns: after reset without wakeup: 0 waiting, threshold 3",
+          " 100 ns: two new ones: 2 waiting, threshold 3",
+          "+  passed at 100 ns e1",
+          "+  passed at 100 ns e2",
+          "   passed at 100 ns e3",
+          "   passed at 100 ns e4",
+          "   passed at 100 ns e5",
+          "-105 ns: the third new one: 0 waiting, threshold 3",
+          "-  passed at 110 ns d1",
+          "+105 ns: the third new one: 3 waiting, threshold 3",
+          "+  passed at 105 ns d1",
+          "   passed at 110 ns d2",
+          "   passed at 115 ns d3",
+          "-125 ns: barrier stays open: 0 waiting, threshold 2",
+          "+125 ns: barrier stays open: 3 waiting, threshold 2",
+          " -----------------------------------------------------",
+          " Name            Type         Size  Value",
+          " -----------------------------------------------------",
+          " sync            uvm_barrier  -     @<removed by verify-uvm.pl>",
+          "... (diff truncated)"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 4 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

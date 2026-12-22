@@ -1,0 +1,79 @@
+{"tool": "run_command", "args": "git status && ls -la"}
+{"tool": "run_command", "args": "rg -n \"get_registers|get_memories|get_blocks\" src/"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && which cmake ninja ctest"}
+{"tool": "run_command", "args": "ls -la src/uvmsc/reg/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake -G Ninja -B build -DCMAKE_PREFIX_PATH=\"$SYSTEMC_HOME\" -DBUILD_TESTING=ON"}
+{"tool": "run_command", "args": "cmake -G Ninja -B build -DCMAKE_PREFIX_PATH=\"$SYSTEMC_HOME\" -DENABLE_REGRESSION=ON"}
+{"tool": "run_command", "args": "ninja -C build"}
+{"tool": "run_command", "args": "ctest --test-dir build -N | grep -i reg"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure -R reg"}
+{"tool": "run_command", "args": "ninja -C build -t targets all | grep -E \"check|test|examples\" | head -n 30"}
+{"tool": "run_command", "args": "ninja -C build -t targets all | grep -i reg | head -n 30"}
+{"tool": "read_file", "args": "80 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "ninja -C build all-tests"}
+{"tool": "run_command", "args": "rg -n \"std::map\" src/uvmsc/reg/"}
+{"tool": "read_file", "args": "405 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.h 335"}
+{"tool": "read_file", "args": "340 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_map.h 280"}
+{"tool": "read_file", "args": "470 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg.h 420"}
+{"tool": "read_file", "args": "405 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_mem.h 370"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure -R reg"}
+{"tool": "run_command", "args": "rg -n \"m_roots|m_blks|m_regs|m_vregs|m_mems|m_maps\" src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "read_file", "args": "1965 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp 1815"}
+{"tool": "run_command", "args": "rg -n \"m_parent_maps|m_submaps|m_submap_rights|m_regs_info|m_mems_info|m_regs_by_offset|m_mems_by_offset\" src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "run_command", "args": "rg -n \"m_maps|m_vregs\" src/uvmsc/reg/uvm_reg.cpp src/uvmsc/reg/uvm_mem.cpp src/uvmsc/reg/uvm_vreg.cpp"}
+{"tool": "read_file", "args": "2395 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp 2280"}
+{"tool": "read_file", "args": "645 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp 455"}
+{"tool": "read_file", "args": "785 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp 660"}
+{"tool": "run_command", "args": "rg -n \"do_print|convert2string\" src/uvmsc/reg/"}
+{"tool": "read_file", "args": "3160 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg.cpp 3100"}
+{"tool": "read_file", "args": "2320 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_mem.cpp 2260"}
+{"tool": "read_file", "args": "2118 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp 2008"}
+{"tool": "run_command", "args": "rg -n \"inst_id|inst_count\" src/uvmsc/base/uvm_object.h src/uvmsc/base/uvm_object.cpp"}
+{"tool": "run_command", "args": "rg -n \"public:|protected:|private:\" src/uvmsc/reg/uvm_reg_block.h src/uvmsc/reg/uvm_reg_map.h src/uvmsc/reg/uvm_reg.h src/uvmsc/reg/uvm_mem.h"}
+{"tool": "run_command", "args": "rg -n \"m_blksT|m_regsT|m_memsT|m_mapsT|m_vregsT|m_rootsT|m_submaps_t|m_regs_info_t|m_mems_info_t|m_parent_maps_t|m_maps_t|m_vregs_t\" src/ tests/"}
+{"tool": "run_command", "args": "rg -n \"\\bid\\b\" src/uvmsc/reg/uvm_reg_block.cpp src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "run_command", "args": "rg -n \"m_inst_id\" src/uvmsc/base/uvm_object.cpp"}
+{"tool": "run_command", "args": "rg -n \"get_inst_id\" src/"}
+{"tool": "run_command", "args": "rg -n \"~uvm_reg|~uvm_mem|~uvm_vreg\" src/uvmsc/reg/"}
+{"tool": "read_file", "args": "1810 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp 1770"}
+{"tool": "read_file", "args": "1570 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp 1535"}
+{"tool": "run_command", "args": "rg -n \"m_update_thread\" src/uvmsc/reg/"}
+{"tool": "run_command", "args": "rg -n \"m_pending\" src/uvmsc/reg/"}
+{"tool": "run_command", "args": "rg -n \"m_submap_rights\" src/uvmsc/reg/"}
+{"tool": "run_command", "args": "rg -n \"std::set|std::unordered\" src/uvmsc/reg/"}
+{"tool": "read_file", "args": "395 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp 280"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_model.h 1"}
+{"tool": "run_command", "args": "rg -n \"class (uvm_reg_block|uvm_reg_map|uvm_reg|uvm_mem|uvm_vreg)\\b\" src/uvmsc/reg/"}
+{"tool": "read_file", "args": "260 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/base/uvm_object.h 215"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/base/uvm_object.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_mem.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_mem.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_predictor.h"}
+{"tool": "run_command", "args": "ninja -C build all-tests"}
+{"tool": "manage_task", "args": "status <id>/task-100"}
+{"tool": "manage_task", "args": "kill <id>/task-100"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/base/uvm_object.h"}
+{"tool": "run_command", "args": "ninja -C build uvm-systemc"}
+{"tool": "run_command", "args": "ninja -C build all-tests"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/70regs/"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/70regs/02regs/"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/70regs/02regs/10maxsize/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/10maxsize/test.cpp 1"}
+{"tool": "manage_task", "args": "list"}
+{"tool": "read_file", "args": "186 <worktree>/uvm-systemc__reg-deterministic-order__shell__s0/tests/CMakeLists.txt 100"}
+{"tool": "manage_task", "args": "list"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order/test.cpp"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order/golden/test.log"}
+{"tool": "run_command", "args": "cmake -B build && ninja -C build unit_tests-70regs-02regs-30creation_order"}
+{"tool": "manage_task", "args": "list"}
+{"tool": "run_command", "args": "rg -n \"add_map\\(\" src/uvmsc/reg/"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order/test.cpp"}
+{"tool": "run_command", "args": "ninja -C build unit_tests-70regs-02regs-30creation_order && ./build/tests/unit_tests-70regs-02regs-30creation_order"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order/test.cpp"}
+{"tool": "run_command", "args": "ninja -C build unit_tests-70regs-02regs-30creation_order && ./build/tests/unit_tests-70regs-02regs-30creation_order"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure -R 30creation_order"}

@@ -1,0 +1,321 @@
+{
+  "_about": "Addendum to audit_findings.json for the Access snapshot (manifests/access-2026-11-16.json). Hand-coded 2026-11-16 from oss-workbench/<project>/.audit/<topic>/review.md, same rules as audit_findings.json (high and medium findings only; fixed / documented / partly). Extra field second_review: done = the required independent second review is recorded; owed = the report says it is still owed. Reviewer identities are not recorded here. Topics batch-a/batch-b added 2026-11-16 for manifest access-2026-11-16b; batch-b findings without a severity in the report are not coded.",
+  "topics": [
+    {
+      "project": "systemc",
+      "topic": "unstarted-teardown",
+      "branches": [
+        "fix/std-thread-unstarted-teardown"
+      ],
+      "fail_then_pass": "no",
+      "baseline": true,
+      "rounds": 1,
+      "second_review": "owed"
+    },
+    {
+      "project": "systemc",
+      "topic": "upstream-fixes",
+      "branches": [
+        "fix/cmake-build-tree-targets",
+        "fix/std-thread-stack-size-test"
+      ],
+      "fail_then_pass": "yes",
+      "baseline": true,
+      "rounds": 1,
+      "second_review": "owed"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "parity-batch-3",
+      "branches": [
+        "fix/sequencer-rsp-export",
+        "feature/push-driver-sequencer",
+        "feature/hdl-polling",
+        "feature/reg-transaction-order-policy",
+        "feature/transaction-recording"
+      ],
+      "fail_then_pass": "repro-only",
+      "baseline": true,
+      "rounds": 2,
+      "second_review": "done"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "reg-map-clone",
+      "branches": [
+        "fix/reg-map-clone"
+      ],
+      "fail_then_pass": "yes",
+      "baseline": true,
+      "rounds": 1,
+      "second_review": "owed"
+    },
+    {
+      "project": "crave",
+      "topic": "if-then-else",
+      "branches": [
+        "fix/if-then-else-integer-operands"
+      ],
+      "fail_then_pass": "no",
+      "baseline": true,
+      "rounds": 1,
+      "second_review": "owed"
+    },
+    {
+      "project": "crave",
+      "topic": "upstream-fixes",
+      "branches": [
+        "fix/logical-operators-on-integers",
+        "fix/inside-systemc-types",
+        "fix/systemc-tests-not-built",
+        "fix/macos-shared-systemc"
+      ],
+      "fail_then_pass": "no",
+      "baseline": true,
+      "rounds": 1,
+      "second_review": "owed"
+    },
+    {
+      "project": "fc4sc",
+      "topic": "bins-merge",
+      "branches": [
+        "feature/merge-instances",
+        "feature/wildcard-bins",
+        "feature/transition-bins"
+      ],
+      "fail_then_pass": "repro-only",
+      "baseline": true,
+      "rounds": 2,
+      "second_review": "owed"
+    },
+    {
+      "project": "fc4sc",
+      "topic": "cross-fixes",
+      "branches": [
+        "fix/cross-xml-no-bins",
+        "fix/cross-order"
+      ],
+      "fail_then_pass": "no",
+      "baseline": false,
+      "rounds": 1,
+      "second_review": "owed"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "batch-a",
+      "branches": [
+        "feature/tlm-req-rsp-channel-exports"
+      ],
+      "fail_then_pass": "no",
+      "baseline": false,
+      "rounds": 1,
+      "second_review": "owed"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "batch-b",
+      "branches": [
+        "feature/sequence-randomization",
+        "feature/crave-sequence-randomization"
+      ],
+      "fail_then_pass": "no",
+      "baseline": true,
+      "rounds": 2,
+      "second_review": "owed"
+    },
+    {
+      "project": "crave",
+      "topic": "batch-a",
+      "branches": [
+        "feature/array-reductions",
+        "feature/rand-mode",
+        "feature/randomize-callbacks",
+        "feature/randomize-callbacks-rand-mode",
+        "fix/bool-integer-promotion",
+        "fix/systemc-types-in-dist"
+      ],
+      "fail_then_pass": "no",
+      "baseline": true,
+      "rounds": 1,
+      "second_review": "owed"
+    },
+    {
+      "project": "crave",
+      "topic": "batch-b",
+      "branches": [
+        "feature/randc",
+        "feature/sv-signedness",
+        "fix/mixed-sign-division"
+      ],
+      "fail_then_pass": "no",
+      "baseline": true,
+      "rounds": 2,
+      "second_review": "owed"
+    },
+    {
+      "project": "fc4sc",
+      "topic": "batch-a",
+      "branches": [
+        "feature/covergroup-options-methods",
+        "fix/cross-inst-coverage-counts",
+        "fix/merged-cvp-coverage",
+        "fix/xml-escape-names-comments"
+      ],
+      "fail_then_pass": "no",
+      "baseline": true,
+      "rounds": 1,
+      "second_review": "owed"
+    },
+    {
+      "project": "fc4sc",
+      "topic": "batch-b",
+      "branches": [
+        "fix/cross-all-hit-bins",
+        "feature/default-bins",
+        "feature/cross-bin-select",
+        "fix/interval-map-end-hint"
+      ],
+      "fail_then_pass": "no",
+      "baseline": true,
+      "rounds": 2,
+      "second_review": "owed"
+    }
+  ],
+  "findings": [
+    {
+      "project": "systemc",
+      "topic": "unstarted-teardown",
+      "id": "M1",
+      "sev": "medium",
+      "class": "logic",
+      "fixed": "fixed",
+      "text": "pthreads backend had the same teardown hang"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "parity-batch-3",
+      "id": "R1",
+      "sev": "high",
+      "class": "memory safety",
+      "fixed": "fixed",
+      "text": "uvm_root m_comp_parent uninitialised; new config lookup read it (segfault under MALLOC_PERTURB_/ASan)"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "parity-batch-3",
+      "id": "R2",
+      "sev": "medium",
+      "class": "lifetime",
+      "fixed": "fixed",
+      "text": "Recorders held by raw pointer after their stream was freed (3 use-after-free cases)"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "parity-batch-3",
+      "id": "R3",
+      "sev": "medium/low",
+      "class": "performance",
+      "fixed": "fixed",
+      "text": "std::endl per recorded line (27 us per transaction at UVM_FULL)"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "parity-batch-3",
+      "id": "P1",
+      "sev": "medium",
+      "class": "input validation",
+      "fixed": "fixed",
+      "text": "HDL polling accepted any sc_interface; reads then failed"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "parity-batch-3",
+      "id": "P2",
+      "sev": "medium",
+      "class": "lifetime",
+      "fixed": "fixed",
+      "text": "Poller died with a killed sequence"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "parity-batch-3",
+      "id": "P3",
+      "sev": "medium",
+      "class": "lifetime",
+      "fixed": "fixed",
+      "text": "Backdoor object deleted from its own callback: use-after-free in the backdoor loop (second round)"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "parity-batch-3",
+      "id": "P4",
+      "sev": "medium",
+      "class": "lifetime",
+      "fixed": "fixed",
+      "text": "Callbacks stopped after the owner process was killed until the object was used (second round)"
+    },
+    {
+      "project": "crave",
+      "topic": "upstream-fixes",
+      "id": "F1",
+      "sev": "medium",
+      "class": "build/portability",
+      "fixed": "fixed",
+      "text": "Tests still skipped when SystemC was found without its CMake package"
+    },
+    {
+      "project": "fc4sc",
+      "topic": "bins-merge",
+      "id": "H1",
+      "sev": "high",
+      "class": "logic",
+      "fixed": "fixed",
+      "text": "Crash when a transition bin precedes a value bin (round 1; the other round-1 issues carry no severity in the report)"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "batch-b",
+      "id": "R1",
+      "sev": "high",
+      "class": "API compatibility",
+      "fixed": "fixed",
+      "text": "Public randomize() hook clashed with the released crave2uvm"
+    },
+    {
+      "project": "uvm-systemc",
+      "topic": "batch-b",
+      "id": "R2",
+      "sev": "medium",
+      "class": "API misuse",
+      "fixed": "fixed",
+      "text": "An unusable user randomize() was skipped silently"
+    },
+    {
+      "project": "crave",
+      "topic": "batch-a",
+      "id": "H1",
+      "sev": "high",
+      "class": "logic",
+      "fixed": "fixed",
+      "text": "64-bit sc_bigint distributions wrong (pow() bound)"
+    },
+    {
+      "project": "crave",
+      "topic": "batch-a",
+      "id": "M1",
+      "sev": "medium",
+      "class": "logic",
+      "fixed": "fixed",
+      "text": "Array reductions over bool crashed"
+    },
+    {
+      "project": "fc4sc",
+      "topic": "batch-a",
+      "id": "M1",
+      "sev": "medium",
+      "class": "logic",
+      "fixed": "fixed",
+      "text": "Coverpoint and cross get_coverage ignored merge_instances"
+    }
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "task": "uvm-systemc:reg-field-full-width",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 6,
+      "read_file": 16,
+      "run_command": 32,
+      "schedule": 2
+    },
+    "tool_calls_total": 56,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 252850,
+      "output_tokens": 21402,
+      "thinking_tokens": 17000,
+      "cache_read_input_tokens": 2394252
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 267.6,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/01fields/20full_width",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 0,
+          "UVM_WARNING": 3,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/01fields/20full_width/test.log",
+        "golden_diff": [
+          "--- 20full_width/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,17 +1,19 @@",
+          " SystemC Simulation",
+          "+UVM_WARNING <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Specified value (0x18364758544493064720) greater than field 'full' size (64 bits)",
+          " wide field set to 0xfedcba9876543210",
+          "+UVM_WARNING <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Specified value (0x1) greater than field 'full' size (64 bits)",
+          " wide field set to 0x1",
+          " a warning for the narrow field is expected",
+          "-UVM_WARNING <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Specified value (0x1ff) greater than field 'full' size (8 bits)",
+          "+UVM_WARNING <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Specified value (0x511) greater than field 'full' size (8 bits)",
+          " narrow field set to 0xff",
+          " narrow field set to 0xff",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [UVM/REPORT/SERVER]",
+          " --- UVM Report Summary ---",
+          " ** Report counts by severity",
+          " UVM_INFO      :   0",
+          "-UVM_WARNING   :   1",
+          "+UVM_WARNING   :   3",
+          " UVM_ERROR     :   0",
+          " UVM_FATAL     :   0",
+          " ** Report counts by id",
+          "-[RegModel]              1",
+          "-** UVM TEST PASSED **",
+          "+[RegModel]              3",
+          "+!! UVM TEST FAILED !!"
+        ]
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

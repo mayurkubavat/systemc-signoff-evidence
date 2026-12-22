@@ -1,0 +1,49 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "run_command", "args": "grep -r \"if_then\" ."}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/README.md"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__if-then-else-integer-operands__tools__s1/src"}
+{"tool": "run_command", "args": "python3 -c \"import os; print(os.listdir('.'))\""}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/CMakeLists.txt"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__if-then-else-integer-operands__tools__s1/tests/"}
+{"tool": "run_command", "args": "whoami"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__if-then-else-integer-operands__tools__s1/"}
+{"tool": "run_command", "args": "find crave/src -name \"*.hpp\" | xargs grep -l \"if_then\""}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/crave/frontend/Operators.hpp"}
+{"tool": "run_command", "args": "grep -l \"if_then\" crave/src/lib/*.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/crave/ir/Context.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/crave/ir/Node.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/tests/reproduce_crash.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "run_command", "args": "g++ -I crave/src -I include tests/reproduce_crash.cpp -o reproduce_crash -lcrave -lboost_system -lboost_filesystem -lmetaSMT -L crave/src/ -L ."}
+{"tool": "run_command", "args": "cat examples/CMakeLists.txt"}
+{"tool": "run_command", "args": "ls -F tests/"}
+{"tool": "run_command", "args": "cat CMakeCache.txt | grep Boost_INCLUDE_DIR"}
+{"tool": "run_command", "args": "find . -name CMakeCache.txt"}
+{"tool": "run_command", "args": "grep \"Boost_INCLUDE_DIR\" ./build-scbench/CMakeCache.txt"}
+{"tool": "run_command", "args": "g++ -I crave/src -I include -I /opt/homebrew/include tests/reproduce_crash.cpp -o reproduce_crash -lcrave -lboost_system -lboost_filesystem -L crave/src/ -L ."}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/crave/frontend/Variable.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/tests/reproduce_crash.cpp"}
+{"tool": "run_command", "args": "g++ -I crave/src -I include -I /opt/homebrew/include tests/reproduce_crash.cpp -o reproduce_crash -lcrave -lboost_system -lboost_filesystem -L crave/src/ -L ."}
+{"tool": "run_command", "args": "g++ -I crave/src -I include -I /opt/homebrew/include tests/reproduce_crash.cpp -o reproduce_crash -L crave/src/ -lcrave -lboost_system -lboost_filesystem"}
+{"tool": "run_command", "args": "ls -F crave/src/"}
+{"tool": "run_command", "args": "find . -name \"lib*.a\""}
+{"tool": "run_command", "args": "g++ -I crave/src -I include -I /opt/homebrew/include tests/reproduce_crash.cpp -o reproduce_crash -L build-scbench/crave/src/ -lcrave -lboost_system -lboost_filesystem -lmetaSMT"}
+{"tool": "run_command", "args": "find . -name CMakeLists.txt | grep tests"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/tests/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/tests/core/solver_independent_tests.cpp 1"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/tests/core/test_Syntax.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/lib/metaSMTNodeVisitorImpl.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/crave/ir/Context.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/crave/ir/Context.hpp"}
+{"tool": "read_file", "args": "235 <worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/crave/ir/Context.hpp 190"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/crave/ir/Context.hpp"}
+{"tool": "read_file", "args": "210 <worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/crave/ir/Context.hpp 200"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "call_mcp_tool", "args": "{'test': 'basic_test'} scbench run_test"}
+{"tool": "read_file", "args": "50 <worktree>/crave__if-then-else-integer-operands__tools__s1/crave/src/crave/ir/Context.hpp 30"}

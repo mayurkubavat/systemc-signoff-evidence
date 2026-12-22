@@ -1,0 +1,128 @@
+{
+  "task": "uvm-systemc:reg-backdoor-access",
+  "arm": "tools-uvmref",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "define_subagent": 1,
+      "edit_file": 2,
+      "manage_subagents": 3,
+      "manage_task": 1,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "mcp__uvmref__uvm_ref_search": 3,
+      "read_file": 13,
+      "run_command": 15,
+      "run_workflow": 1
+    },
+    "tool_calls_total": 41,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 233918,
+      "output_tokens": 13659,
+      "thinking_tokens": 6261,
+      "cache_read_input_tokens": 1748992
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 122.2,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-02regs-20compare_mismatch",
+          "seconds": 3.0,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__reg-backdoor-access__tools-uvmref__s0/src/uvmsc/reg/uvm_reg.cpp",
+              "line": 1614,
+              "col": 15,
+              "message": "use of undeclared identifier 'uvm_hdl_deposit'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-backdoor-access__tools-uvmref__s0/src/uvmsc/reg/uvm_reg.cpp",
+              "line": 1633,
+              "col": 13,
+              "message": "use of undeclared identifier 'uvm_hdl_deposit'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-backdoor-access__tools-uvmref__s0/src/uvmsc/reg/uvm_reg.cpp",
+              "line": 1670,
+              "col": 15,
+              "message": "use of undeclared identifier 'uvm_hdl_read'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-backdoor-access__tools-uvmref__s0/src/uvmsc/reg/uvm_reg.cpp",
+              "line": 1688,
+              "col": 13,
+              "message": "use of undeclared identifier 'uvm_hdl_read'"
+            }
+          ],
+          "error_count": 4,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/30bkdr/20reg_access",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-30bkdr-20reg_access",
+          "seconds": 1.2,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__reg-backdoor-access__tools-uvmref__s0/src/uvmsc/reg/uvm_reg.cpp",
+              "line": 1614,
+              "col": 15,
+              "message": "use of undeclared identifier 'uvm_hdl_deposit'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-backdoor-access__tools-uvmref__s0/src/uvmsc/reg/uvm_reg.cpp",
+              "line": 1633,
+              "col": 13,
+              "message": "use of undeclared identifier 'uvm_hdl_deposit'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-backdoor-access__tools-uvmref__s0/src/uvmsc/reg/uvm_reg.cpp",
+              "line": 1670,
+              "col": 15,
+              "message": "use of undeclared identifier 'uvm_hdl_read'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-backdoor-access__tools-uvmref__s0/src/uvmsc/reg/uvm_reg.cpp",
+              "line": 1688,
+              "col": 13,
+              "message": "use of undeclared identifier 'uvm_hdl_read'"
+            }
+          ],
+          "error_count": 4,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 58 insertions(+), 55 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

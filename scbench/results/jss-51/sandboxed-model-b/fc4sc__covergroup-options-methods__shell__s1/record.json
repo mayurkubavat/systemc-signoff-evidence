@@ -1,0 +1,74 @@
+{
+  "task": "fc4sc:covergroup-options-methods",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 15,
+      "manage_task": 6,
+      "read_file": 13,
+      "run_command": 3,
+      "run_workflow": 12,
+      "schedule": 1,
+      "write_file": 1
+    },
+    "tool_calls_total": 51,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 341284,
+      "output_tokens": 14424,
+      "thinking_tokens": 3277,
+      "cache_read_input_tokens": 4276224
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 171.8,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "cvp_get_coverage.across_instances",
+          "cvp_get_coverage.covergroup_type_coverage_agrees",
+          "cvp_get_coverage.single_instance_equals_inst_coverage",
+          "detect_overlap.silent_by_default",
+          "detect_overlap.warns_for_overlapping_bins",
+          "detect_overlap.warns_when_set_after_sampling",
+          "detect_overlap.warns_when_stopped",
+          "set_inst_name.renames_instance",
+          "set_inst_name.renames_instance_in_scope"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 33,
+          "failed": 6,
+          "total": 9
+        },
+        "failed": [
+          "cvp_get_coverage.single_instance_equals_inst_coverage",
+          "cvp_get_coverage.across_instances",
+          "cvp_get_coverage.covergroup_type_coverage_agrees",
+          "detect_overlap.warns_when_stopped",
+          "set_inst_name.renames_instance",
+          "set_inst_name.renames_instance_in_scope"
+        ],
+        "log_tail": "[----------] Global test environment set-up.\n[----------] 1 test from set_inst_name\n[ RUN      ] set_inst_name.renames_instance_in_scope\nunknown file: Failure\nUnknown C++ exception thrown in the test body.\n\n[  FAILED  ] set_inst_name.renames_instance_in_scope (0 ms)\n[----------] 1 test from set_inst_name (0 ms total)\n\n[----------] Global test environment tear-down\n[==========] 1 test from 1 test suite ran. (0 ms total)\n[  PASSED  ] 0 tests.\n[  FAILED  ] 1 test, listed below:\n[  FAILED  ] set_inst_name.renames_instance_in_scope\n\n 1 FAILED TEST\n\n\n33% tests passed, 6 tests failed out of 9\n\nTotal Test time (real) =   0.03 sec\n\nThe following tests FAILED:\n\t 25 - cvp_get_coverage.single_instance_equals_inst_coverage (Failed)\n\t 26 - cvp_get_coverage.across_instances (Failed)\n\t 27 - cvp_get_coverage.covergroup_type_coverage_agrees (Failed)\n\t 36 - detect_overlap.warns_when_stopped (Failed)\n\t 62 - set_inst_name.renames_instance (Failed)\n\t 63 - set_inst_name.renames_instance_in_scope (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 108 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "fail"
+}

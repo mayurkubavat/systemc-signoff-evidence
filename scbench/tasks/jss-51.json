@@ -1,0 +1,2809 @@
+[
+ {
+  "id": "uvm-systemc:component-schedule-lifetime",
+  "project": "uvm-systemc",
+  "branch": "fix/component-schedule-lifetime",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "879c015eacc3db0846e6c5a531c143a5d192e990",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/40phasing/20component_lifetime/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/40phasing/20component_lifetime/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/40phasing/20component_lifetime"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/base/uvm_component.cpp",
+   "src/uvmsc/base/uvm_component.h"
+  ],
+  "description": "uvm_component: do not leave dangling references when deleted\n\nA component which calls set_domain() for a domain without schedule creates the schedule and adds it to the domain, where the common domain and other components refer to it. The component deleted the schedule in its destructor, so deleting the component before the test ran left freed phase nodes in the domain graph, which the phasing then read. The parent component also kept the deleted component in its child lists, which run_test() traverses.",
+  "description_reviewed": true,
+  "description_original": "uvm_component: do not leave dangling references when deleted\n\nA component which calls set_domain() for a domain without schedule creates the schedule and adds it to the domain, where the common domain and other components refer to it. The component deleted the schedule in its destructor, so deleting the component before the test ran left freed phase nodes in the domain graph, which the phasing then read. The parent component also kept the deleted component in its child lists, which run_test() traverses.",
+  "description_edited": "agent",
+  "description_note": "No sentence states the fix; unchanged (the root-cause sentences are diagnosis and were kept).",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:config-db-exists",
+  "project": "uvm-systemc",
+  "branch": "fix/config-db-exists",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "1013c1956c8cfe03871c6d6ec37217a5b30de2f6",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/03config_db_exists/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/03config_db_exists/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/00basic/99fixes/03config_db_exists"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/conf/uvm_config_db.h"
+  ],
+  "description": "uvm_config_db: make exists() find settings looked up from the root\n\nexists() prefixed the instance name with the full name of the context even when no context was given, so a lookup such as exists(nullptr, \"top.env\", \"field\") searched the scope \"uvm_top.top.env\" and returned false for a setting that get() with the same arguments returns.",
+  "description_reviewed": true,
+  "description_original": "uvm_config_db: make exists() find settings looked up from the root\n\nexists() prefixed the instance name with the full name of the context even when no context was given, so a lookup such as exists(nullptr, \"top.env\", \"field\") searched the scope \"uvm_top.top.env\" and returned false for a setting that get() with the same arguments returns.",
+  "description_edited": "agent",
+  "description_note": "No sentence states the fix; unchanged.",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:global-forward-declarations",
+  "project": "uvm-systemc",
+  "branch": "fix/global-forward-declarations",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "0ae0ff273d160e26869ac73760ab09ef62e57cbf",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/00basic/99fixes/06global_names"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/base/uvm_event.h",
+   "src/uvmsc/dap/uvm_get_to_lock_dap.h",
+   "src/uvmsc/dap/uvm_set_before_get_dap.h",
+   "src/uvmsc/dap/uvm_simple_lock_dap.h"
+  ],
+  "description": "Unqualified uvm class names are ambiguous at global scope after using namespace uvm\n\nuvm_event.h and three data access policy headers declared uvm_object, uvm_printer and uvm_event_callback at global scope, in addition to the classes of namespace uvm. After using namespace uvm, unqualified uses of these names at global scope were ambiguous and did not compile. uvm_event::add_callback() and delete_callback() were even declared with the global uvm_event_callback, so user code could not call them with a uvm::uvm_event_callback.\n\nRequired: after #include <uvm> and using namespace uvm, global-scope declarations such as\n  uvm_object* p;  uvm_printer* q;  uvm_event_callback* r;\ncompile, and uvm_event::add_callback() and delete_callback() take a uvm::uvm_event_callback*.",
+  "description_reviewed": true,
+  "description_original": "Move the forward declarations of uvm classes into namespace uvm\n\nuvm_event.h and three data access policy headers declared uvm_object, uvm_printer and uvm_event_callback at global scope, in addition to the classes of namespace uvm. After using namespace uvm, unqualified uses of these names at global scope were ambiguous and did not compile. uvm_event::add_callback() and delete_callback() were even declared with the global uvm_event_callback, so user code could not call them with a uvm::uvm_event_callback.",
+  "description_edited": "agent",
+  "description_note": "Title stated the fix (move the declarations into namespace uvm); reworded as the symptom. Added the global-scope uses the hidden test compiles.",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:hdl-type-mismatch-message",
+  "project": "uvm-systemc",
+  "branch": "fix/hdl-type-mismatch-message",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "6d0044e90283ff400b00fb123310e0829c7f4484",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/30type_mismatch/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/30type_mismatch/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/70regs/30bkdr/30type_mismatch"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/dpi/uvm_hdl.h"
+  ],
+  "description": "uvm_hdl: explain why an object in the design cannot be accessed\n\nuvm_hdl_read() and uvm_hdl_deposit() find the object by name and then need a uvm_sc_if<T> or an sc_signal<T, SC_MANY_WRITERS> with exactly the value type T of the access. When the object had another value type, they reported that it was \"not of type uvm_sc_if or sc_signal\", which is wrong for a uvm_sc_if of another type and does not say which type is needed. The errors of uvm_hdl_read() also used the id HDL_DEPOSIT.\n\nRequired message, as UVM_ERROR with id HDL_READ from uvm_hdl_read() and HDL_DEPOSIT from uvm_hdl_deposit(), where <path> is the object's name, <kind> its kind() and <N> the number of bits of T:\n  Object <path> (<kind>) cannot be accessed: it is not a uvm_sc_if<T> or an sc_signal<T, SC_MANY_WRITERS>, or an sc_vector of them, with exactly the value type T of the access, a type of <N> bits (register and memory backdoor accesses use uvm_reg_data_t).\nAll errors of uvm_hdl_read() use the id HDL_READ.",
+  "description_reviewed": true,
+  "description_original": "uvm_hdl: explain why an object in the design cannot be accessed\n\nuvm_hdl_read() and uvm_hdl_deposit() find the object by name and then need a uvm_sc_if<T> or an sc_signal<T, SC_MANY_WRITERS> with exactly the value type T of the access. When the object had another value type, they reported that it was \"not of type uvm_sc_if or sc_signal\", which is wrong for a uvm_sc_if of another type and does not say which type is needed. The errors of uvm_hdl_read() also used the id HDL_DEPOSIT.",
+  "description_edited": "agent",
+  "description_note": "No fix sentence. Added the exact message text and ids: the hidden golden log compares it verbatim, so the task was not passable without it.",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:re-match-search",
+  "project": "uvm-systemc",
+  "branch": "fix/re-match-search",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "36483c08d50ddcc32a47e4c52e226f4f7c126875",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/04re_match/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/04re_match/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/00basic/99fixes/04re_match"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/base/uvm_globals.cpp",
+   "src/uvmsc/conf/uvm_config_db.h"
+  ],
+  "description": "uvm_re_match: search the regular expression in the string\n\nuvm_re_match() only matched when the expression covered the whole string, unlike the UVM reference implementation and the fallback for compilers without <regex>. A configuration setting for the scope \"/env/\" was therefore not found in \"test.env.agent\". Globs must still match whole names.\n\nRelated problems in the same lookups:\n- uvm_config_db<T>::wait_modified() was woken by settings for other instances, and was not woken by a setting for its own instance when that setting was made relative to a context, e.g. set(this, \"a\", \"speed\", 1) for a waiter wait_modified(a, \"\", \"speed\"), or by set(nullptr, \"\", \"level\", 1) for a waiter wait_modified(nullptr, \"\", \"level\").\n- A resource set with an empty scope (uvm_resource_db<T>::set(\"\", name, value)) was found in every scope; it should be found only for the empty name.",
+  "description_reviewed": true,
+  "description_original": "uvm_re_match: search the regular expression in the string\n\nuvm_re_match() used std::regex_match(), which only matches when the expression covers the whole string. The UVM reference implementation uses regexec(), which searches it, and so does the fallback for compilers without <regex>. A configuration setting for the scope \"/env/\" was therefore not found in \"test.env.agent\". Globs are converted with ^ and $ anchors, so they still match whole names; only a glob containing '|' now matches as in UVM-SV.",
+  "description_edited": "agent",
+  "description_note": "Removed the sentence on how globs are anchored after the change and the regexec() wording that named the fix. Added the wait_modified() and empty-scope symptoms the hidden test checks but the commit text did not mention.",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:reg-deterministic-order",
+  "project": "uvm-systemc",
+  "branch": "fix/reg-deterministic-order",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "d7af0781dc5411bd0c17353331accf11b7cb53a8",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/70regs/02regs/30creation_order"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/reg/uvm_mem.h",
+   "src/uvmsc/reg/uvm_reg.h",
+   "src/uvmsc/reg/uvm_reg_block.cpp",
+   "src/uvmsc/reg/uvm_reg_block.h",
+   "src/uvmsc/reg/uvm_reg_map.h",
+   "src/uvmsc/reg/uvm_reg_model.h",
+   "src/uvmsc/reg/uvm_reg_predictor.h"
+  ],
+  "description": "reg: iterate the register model in creation order\n\nThe blocks, maps, registers and memories of a register model are kept in maps keyed by the object pointer. Iterating them visits the objects in address order, so the order in which get_registers(), get_memories(), get_blocks() and the print functions return them depends on where the allocator places the objects. With the usual allocators this happens to be the order of creation, which the golden logs of the register tests rely on.",
+  "description_reviewed": true,
+  "description_original": "reg: iterate the register model in creation order\n\nThe blocks, maps, registers and memories of a register model are kept in maps keyed by the object pointer. Iterating them visits the objects in address order, so the order in which get_registers(), get_memories(), get_blocks() and the print functions return them depends on where the allocator places the objects. With the usual allocators this happens to be the order of creation, which the golden logs of the register tests rely on.",
+  "description_edited": "agent",
+  "description_note": "No sentence states the fix; unchanged (the title states the required order, not the change).",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:reg-map-internal-names",
+  "project": "uvm-systemc",
+  "branch": "fix/reg-map-internal-names",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "a2e326f02dd74f38ca6dee4d03c81c6c79526d53",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/05factory_reg_rw/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/05factory_reg_rw/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/00basic/99fixes/05factory_reg_rw"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/reg/uvm_reg_map.cpp"
+  ],
+  "description": "uvm_reg_map: the library registers a factory type named \"reg_rw\"\n\nuvm_reg_map.cpp defined a sequence item class reg_rw and registered it with the factory under the name \"reg_rw\". This is the name of the bus item in the register examples and in many user environments, so the factory reported that the name was registered twice and created the library class when such a user class was requested by name.",
+  "description_reviewed": true,
+  "description_original": "uvm_reg_map: remove the unused class reg_rw\n\nuvm_reg_map.cpp defined a sequence item class reg_rw, used nowhere, and registered it with the factory under the name \"reg_rw\". This is the name of the bus item in the register examples and in many user environments, so the factory reported that the name was registered twice and created the library class when such a user class was requested by name.",
+  "description_edited": "agent",
+  "description_note": "Title stated the fix (remove the class) and 'used nowhere' pointed at it; reworded as the symptom.",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:reg-map-small-memory",
+  "project": "uvm-systemc",
+  "branch": "fix/reg-map-small-memory",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "302a443cdbb773a4d7ce349b08443f7d81d70f3f",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/70regs/05mem/30stride/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/70regs/05mem/30stride/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/70regs/05mem/30stride"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/reg/uvm_reg_map.cpp",
+   "src/uvmsc/reg/uvm_reg_map.h"
+  ],
+  "description": "uvm_reg_map: wrong address stride and crash when a memory offset changes\n\nThe address interval between the locations of a memory was computed by dividing by the number of locations minus one, which is a division by zero for a memory with one location. When a memory was moved with uvm_mem::set_offset(), the interval was computed from the wrong pair of addresses, and the loop removing the old address range erased map elements while iterating over them, which crashed.\n\nRequired: a memory with one location gets the stride it would have with two locations.",
+  "description_reviewed": true,
+  "description_original": "uvm_reg_map: fix the address stride and the offset change of memories\n\nThe address interval between the locations of a memory was computed by dividing by the number of locations minus one, which is a division by zero for a memory with one location. When a memory was moved with uvm_mem::set_offset(), the interval was computed from the wrong pair of addresses, and the loop removing the old address range erased map elements while iterating over them, which crashed.",
+  "description_edited": "agent",
+  "description_note": "Title said 'fix the address stride ...'; reworded as the symptom. Added the expected stride for a one-location memory, which the golden log checks.",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:resource-pool-spell-check",
+  "project": "uvm-systemc",
+  "branch": "fix/resource-pool-spell-check",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "be58442ad606ca22141465a54784092178b7b9a8",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02resource_read_by_name/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02resource_read_by_name/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/00basic/99fixes/02resource_read_by_name"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/conf/uvm_resource_pool.cpp"
+  ],
+  "description": "uvm_resource_pool: implement spell_check()\n\nuvm_resource_pool::spell_check() was a stub that always returned false. lookup_name() calls it whenever rpterr is set, so every by-name lookup with error reporting enabled returned an empty queue. This made uvm_resource_db<T>::read_by_name() and get_by_name() with the default rpterr=true fail even for resources that exist.\n\nRequired behaviour, as uvm_spell_chkr in UVM-SV: spell_check(s) returns true when a resource named s exists. Otherwise it returns false and reports UVM_INFO with id UVM/CONFIGDB/SPELLCHK and verbosity UVM_NONE, with the text\n  <s> not located, did you mean <name1>|<name2>\nlisting the existing names at the smallest edit distance from s in table order, or \"<s> not located, no alternatives to suggest\" when there are none.",
+  "description_reviewed": true,
+  "description_original": "uvm_resource_pool: implement spell_check()\n\nuvm_resource_pool::spell_check() was a stub that always returned false. lookup_name() calls it whenever rpterr is set, so every by-name lookup with error reporting enabled returned an empty queue. This made uvm_resource_db<T>::read_by_name() and get_by_name() with the default rpterr=true fail even for resources that exist.",
+  "description_edited": "agent",
+  "description_note": "No fix sentence. Added the report id, verbosity and text: the hidden golden log compares them verbatim.",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:sequencer-killed-requests",
+  "project": "uvm-systemc",
+  "branch": "fix/sequencer-killed-requests",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "ce20f0e2cce7a3e25b88ffbcf94ebe29fa175348",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/30seq/01lock_zombie/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/30seq/01lock_zombie/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/30seq/01lock_zombie"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/seq/uvm_sequencer_base.cpp",
+   "src/uvmsc/seq/uvm_sequencer_base.h"
+  ],
+  "description": "seq: requests of killed processes stay in the sequencer\n\nA process which waits for a lock, a grab or a grant on a sequencer and is killed left its request in the arbitration queue. For a grant, the request was owned by the killed process and freed with it, so the sequencer read freed memory at the next arbitration. For a lock, the lock was granted to nobody and the sequencer stayed blocked.\n\nRequired, as in the UVM reference implementation: such a request is reported as UVM_ERROR, id SEQLCKZMB for a lock or grab and SEQREQZMB for a grant, with the text\n  The task responsible for requesting a <lock|wait_for_grant> on sequencer '<sequencer>' for sequence '<sequence>' has been killed, to avoid a deadlock the sequence will be removed from the arbitration queues.\nand the sequencer keeps serving the other sequences.",
+  "description_reviewed": true,
+  "description_original": "seq: drop the requests of killed processes from the sequencer\n\nA process which waits for a lock, a grab or a grant on a sequencer and is killed left its request in the arbitration queue. For a grant, the request was owned by the killed process and freed with it, so the sequencer read freed memory at the next arbitration. For a lock, the lock was granted to nobody and the sequencer stayed blocked.",
+  "description_edited": "agent",
+  "description_note": "Title stated the fix (drop the requests); reworded as the symptom. Added the report ids and text, which the golden log compares (the base source has them, with a leading space in the SEQREQZMB text).",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:uvm-pool",
+  "project": "uvm-systemc",
+  "branch": "feature/uvm-pool",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "174aa6069c1e9b770b40511b54ee6d48db303934",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/00basic/10pool/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/00basic/10pool"
+  ],
+  "gold_source_files": [
+   "msvc16/uvmsc/uvm-systemc.vcxproj",
+   "src/uvmsc/conf/CMakeLists.txt",
+   "src/uvmsc/conf/files.am",
+   "src/uvmsc/conf/uvm_conf.h",
+   "src/uvmsc/conf/uvm_object_string_pool.h",
+   "src/uvmsc/conf/uvm_pool.h"
+  ],
+  "description": "conf: add uvm_pool and make uvm_object_string_pool usable\n\nuvm_pool, the associative array as an object, was missing, and uvm_object_string_pool could not be instantiated: it derived from std::map and used a member which did not exist.\n\nRequired public API (namespace uvm, available through #include <uvm>), following UVM 1.2:\n- template <typename KEY = int, typename T = int> class uvm_pool : public uvm_object\n    explicit uvm_pool(const std::string& name = \"\");\n    static uvm_pool* get_global_pool();  static T get_global(const KEY& key);\n    T get(const KEY& key);  // adds a default T when the key is missing\n    void add(const KEY& key, const T& item);\n    int num() const;  void do_delete(const KEY& key);  bool exists(const KEY& key) const;\n    bool first(KEY& key) const;  bool last(KEY& key) const;\n    bool next(KEY& key) const;   bool prev(KEY& key) const;\n  copy(), print() and sprint() work. T need not have an operator<<; such a value prints as <value>.\n- template <typename T> class uvm_object_string_pool : public uvm_pool<std::string, T*>\n    explicit uvm_object_string_pool(const std::string& name = \"\");\n    static uvm_object_string_pool* get_global_pool();  static T* get_global(const std::string& key);\n    T* get(const std::string& key);  // creates a T named key when missing\n    void do_delete(const std::string& key);\n- typedef uvm_object_string_pool<uvm_event> uvm_event_pool;\nWarnings (id POOLDEL), their texts and the print format follow the UVM 1.2 reference.",
+  "description_reviewed": true,
+  "description_original": "conf: add uvm_pool and make uvm_object_string_pool usable\n\nuvm_pool, the associative array as an object, was missing, and uvm_object_string_pool could not be instantiated: it derived from std::map and used a member which did not exist.",
+  "description_edited": "agent",
+  "description_note": "No fix sentence. Added the public API of the hidden test (it does not compile at base), names and signatures only.",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:uvm-heartbeat",
+  "project": "uvm-systemc",
+  "branch": "feature/uvm-heartbeat",
+  "base": "c4945ec0437ed8041cab949197c189b148daf67e",
+  "gold": "c1eb3febe7a12026c8af863aca52dc7885dfda82",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/00basic/12heartbeat"
+  ],
+  "gold_source_files": [
+   "msvc16/uvmsc/uvm-systemc.vcxproj",
+   "src/uvmsc/base/CMakeLists.txt",
+   "src/uvmsc/base/files.am",
+   "src/uvmsc/base/uvm_base.h",
+   "src/uvmsc/base/uvm_heartbeat.cpp",
+   "src/uvmsc/base/uvm_heartbeat.h"
+  ],
+  "description": "base: add uvm_heartbeat\n\nuvm_heartbeat watches a set of components through an objection: each of them has to raise or drop the objection between two triggers of the heartbeat event, and HBFAIL is reported when the activity does not fit the mode UVM_ALL_ACTIVE, UVM_ANY_ACTIVE or UVM_ONE_ACTIVE. It follows the UVM reference implementation.\n\nRequired public API (namespace uvm, available through #include <uvm>):\n  enum uvm_heartbeat_modes { UVM_ALL_ACTIVE, UVM_ONE_ACTIVE, UVM_ANY_ACTIVE, UVM_NO_HB_MODE };\n  class uvm_heartbeat : public uvm_object\n    uvm_heartbeat(const std::string& name, uvm_component* cntxt, uvm_objection* objection = nullptr);\n    virtual ~uvm_heartbeat();\n    uvm_heartbeat_modes set_mode(uvm_heartbeat_modes mode = UVM_NO_HB_MODE);  // returns the mode\n    void set_heartbeat(uvm_event* e, const std::vector<uvm_component*>& comps);\n    void add(uvm_component* comp);\n    void remove(uvm_component* comp);\n    void start(uvm_event* e = nullptr);\n    void stop();\nThe reports (HBFAIL, NOEVNT, ILHBVNT) and their texts follow the UVM 1.2 reference. stop() leaves other processes waiting on the same event alone, and a heartbeat can be deleted after the simulation, also while started.",
+  "description_reviewed": true,
+  "description_original": "base: add uvm_heartbeat\n\nuvm_heartbeat watches a set of components through an objection: each of them has to raise or drop the objection between two triggers of the heartbeat event, and HBFAIL is reported when the activity does not fit the mode UVM_ALL_ACTIVE, UVM_ANY_ACTIVE or UVM_ONE_ACTIVE. It follows the UVM reference implementation and uses the objection callbacks.",
+  "description_edited": "agent",
+  "description_note": "Removed 'uses the objection callbacks' (names the mechanism). Added the public API of the hidden test (it does not compile at base) and the stop/delete behaviour it checks.",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": [
+   "branch tip moved after the task was cut (manifest tip 2d83788eb); the task keeps its own base and gold"
+  ]
+ },
+ {
+  "id": "uvm-systemc:uvm-sequence-library",
+  "project": "uvm-systemc",
+  "branch": "feature/uvm-sequence-library",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "67336eb9f47024e0f1e6061b8bb8456ea2336fe3",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/30seq/02sequence_library/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/30seq/02sequence_library/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/30seq/02sequence_library"
+  ],
+  "gold_source_files": [
+   "msvc16/uvmsc/uvm-systemc.vcxproj",
+   "src/uvmsc/macros/uvm_sequence_defines.h",
+   "src/uvmsc/seq/CMakeLists.txt",
+   "src/uvmsc/seq/files.am",
+   "src/uvmsc/seq/uvm_seq.h",
+   "src/uvmsc/seq/uvm_sequence_library.h"
+  ],
+  "description": "seq: add uvm_sequence_library\n\nRequired public API (namespace uvm, available through #include <uvm>), following UVM 1.2:\n  enum uvm_sequence_lib_mode { UVM_SEQ_LIB_RAND, UVM_SEQ_LIB_RANDC, UVM_SEQ_LIB_ITEM, UVM_SEQ_LIB_USER };\n  class uvm_sequence_library_cfg : public uvm_object\n    explicit uvm_sequence_library_cfg(const std::string& name = \"\", uvm_sequence_lib_mode mode = UVM_SEQ_LIB_RAND,\n                                      unsigned int min = 1, unsigned int max = 10);\n    uvm_sequence_lib_mode selection_mode;  unsigned int min_random_count, max_random_count;\n  template <typename REQ = uvm_sequence_item, typename RSP = REQ>\n  class uvm_sequence_library : public uvm_sequence<REQ,RSP>\n    explicit uvm_sequence_library(const std::string& name = \"\");\n    uvm_sequence_lib_mode selection_mode;   // default UVM_SEQ_LIB_RAND\n    unsigned int min_random_count, max_random_count;  // default 10 each\n    unsigned int sequence_count;\n    virtual unsigned int select_sequence(unsigned int max);\n    static void add_typewide_sequence(uvm_object_wrapper* seq_type);\n    static void add_typewide_sequences(const std::vector<uvm_object_wrapper*>& seq_types);\n    void add_sequence(uvm_object_wrapper* seq_type);\n    virtual void add_sequences(const std::vector<uvm_object_wrapper*>& seq_types);\n    virtual void remove_sequence(uvm_object_wrapper* seq_type);\n    virtual void get_sequences(std::vector<uvm_object_wrapper*>& seq_types);\n    virtual uvm_object_wrapper* get_sequence(unsigned int idx);\n    void init_sequence_library();\n   protected:\n    unsigned int sequences_executed;\n    std::map<std::string, int> seqs_distrib;\n  Macros UVM_SEQUENCE_LIBRARY_UTILS(TYPE) and UVM_ADD_TO_SEQ_LIB(TYPE, LIBTYPE).\nThe library reads \"default_sequence.config\" (a uvm_sequence_library_cfg*), \"default_sequence.selection_mode\", \"default_sequence.min_random_count\" and \"default_sequence.max_random_count\" from uvm_config_db in the scope of its sequencer. Reports (SEQLIB/...), their texts and the print format follow the UVM 1.2 reference.",
+  "description_reviewed": true,
+  "description_original": "seq: add uvm_sequence_library",
+  "description_edited": "agent",
+  "description_note": "Description was the title only. Added the public API of the hidden test (it does not compile at base). Caveat: the golden log prints the random order of the executed sequences and their counts, which depend on the gold random generator, so an independent correct implementation may still fail the golden comparison.",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:objection-callbacks",
+  "project": "uvm-systemc",
+  "branch": "feature/objection-callbacks",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "c4945ec0437ed8041cab949197c189b148daf67e",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/40phasing/30objection_callbacks/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/40phasing/30objection_callbacks/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/40phasing/30objection_callbacks"
+  ],
+  "gold_source_files": [
+   "msvc16/uvmsc/uvm-systemc.vcxproj",
+   "src/uvmsc/macros/uvm_callback_defines.h",
+   "src/uvmsc/phasing/CMakeLists.txt",
+   "src/uvmsc/phasing/files.am",
+   "src/uvmsc/phasing/uvm_objection.cpp",
+   "src/uvmsc/phasing/uvm_objection.h",
+   "src/uvmsc/phasing/uvm_objection_callback.h",
+   "src/uvmsc/phasing/uvm_phasing.h"
+  ],
+  "description": "phasing: add uvm_objection_callback\n\nCallbacks could not be attached to an objection: the class uvm_objection_callback and the callback type uvm_objection_cbs_t were missing, and uvm_objection did not call any callbacks.\n\nRequired public API (namespace uvm, available through #include <uvm>), following UVM 1.2:\n  class uvm_objection_callback : public uvm_callback\n    explicit uvm_objection_callback(const std::string& name = \"uvm_objection_callback\");\n    virtual void raised(uvm_objection* objection, uvm_object* obj, uvm_object* source_obj,\n                        const std::string& description, int count);\n    virtual void dropped(uvm_objection* objection, uvm_object* obj, uvm_object* source_obj,\n                         const std::string& description, int count);\n    virtual void all_dropped(uvm_objection* objection, uvm_object* obj, uvm_object* source_obj,\n                             const std::string& description, int count);\n  typedef uvm_callbacks<uvm_objection, uvm_objection_callback> uvm_objection_cbs_t;\nuvm_objection_cbs_t::add(nullptr, cb) attaches a callback to every objection, add(&objection, cb) to one; do_delete() and callback_mode(0) stop it. The callbacks are called with the same arguments and in the same places (each level of the hierarchy) as in the UVM 1.2 reference.",
+  "description_reviewed": true,
+  "description_original": "phasing: add uvm_objection_callback\n\nCallbacks could not be attached to an objection: the class uvm_objection_callback and the callback type uvm_objection_cbs_t were missing, and uvm_objection did not call any callbacks.",
+  "description_edited": "agent",
+  "description_note": "No fix sentence. Added the public API of the hidden test (it does not compile at base).",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "systemc:signal-default-name",
+  "project": "systemc",
+  "branch": "fix/signal-default-name",
+  "base": "cf66346d8b752958a39cee435b3558686f6796dd",
+  "gold": "ad3d332ca74ab906bf0899850543ae5a0bb70db4",
+  "commits": 1,
+  "hidden_files": [
+   "tests/systemc/communication/sc_signal/default_name/default_name.cpp",
+   "tests/systemc/communication/sc_signal/default_name/golden/default_name.log"
+  ],
+  "tests": [
+   "systemc/communication/sc_signal/default_name"
+  ],
+  "gold_source_files": [
+   "src/sysc/communication/sc_signal.h"
+  ],
+  "description": "sc_signal: use the name before the value is created\n\nThe constructors of sc_signal<T> pass the name together with a default constructed T to their base class. A name returned by sc_gen_unique_name() is only valid until the next call of that function, so when the constructor of T generates a name itself, the signal is created with the name of that other object. This happens with sc_signal<T>() when the compiler evaluates the name first, and always when the result of sc_gen_unique_name() is passed as the name, as sc_buffer<T>() does.",
+  "description_reviewed": true,
+  "description_original": "sc_signal: use the name before the value is created\n\nThe constructors of sc_signal<T> pass the name together with a default constructed T to their base class. A name returned by sc_gen_unique_name() is only valid until the next call of that function, so when the constructor of T generates a name itself, the signal is created with the name of that other object. This happens with sc_signal<T>() when the compiler evaluates the name first, and always when the result of sc_gen_unique_name() is passed as the name, as sc_buffer<T>() does.",
+  "description_edited": "agent",
+  "description_note": "No sentence states the fix; unchanged.",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "pilot.json",
+  "manifest": "access-2026-11-16b",
+  "flags": []
+ },
+ {
+  "id": "uvm-systemc:algorithmic-comparator",
+  "project": "uvm-systemc",
+  "branch": "feature/algorithmic-comparator",
+  "kind": "uvm",
+  "base": "0164557ae6e5b5af7d07286eedfc18ddf0357a5f",
+  "gold": "9f9689410b8bed8a0e2d10b207ae95e9b87a9851",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator"
+  ],
+  "gold_source_files": [
+   "msvc16/uvmsc/uvm-systemc.vcxproj",
+   "src/uvmsc/comps/CMakeLists.txt",
+   "src/uvmsc/comps/files.am",
+   "src/uvmsc/comps/uvm_algorithmic_comparator.h",
+   "src/uvmsc/comps/uvm_comps.h"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "comps: uvm_algorithmic_comparator is missing\n\nThe library has the in-order comparators but not uvm_algorithmic_comparator, which compares two streams of different types: each transaction of the BEFORE stream is turned into an AFTER transaction by a user-defined transformer and then compared in order with the AFTER stream.\n\nRequired public API (namespace uvm, available through #include <uvm>), following UVM 1.2:\n  template <typename BEFORE, typename AFTER, typename TRANSFORMER>\n  class uvm_algorithmic_comparator : public uvm_component\n    uvm_algorithmic_comparator(uvm_component_name name, TRANSFORMER* transformer = nullptr);\n    uvm_analysis_export<BEFORE> before_export;\n    uvm_analysis_export<AFTER> after_export;\nTRANSFORMER provides AFTER transform(const BEFORE&). As in the UVM 1.2 reference, the comparison is made by a child in-order class comparator named \"comp\", so its reports (Comparator Match, Comparator Mismatch) come from <name>.comp, and get_type_name() returns \"uvm_algorithmic_comparator #(BEFORE,AFTER,TRANSFORMER)\".\n\nDetails the tests rely on:\n- As in UVM 1.2, the transformed item goes to the before side of the child comparator and after_export to its after side.\n- BEFORE may be any copyable type, for example unsigned char; only AFTER has to be a transaction class.",
+  "description_original": "comps: add uvm_algorithmic_comparator\n\nThe comparator for two streams of different types was missing next to the in-order comparators. It transforms each transaction of the BEFORE stream with a user-defined transformer and compares the result in order with the AFTER stream, using uvm_in_order_class_comparator.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "build",
+    "passed": false,
+    "seconds": 13.9
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 1,
+    "failed": 0,
+    "seconds": 14.4
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "A byte stream compared with a packet stream through a transformer: match/mismatch reports from t.comp.comp in either stream order, the type name string, and that each BEFORE item is transformed once (3 calls); a second comparator without a transformer only has to construct.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:cmdline-config-bitstream",
+  "project": "uvm-systemc",
+  "branch": "feature/cmdline-config-bitstream",
+  "kind": "uvm",
+  "base": "7951a5cbbcba8c42413f354ce491e22cdc4f2d74",
+  "gold": "27c242a64509b01c283e7a99c880d98788af099c",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/06config_bitstream/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/06config_bitstream/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/05cmdline/06config_bitstream"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/base/uvm_cmdline_processor.h",
+   "src/uvmsc/base/uvm_cmdline_settings.cpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "base: +uvm_set_config_bitstream is not supported\n\nThe UVM reference implementation accepts +uvm_set_config_bitstream=<comp>,<field>,<value> next to +uvm_set_config_int. In this library the argument has no effect.\n\nRequired:\n- +uvm_set_config_bitstream (also spelled +UVM_SET_CONFIG_BITSTREAM) works like uvm_config_db<uvm_bitstream_t>::set(uvm_top, <comp>, <field>, <value>). Unlike +uvm_set_config_int, the value is stored for uvm_bitstream_t only, not for int.\n- Values of up to 64 bits are accepted in every radix the integer argument accepts ('h, 'b, 0x, decimal), e.g. 18446744073709551615. +uvm_set_config_int keeps rejecting values that do not fit.\n- For both arguments, underscores after the first digit are ignored ('hFFFF_FFFF, 1_000); a value starting with an underscore is not integral.\n- The bitstream settings are applied after the +uvm_set_config_int settings, each in command line order, with the same reports, id UVM_CMDLINE_PROC: UVM_INFO \"Applying config setting from the command line: +uvm_set_config_bitstream=<arg>\", and the UVM_ERROR texts of +uvm_set_config_int for a missing value and a non-integral value. Four or more fields are reported as UVM_ERROR\n  Invalid +uvm_set_config command\"<arg>\" : expected only 3 fields (component, field and value).\n\nDetails the tests rely on:\n- The reports are those of +uvm_set_config_int with the option name changed: the applied setting is always shown as +uvm_set_config_bitstream=..., and a rejected setting is reported only as an error.",
+  "description_original": "base: add the +uvm_set_config_bitstream command line argument\n\nThe UVM reference implementation has +uvm_set_config_bitstream next to +uvm_set_config_int. It works like uvm_config_db<uvm_bitstream_t>::set and is meant for values which are not numbers, such as masks, so the value is not stored for the type int as well. Values of up to 64 bits are accepted in every radix.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 1,
+    "failed": 1,
+    "seconds": 14.7
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 1,
+    "failed": 0,
+    "seconds": 14.6
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "sc_elab_and_sim with a list of +uvm_set_config_bitstream/_int arguments; the golden log checks the info and error reports in order and, per field, whether uvm_config_db<uvm_bitstream_t> and uvm_config_db<int> find the value.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:cmdline-objection-trace",
+  "project": "uvm-systemc",
+  "branch": "feature/cmdline-objection-trace",
+  "kind": "uvm",
+  "base": "7951a5cbbcba8c42413f354ce491e22cdc4f2d74",
+  "gold": "d35776f76a140f49098d7465f9999eff607ad07c",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/05objection_trace/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/05objection_trace/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/05cmdline/05objection_trace"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/base/uvm_cmdline_processor.h",
+   "src/uvmsc/base/uvm_cmdline_settings.cpp",
+   "src/uvmsc/phasing/uvm_objection.cpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "phasing: +UVM_OBJECTION_TRACE has no effect\n\nuvm_objection has a trace mode that reports every raise and drop with the id OBJTN_TRC, but it can only be turned on with trace_mode() for one objection at a time. The UVM reference implementation turns it on for every objection when +UVM_OBJECTION_TRACE is on the command line.\n\nRequired: with +UVM_OBJECTION_TRACE on the command line, every objection is traced: those created later (including user objections, whose trace_mode() then returns true), the objections of the phases, and objections that already existed before the command line arguments were available, such as an objection constructed at namespace scope before sc_main.",
+  "description_original": "phasing: turn on objection tracing with +UVM_OBJECTION_TRACE\n\nuvm_objection has a trace mode which reports every raise and drop, but it could only be turned on with trace_mode() for one objection at a time.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 1,
+    "failed": 1,
+    "seconds": 14.5
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 1,
+    "failed": 0,
+    "seconds": 14.6
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "Runs with +UVM_OBJECTION_TRACE: OBJTN_TRC reports for a component's raise/drop through the phase objection, trace_mode() of a local and a global (pre-sc_main) objection both 1.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:cmdline-processor",
+  "project": "uvm-systemc",
+  "branch": "feature/cmdline-processor",
+  "kind": "uvm",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "7951a5cbbcba8c42413f354ce491e22cdc4f2d74",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor/test.cpp",
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname/test.cpp",
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings/test.cpp",
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/04report/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/05cmdline/04report/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/05cmdline/01processor",
+   "uvm-systemc/unit_tests/05cmdline/02testname",
+   "uvm-systemc/unit_tests/05cmdline/03settings",
+   "uvm-systemc/unit_tests/05cmdline/04report"
+  ],
+  "gold_source_files": [
+   "msvc16/uvmsc/uvm-systemc.vcxproj",
+   "src/uvmsc/base/CMakeLists.txt",
+   "src/uvmsc/base/files.am",
+   "src/uvmsc/base/uvm_base.h",
+   "src/uvmsc/base/uvm_cmdline_processor.cpp",
+   "src/uvmsc/base/uvm_cmdline_processor.h",
+   "src/uvmsc/base/uvm_cmdline_settings.cpp",
+   "src/uvmsc/base/uvm_cmdline_settings.h",
+   "src/uvmsc/base/uvm_component.cpp",
+   "src/uvmsc/base/uvm_root.cpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "base: uvm_cmdline_processor is missing and the UVM command line arguments have no effect\n\nuvm_cmdline_processor (IEEE 1800.2-2020 annex G) is not implemented, so none of the built-in UVM command line arguments has any effect; the test to run can only be chosen in the call to run_test().\n\nRequired public API (namespace uvm, available through #include <uvm>), following IEEE 1800.2 / UVM 1.2:\n  class uvm_cmdline_processor : public uvm_report_object\n    static uvm_cmdline_processor* get_inst();\n    void get_args(std::vector<std::string>& args);\n    void get_plusargs(std::vector<std::string>& args);\n    void get_uvm_args(std::vector<std::string>& args);\n    int get_arg_matches(const std::string& match, std::vector<std::string>& args);\n    int get_arg_value(const std::string& match, std::string& value);\n    int get_arg_values(const std::string& match, std::vector<std::string>& values);\n    std::string get_tool_name();  std::string get_tool_version();\nThe arguments come from sc_core::sc_argc()/sc_argv(). An expression bracketed with // in get_arg_matches() has to match the whole argument.\n\nThe built-in arguments behave as in the SystemVerilog reference implementation, with the same report ids and texts: +UVM_TESTNAME (overrules the argument of run_test(); an empty value is ignored with a warning), +UVM_VERBOSITY, +uvm_set_verbosity, +uvm_set_action, +uvm_set_severity (applied to a matching component when it is constructed, at the start of the given phase or at the given time), +UVM_TIMEOUT, +UVM_MAX_QUIT_COUNT, +uvm_set_inst_override, +uvm_set_type_override, +uvm_set_config_int, +uvm_set_config_string, +uvm_set_default_sequence, +UVM_DUMP_CMDLINE_ARGS, +UVM_PHASE_TRACE, +UVM_CONFIG_DB_TRACE and +UVM_RESOURCE_DB_TRACE. Where an argument takes a time, a number with an optional unit is accepted and nanoseconds are used without a unit. A value from +uvm_set_config_int is stored as uvm_bitstream_t and, when it fits in an int, also as int. Settings applied by run_test() take effect before the test is created, so a type override also applies to the test. Malformed arguments are reported and ignored. A simulation without any +uvm/-uvm argument behaves as before.\n\nDetails the tests rely on:\n- get_tool_name() returns \"SystemC\" and get_tool_version() returns sc_core::sc_release().\n- An empty +UVM_TESTNAME= is reported first, as warning [INVTST] \"+UVM_TESTNAME provided on the command line without a test name, it will be ignored.\", and is neither counted nor listed in the MULTTST warning.\n- All reports about command line arguments are issued by uvm_root (context \"reporter\") with uvm_report_info/warning/error, i.e. without file name and line.\n- run_test() issues the command line reports before the RNTST message, in this order: the +UVM_DUMP_CMDLINE_ARGS dump; ILLVERB/MULTVERB; INVLCMDARGS for +uvm_set_verbosity, then +uvm_set_action, then +uvm_set_severity (each in command line order); MULTTIMOUT, TIMOUTSET; instance overrides, then type overrides; +uvm_set_config_int, +uvm_set_config_string, +uvm_set_default_sequence; MAXQUITSET; then INVTST and MULTTST.\n- INVLCMDARGS warnings read \"<reason>, setting '<argument>' will be ignored.\" with <reason> one of: \"Invalid number of arguments found, expected 4 or 5\" (verbosity) / \"... expected 4\" (action, severity), \"Too many arguments found for <phase>, expected only 4\", \"Too few arguments found for <time>, expected 5\", \"Invalid verbosity found\", \"Invalid time found\", \"Invalid component found\" (empty component or invalid /regex/), 'Bad severity argument \"<arg>\"', 'Bad action argument \"<arg>\"'.\n- A malformed argument gives exactly one warning, for the first check that fails, in the order: number of fields, verbosity/severity/action value, time, component.\n- An empty field in +uvm_set_inst_override or +uvm_set_type_override counts as a missing field.\n- A +uvm_set_config_int value that is not a complete integer (decimal, or with radix prefix 'b 0b 'o 'd 'h 'x 0x) is not applied and gives the error [UVM_CMDLINE_PROC] 'Invalid +uvm_set_config command\"<comp>,<field>,<value>\" : value \"<value>\" is not an integral value.\n- A time is a non-negative decimal number immediately followed by an optional unit fs, ps, ns, us, ms or s (e.g. 20, 20ns, 1ms); anything else is \"Invalid time found\".\n- As in the SystemVerilog reference, timed +uvm_set_verbosity settings are applied by a single process which run_test() starts before the phases run and which waits for each time in ascending order.\n- +UVM_TIMEOUT=<t>,NO and +UVM_MAX_QUIT_COUNT=<n>,NO make later set_timeout()/set_max_quit_count() calls report NOTIMOUTOVR/NOMAXQUITOVR (texts as UVM-SV) and leave the value unchanged.",
+  "description_original": "base: add uvm_cmdline_processor and the UVM command line arguments\n\nThe class uvm_cmdline_processor was not implemented, so none of the UVM built-in command line arguments had any effect. The test to run could only be selected in the call to run_test.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "build",
+    "passed": false,
+    "seconds": 14.8
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 4,
+    "failed": 0,
+    "seconds": 15.4
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [
+   "Large; many gold-specific report texts and orders are spelled out in the details."
+  ],
+  "excluded": false,
+  "description_checks": "Four tests calling sc_elab_and_sim with their own argv: the query interface (01processor), test selection by +UVM_TESTNAME (02testname), the settings applied by run_test (03settings), and verbosity/action/severity settings (04report); all compared to golden logs.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:hdl-polling",
+  "project": "uvm-systemc",
+  "branch": "feature/hdl-polling",
+  "kind": "uvm",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "afa132771fd4129be871ee6754dfc49a4f59e804",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/examples/simple/factory/basic/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/examples/simple/factory/basic",
+   "uvm-systemc/unit_tests/00basic/13hdl_polling"
+  ],
+  "gold_source_files": [
+   "msvc16/uvmsc/uvm-systemc.vcxproj",
+   "src/uvm",
+   "src/uvmsc/base/uvm_root.cpp",
+   "src/uvmsc/base/uvm_root.h",
+   "src/uvmsc/dpi/CMakeLists.txt",
+   "src/uvmsc/dpi/files.am",
+   "src/uvmsc/dpi/uvm_hdl_polling.cpp",
+   "src/uvmsc/dpi/uvm_hdl_polling.h"
+  ],
+  "scaffold": null,
+  "regolden_existing": [
+   "uvm-systemc/examples/simple/factory/basic"
+  ],
+  "program_outside_tests": [],
+  "description": "dpi: uvm_hdl_polling is missing\n\nUVM-SV (UVM 2020, src/base/uvm_hdl_polling.svh) can watch a signal of the design by its path: a polling object waits for its changes (wait_for_hdl_change) or for a value (polling_wait_for_value) and runs its callbacks on each change; uvm_get_poll() returns the polling object of a path, and a user-defined uvm_polling_backdoor polls signals the built-in mechanism cannot reach. UVM-SystemC has none of this.\n\nRequired public API (namespace uvm, available through #include <uvm>), following the UVM 2020 reference:\n  typedef uvm_reg_data_t uvm_poll_data_t;\n  enum uvm_poll_status_e { UVM_HDL_POLL_NOT_OK, UVM_HDL_POLL_OK };\n  class uvm_hdl_polling_cbs : public uvm_callback\n    explicit uvm_hdl_polling_cbs(const std::string& name = \"\");\n    virtual void do_on_hdl_change(const std::string& full_path, int signal_size, const uvm_poll_data_t& val);\n    virtual void do_on_path_change(const std::string& hdl_path, const uvm_poll_data_t& val, int size);\n  typedef uvm_callbacks<uvm_hdl_polling, uvm_hdl_polling_cbs> uvm_hdl_polling_cb;\n  class uvm_polling_backdoor : public uvm_object\n    explicit uvm_polling_backdoor(const std::string& name = \"\");\n    std::string hdl_backdoor_path;  int key;\n    virtual bool create_backdoor_probe(int key, const std::string& fullname, bool enable = true);\n    virtual void poll_bkdr_wait_for_hdl_change(uvm_poll_status_e& status, uvm_poll_data_t& val);\n    virtual void hdl_read(uvm_poll_status_e& status, uvm_poll_data_t& val);\n    virtual int get_signal_size();\n    void set_hdl_path(const std::string& path);\n  class uvm_hdl_polling : public uvm_object   (UVM_OBJECT_UTILS, callbacks registered)\n    explicit uvm_hdl_polling(const std::string& name = \"uvm_hdl_polling\");\n    uvm_polling_backdoor* get_backdoor() const;  void set_backdoor(uvm_polling_backdoor*);\n    bool create_probe(uvm_hdl_polling* p, const std::string& fullname, bool enable = true);\n    bool register_hdl_path(const std::string& hdl_path_name);\n    virtual void wait_for_hdl_change(uvm_poll_status_e& status, uvm_poll_data_t& val);\n    virtual void polling_wait_for_value(uvm_poll_status_e& status, const uvm_poll_data_t& exp_val);\n    int get_number_callbacks() const;  int get_value_change_count() const;\n    static uvm_hdl_polling* m_find_probe(const std::string& fullname);\n  uvm_hdl_polling* uvm_get_poll(const std::string& pathname);\n  bool uvm_set_poll(uvm_hdl_polling* poll_inst, const std::string& pathname);\n\nSystemC specifics: the signal is found by name as uvm_hdl_read() finds it and must be an sc_signal<uvm_poll_data_t, SC_MANY_WRITERS> or a uvm_sc_if with a value change event; other objects are refused when the probe is created. Watching continues when the process that created the probe is killed (for instance a killed sequence), and a polling object can be deleted at any time, also from its own callback; it then stops watching. Reports and texts follow the UVM 2020 reference. The examples/simple/factory/basic example prints \"All types registered with the factory: <n> total\"; every new class registered with the factory raises that count, so its golden log changes with it.\n\nDetails the tests rely on:\n- Only uvm_hdl_polling is registered with the factory; uvm_polling_backdoor and uvm_hdl_polling_cbs are not, so the count becomes 23.\n- m_find_probe(path) returns the polling object registered for the path, or nullptr. Deleting a polling object frees its path, so that a new polling object can be registered for it.\n- Without a backdoor the size given to the callbacks is the width of uvm_poll_data_t; with a backdoor it is get_signal_size().\n- As in the reference code, get_value_change_count() is the number of changes wait_for_hdl_change() waited for, and get_number_callbacks() the number of paths registered (1).",
+  "description_original": "dpi: add uvm_hdl_polling",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "build",
+    "passed": false,
+    "seconds": 14.1
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 2,
+    "failed": 0,
+    "seconds": 14.7
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [
+   "re-goldens existing: uvm-systemc/examples/simple/factory/basic",
+   "Large API."
+  ],
+  "excluded": false,
+  "description_checks": "13hdl_polling: probes on signals, value-change callbacks and counts, wait_for_hdl_change/polling_wait_for_value, a user backdoor, deletion from a callback, a killed creator process; factory/basic: the registered-type count.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:push-driver-sequencer",
+  "project": "uvm-systemc",
+  "branch": "feature/push-driver-sequencer",
+  "kind": "uvm",
+  "base": "6b5819930a528dc68d0ee673ba1cfc5da3a8013a",
+  "gold": "9d3507e772b21e31791aaa4a9cd5279f01e60e90",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/30seq/03push/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/30seq/03push"
+  ],
+  "gold_source_files": [
+   "msvc16/uvmsc/uvm-systemc.vcxproj",
+   "src/uvmsc/comps/CMakeLists.txt",
+   "src/uvmsc/comps/files.am",
+   "src/uvmsc/comps/uvm_comps.h",
+   "src/uvmsc/comps/uvm_push_driver.h",
+   "src/uvmsc/seq/CMakeLists.txt",
+   "src/uvmsc/seq/files.am",
+   "src/uvmsc/seq/uvm_push_sequencer.h",
+   "src/uvmsc/seq/uvm_seq.h",
+   "src/uvmsc/seq/uvm_sequence_item.h",
+   "src/uvmsc/seq/uvm_sequencer_base.h"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "seq, comps: uvm_push_sequencer and uvm_push_driver are missing\n\nUVM-SV has a push mode next to the pull mode: the push sequencer selects the items of its sequences and puts them to its req_port, and the push driver receives them on its req_export through put(), which a derived driver implements, and sends responses back through its rsp_port.\n\nRequired public API (namespace uvm, available through #include <uvm>), following UVM 1.2:\n  template <typename REQ = uvm_sequence_item, typename RSP = REQ>\n  class uvm_push_sequencer : public uvm_sequencer_param_base<REQ, RSP>\n    explicit uvm_push_sequencer(uvm_component_name name);\n    uvm_blocking_put_port<REQ> req_port;\n  template <typename REQ = uvm_sequence_item, typename RSP = REQ>\n  class uvm_push_driver : public uvm_component\n    explicit uvm_push_driver(uvm_component_name name);\n    uvm_blocking_put_imp<REQ, uvm_push_driver<REQ, RSP> > req_export;   // calls put()\n    uvm_analysis_port<RSP> rsp_port;\n    virtual void put(const REQ& item);   // a derived driver overrides it; the default reports a fatal error\nAn item is done when put() returns, so finish_item(), locks and arbitration work as with the pull sequencer. Type names and reports follow the UVM 1.2 reference.",
+  "description_original": "seq, comps: add uvm_push_sequencer and uvm_push_driver",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "build",
+    "passed": false,
+    "seconds": 16.6
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 1,
+    "failed": 0,
+    "seconds": 25.6
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "30seq/03push: a push sequencer and a derived push driver connected through req_port/req_export and rsp_port; items, responses, finish_item and arbitration order in the golden log.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:random-seed",
+  "project": "uvm-systemc",
+  "branch": "feature/random-seed",
+  "kind": "uvm",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "0814dcb4ce6163e808058c04057e01423a7e5866",
+  "commits": 2,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/examples_uvmsc/sequence/arbitration/golden/sc_main.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+   "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration/test.cpp",
+   "tests/tests/uvm-systemc/unit_tests/20sequences/02weighted_arbitration/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/20sequences/02weighted_arbitration/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/examples_uvmsc/sequence/arbitration",
+   "uvm-systemc/unit_tests/00basic/01random_seed",
+   "uvm-systemc/unit_tests/20sequences/01random_arbitration",
+   "uvm-systemc/unit_tests/20sequences/02weighted_arbitration"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/misc/uvm_misc.cpp",
+   "src/uvmsc/misc/uvm_misc.h",
+   "src/uvmsc/seq/uvm_sequencer_base.cpp",
+   "src/uvmsc/seq/uvm_sequencer_base.h"
+  ],
+  "scaffold": null,
+  "regolden_existing": [
+   "uvm-systemc/examples_uvmsc/sequence/arbitration"
+  ],
+  "program_outside_tests": [],
+  "description": "seq: random sequencer arbitration is biased and cannot be seeded\n\nWith SEQ_ARB_RANDOM and SEQ_ARB_STRICT_RANDOM the request which has waited the longest is never selected while another one is waiting, and SEQ_ARB_WEIGHTED is biased the same way. Creating a sequencer also resets the C library generator (rand()) of the whole program, and the seed of the arbitration cannot be changed.\n\nRequired public API (namespace uvm, available through #include <uvm>):\n  unsigned int uvm_create_random_seed(const std::string& type_id, const std::string& inst_id = \"\");  // as in UVM-SV\n  void uvm_set_random_seed(unsigned int seed);   // the global seed, uvm_global_random_seed of UVM-SV; default 1\n  unsigned int uvm_get_random_seed();\nuvm_create_random_seed() returns the same sequence of seeds for the same (type_id, inst_id) after uvm_set_random_seed() is called again with the same seed, different seeds for different pairs or a different global seed, and a new seed on each call for the same pair (seed + call count, as UVM-SV). An empty inst_id stands for \"__global__\".\n\nFor logs that are the same with every standard library, the numbers are fixed as follows:\n- the seed of a pair is the 32-bit FNV-1a hash (offset basis 2166136261 XOR the global seed, prime 16777619) of type_id + \"::\" + inst_id;\n- each sequencer has its own std::mt19937, seeded on first use with uvm_create_random_seed(get_type_name(), get_full_name()), so its selection does not depend on other components;\n- a number in [min, max] is drawn by rejection: with span = max - min + 1, draw until the value is <= 0xffffffff - (0xffffffff % span + 1) % span, and return min + value % span;\n- SEQ_ARB_RANDOM/STRICT_RANDOM pick index urandom_range(n - 1, 0) among the candidates, SEQ_ARB_WEIGHTED draws urandom_range(sum_of_priorities - 1, 0).\n\nThe golden log of examples_uvmsc/sequence/arbitration changes, because two sequences of the same priority are now really selected at random.\n\nDetails the tests rely on:\n- A number is drawn only when two or more requests are candidates; a single candidate is selected without a draw.\n- Candidates are taken in the order of the arbitration queue; SEQ_ARB_WEIGHTED selects the first candidate for which the running sum of priorities exceeds the drawn number (as UVM-SV).",
+  "description_original": "seq: fix random sequencer arbitration and make it seedable\n\nurandom_range() in uvm_sequencer_base.cpp returned rand() % (max - min) + min + 1, so it never returned min. With SEQ_ARB_RANDOM and SEQ_ARB_STRICT_RANDOM the request which waited the longest was never selected while another one was waiting, and SEQ_ARB_WEIGHTED was biased the same way. Every sequencer constructor also called srand(25), which reset the C library generator of the whole program, and the seed could not be changed.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "build",
+    "passed": false,
+    "seconds": 27.7
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 4,
+    "failed": 0,
+    "seconds": 28.0
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [
+   "re-goldens existing: uvm-systemc/examples_uvmsc/sequence/arbitration",
+   "Statement pins the generator (hash, engine, reduction) because the golden logs depend on exact numbers; decide keep or drop."
+  ],
+  "excluded": false,
+  "description_checks": "01random_seed: properties of the seed functions; 01random_arbitration/02weighted_arbitration: grant counts per sequence (weighted: the 500-priority sequence gets most, each other one at least one); arbitration example: exact grant order.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:reg-backdoor-access",
+  "project": "uvm-systemc",
+  "branch": "feature/reg-backdoor-access",
+  "kind": "uvm",
+  "base": "a895010087d9f42a5b72499169746f3eff441148",
+  "gold": "95f2f76248ade6664c6b2c4fdd1bd3b4ace56fe5",
+  "commits": 3,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/dut.h",
+   "tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/test.cpp",
+   "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch",
+   "uvm-systemc/unit_tests/70regs/30bkdr/20reg_access"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/reg/sequences/uvm_reg_mem_hdl_paths_seq.h",
+   "src/uvmsc/reg/uvm_reg.cpp",
+   "src/uvmsc/reg/uvm_reg.h"
+  ],
+  "scaffold": null,
+  "regolden_existing": [
+   "uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch"
+  ],
+  "program_outside_tests": [],
+  "description": "reg: backdoor access of registers does nothing\n\npoke(), peek() and read(), write() and mirror() with UVM_BACKDOOR of a register do not reach the design: nothing is written and nothing is read back, while memories already have a working backdoor. uvm_reg_mem_hdl_paths_seq must report no error for a register whose HDL paths the register backdoor can read.\n\nRequired, as for memories: register backdoor accesses go through the HDL paths of the register with uvm_hdl_deposit() and uvm_hdl_read(), accessing the object in the design with the type uvm_reg_data_t, including registers made of slices and registers with several copies in the design. The access returns UVM_NOT_OK when no HDL path exists for the abstraction kind, and when a slice does not lie within the register.\n\nThe test 70regs/02regs/20compare_mismatch announces a mismatch for a backdoor mirror with check that could not happen before. Its golden log was also recorded when the register map printed offset 0x0 for every register; the map now prints the offsets the registers were added with, so its golden log changes in the offset column, and with working backdoor accesses it now reports the mismatch it announces (its design registers are found by name at the path the model uses).\n\nDetails the tests rely on:\n- A slice with a non-negative offset that does not lie within the register (offset + size > number of bits of the register) is neither read nor deposited; each backdoor read or write reports once per such slice UVM_ERROR(\"RegModel\", \"HDL path slice '<full path of the slice>' (offset <offset>, size <size>) is not within the <n> bits of register '<full name>'\"), numbers in decimal, and returns UVM_NOT_OK (a peek then returns the value 0). Nothing else reports this; uvm_reg_mem_hdl_paths_seq does not.\n- When the copies of a register differ, a backdoor read reports UVM_ERROR(\"RegModel\", \"Backdoor read of register <full name> with multiple HDL copies: values are not the same: 0x<first value> at path '<first path>', and 0x<other value> at path '<other path>'. Returning first value.\"), values in lower-case hex without leading zeros, returns the value of the first copy and UVM_NOT_OK. A successful backdoor access reports nothing at the default verbosity.\n- Do not change the name, reports or texts of uvm_reg_mem_hdl_paths_seq; only its outcome for readable register paths changes.\n- peek() and poke() of a register without HDL path and without user-defined backdoor report UVM_ERROR(\"RegModel\", \"No backdoor access available to peek register '<full name>'\") (respectively \"to poke\") and return UVM_NOT_OK; the backdoor read and write themselves add no report for a missing path.",
+  "description_original": "tests: fix the 20compare_mismatch register test\n\nThe golden log was recorded when the register map printed offset 0x0 for every register. The map now prints the offsets the registers were added with, so the test fails on every platform. Update the golden log; only the offset column changes.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 2,
+    "failed": 2,
+    "seconds": 30.2
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 2,
+    "failed": 0,
+    "seconds": 30.8
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [
+   "re-goldens existing: uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch",
+   "Re-goldens 20compare_mismatch; its test.cpp also changes (hidden), so the agent gets the new test program at grading."
+  ],
+  "excluded": false,
+  "description_checks": "30bkdr/20reg_access: poke/peek, backdoor write/read and mirror of registers incl. slices and copies; 20compare_mismatch: updated offsets and the backdoor mirror mismatch error.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:reg-transaction-order-policy",
+  "project": "uvm-systemc",
+  "branch": "feature/reg-transaction-order-policy",
+  "kind": "uvm",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "c55a991369b76cb94b74bbb65d09cd230dae77d9",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/70regs/02regs/40order_policy"
+  ],
+  "gold_source_files": [
+   "msvc16/uvmsc/uvm-systemc.vcxproj",
+   "src/uvmsc/reg/CMakeLists.txt",
+   "src/uvmsc/reg/files.am",
+   "src/uvmsc/reg/uvm_reg_layer.h",
+   "src/uvmsc/reg/uvm_reg_map.cpp",
+   "src/uvmsc/reg/uvm_reg_map.h",
+   "src/uvmsc/reg/uvm_reg_transaction_order_policy.h"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "reg: uvm_reg_transaction_order_policy is missing\n\nA register wider than the bus takes several bus transactions. In UVM-SV a policy set on the map with set_transaction_order_policy() may reorder them before they are run; UVM-SystemC has no such policy.\n\nRequired public API (namespace uvm, available through #include <uvm>), following UVM 1.2:\n  class uvm_reg_transaction_order_policy : public uvm_object\n    explicit uvm_reg_transaction_order_policy(const std::string& name = \"policy\");\n    virtual void order(std::vector<uvm_reg_bus_op>& q) = 0;\n  uvm_reg_map::set_transaction_order_policy(uvm_reg_transaction_order_policy* pol);\n  uvm_reg_transaction_order_policy* uvm_reg_map::get_transaction_order_policy() const;\nThe map builds the transactions of a value in the order of their addresses, gives them to the policy, and then runs them in the order the policy leaves. Unlike UVM-SV, the data of each read transaction goes to its own bytes of the value whatever the order, so a policy does not change the value read. A policy that leaves an address the map did not build is reported as an error and the data of that transaction is not used.\n\nDetails the tests rely on:\n- The error is UVM_ERROR with id RegMem and the text: The transaction order policy of map '<full name of the map>' returned a read at address 0x<address in lowercase hex>, which is not one of the addresses of the access; its data is not used. It is reported once per such transaction, the transaction is still run on the bus, and the bytes it would have filled stay 0.",
+  "description_original": "reg: add uvm_reg_transaction_order_policy\n\nA register which is wider than the bus takes several bus transactions. As in UVM-SV, a policy set on the map with set_transaction_order_policy() may now reorder them before they are run: the map first builds the transactions of a value in the order of their addresses, gives them to the policy, and then runs them.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "build",
+    "passed": false,
+    "seconds": 14.6
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 1,
+    "failed": 0,
+    "seconds": 15.9
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "70regs/02regs/40order_policy: a reversing policy on wide register and memory writes/reads (bus order and values in the log), and a bad policy that produces an unknown address (error report).",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:tlm-fifos-comparators",
+  "project": "uvm-systemc",
+  "branch": "feature/tlm-fifos-comparators",
+  "kind": "uvm",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "0164557ae6e5b5af7d07286eedfc18ddf0357a5f",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+   "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo/test.cpp",
+   "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo",
+   "uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo",
+   "uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator"
+  ],
+  "gold_source_files": [
+   "msvc16/uvmsc/uvm-systemc.vcxproj",
+   "src/uvmsc/comps/CMakeLists.txt",
+   "src/uvmsc/comps/files.am",
+   "src/uvmsc/comps/uvm_comps.h",
+   "src/uvmsc/comps/uvm_in_order_comparator.h",
+   "src/uvmsc/comps/uvm_pair.h",
+   "src/uvmsc/comps/uvm_policies.h",
+   "src/uvmsc/tlm1/CMakeLists.txt",
+   "src/uvmsc/tlm1/files.am",
+   "src/uvmsc/tlm1/uvm_tlm1.h",
+   "src/uvmsc/tlm1/uvm_tlm_fifos.h"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "tlm1, comps: uvm_tlm_fifo, uvm_tlm_analysis_fifo and the in-order comparators are missing\n\nA test bench has to use tlm::tlm_fifo and tlm::tlm_analysis_fifo directly and write its own compare loop: the UVM FIFOs and comparator components are not available.\n\nRequired public API (namespace uvm, available through #include <uvm>), following the SystemVerilog implementation:\n- template <typename T> class uvm_tlm_fifo, a tlm::tlm_fifo<T> with the exports put_export, blocking_put_export, nonblocking_put_export, get_peek_export and the other get/peek export aliases of UVM-SV, the analysis ports put_ap and get_ap, and is_empty(), is_full(), flush(), try_put(), can_put(), try_get(), can_get(), try_peek(), can_peek(), used(), size(), is_unbounded(). Constructors uvm_tlm_fifo(const char* name, int size = 1) and uvm_tlm_fifo(int size); size 0 means without limit.\n- template <typename T> class uvm_tlm_analysis_fifo: a uvm_tlm_fifo without limit implementing the analysis interface, with analysis_export, constructed with a name only.\n- uvm_in_order_comparator<T, comp_type, convert, pair_type>, uvm_in_order_built_in_comparator<T>, uvm_in_order_class_comparator<T>, each constructed with a uvm_component_name and with before_export, after_export and pair_ap, with the public data members int m_matches and m_mismatches, and flush(), which sets both to 0; reports \"Comparator Match\" (UVM_INFO) and \"Comparator Mismatch\" (UVM_WARNING) with the texts of the reference.\n- The policy classes uvm_built_in_comp, uvm_built_in_converter, uvm_class_comp, uvm_class_converter and the pairs uvm_built_in_pair<T1, T2> and uvm_class_pair<T1, T2> (members first and second).\nDifferences with SystemVerilog the tests rely on: the FIFOs are not components but named channels created inside a component or module, constructed with a name and a size; a port can be connected to the FIFO or to one of its exports. size() is that of tlm::tlm_fifo and returns a negative value for a FIFO without limit (is_unbounded() tests it). A transaction can be retrieved, and a freed place reused, from the next delta cycle, as for tlm::tlm_fifo; flush() does not remove a transaction put in the current delta cycle. Transactions are passed by value and the classes are not registered with the factory.\n\nDetails the tests rely on:\n- get_type_name() returns \"uvm::uvm_tlm_fifo\" and \"uvm::uvm_tlm_analysis_fifo\" for the FIFOs, and the strings of the reference for the comparators and pairs (\"uvm_in_order_built_in_comparator #(T)\", \"uvm_in_order_class_comparator #(T)\", ...).\n- is_full() is true when the FIFO has a limit and a put would not succeed now (!can_put()), so it remains true in the delta cycle of a get or flush even though used() has dropped; is_empty() is used() == 0.\n- get(T&) and peek(T&) can be called on the FIFO itself, next to try_get(T&) and try_peek(T&); is_empty, is_full, is_unbounded, used, size, can_put, can_get and can_peek are const.\n- uvm_class_pair<T1, T2 = T1>(name = \"\") and (name, const T1& first, const T2& second); uvm_built_in_pair<T1 = int, T2 = T1>(name = \"\") with first and second value-initialised. compare(), copy() and clone() work on pairs (clone returns a new pair); convert2string() gives \"pair : <first>, <second>\" using convert2string of the members, and \"built-in pair : <first>, <second>\" using operator<<.\n- Any number of FIFOs can be created in the same component, and a comparator in any component, without SystemC or UVM warnings in the log (object names must not clash).\n- The comparator reports without file and line: info id \"Comparator Match\" with the text of the before transaction, warning id \"Comparator Mismatch\" with \"<after> differs from <before>\"; then it writes a pair with first = after, second = before to pair_ap. put_ap is written for each successful put/try_put, get_ap for each successful get/try_get, not for peek or flush.",
+  "description_original": "tlm1, comps: add uvm_tlm_fifo, uvm_tlm_analysis_fifo and the in-order comparators\n\nThe classes uvm_tlm_fifo and uvm_tlm_analysis_fifo and the comparator components of UVM were not available. A test bench had to use tlm::tlm_fifo and tlm::tlm_analysis_fifo directly and write its own compare loop.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "build",
+    "passed": false,
+    "seconds": 14.5
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 3,
+    "failed": 0,
+    "seconds": 15.3
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [
+   "Large API; exact export names beyond those listed come from the reference."
+  ],
+  "excluded": false,
+  "description_checks": "01tlm_fifo: bounded/unbounded/unnamed FIFOs, nonblocking calls, analysis ports, delta-cycle behaviour; 02analysis_fifo; 03in_order_comparator: built-in and class comparators, match/mismatch reports.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:uvm-barrier",
+  "project": "uvm-systemc",
+  "branch": "feature/uvm-barrier",
+  "kind": "uvm",
+  "base": "174aa6069c1e9b770b40511b54ee6d48db303934",
+  "gold": "cde2b9aa62c97847829dc4a409806f51bee054cc",
+  "commits": 2,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/examples/simple/factory/basic/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/11barrier/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/00basic/11barrier/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/examples/simple/factory/basic",
+   "uvm-systemc/unit_tests/00basic/11barrier"
+  ],
+  "gold_source_files": [
+   "msvc16/uvmsc/uvm-systemc.vcxproj",
+   "src/uvmsc/base/CMakeLists.txt",
+   "src/uvmsc/base/files.am",
+   "src/uvmsc/base/uvm_barrier.cpp",
+   "src/uvmsc/base/uvm_barrier.h",
+   "src/uvmsc/base/uvm_base.h"
+  ],
+  "scaffold": null,
+  "regolden_existing": [
+   "uvm-systemc/examples/simple/factory/basic"
+  ],
+  "program_outside_tests": [],
+  "description": "base: uvm_barrier and uvm_barrier_pool are missing\n\nuvm_barrier lets a set of processes wait until as many of them as its threshold have arrived, and then releases them together. UVM-SystemC does not have it.\n\nRequired public API (namespace uvm, available through #include <uvm>), following UVM 1.2:\n  class uvm_barrier : public uvm_object    (registered with the factory, UVM_OBJECT_UTILS)\n    explicit uvm_barrier(const std::string& name = \"\", int threshold = 0);\n    virtual void wait_for();\n    virtual void reset(bool wakeup = true);\n    virtual void set_auto_reset(bool value = true);\n    virtual void set_threshold(int threshold);\n    virtual int get_threshold() const;\n    virtual int get_num_waiters() const;\n    virtual void cancel();\n  typedef uvm_object_string_pool<uvm_barrier> uvm_barrier_pool;\nBehaviour, reports and print format follow the UVM 1.2 reference. The header has to be installed with the library. The examples/simple/factory/basic example prints \"All types registered with the factory: <n> total\"; every new class registered with the factory raises that count, so its golden log changes with it.\n\nDetails the tests rely on:\n- Processes still waiting when reset(false) is called are not woken by that reset nor by any later release of the barrier; they stay blocked.\n- do_print() prints threshold and num_waiters as 32-bit decimal fields of type int, and at_threshold and auto_reset as 1-bit binary fields of type bit, in this order.\n- cancel() only decrements the number of waiters; set_threshold() releases the waiters at once when the new threshold is not above their number (as in the UVM reference).",
+  "description_original": "base: add uvm_barrier and uvm_barrier_pool\n\nuvm_barrier lets a set of processes wait until as many of them as its threshold have arrived, and then releases them together. It is built on uvm_event as in the UVM reference implementation, and registered with the factory, so the factory example lists one type more. uvm_barrier_pool is the pool of barriers by name.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "build",
+    "passed": false,
+    "seconds": 14.3
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 2,
+    "failed": 0,
+    "seconds": 14.6
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [
+   "re-goldens existing: uvm-systemc/examples/simple/factory/basic"
+  ],
+  "excluded": false,
+  "description_checks": "00basic/11barrier: threshold release, automatic reset, reset with/without wakeup, cancel, set_threshold below the waiters, the pool; factory/basic: count +1.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:reg-field-full-width",
+  "project": "uvm-systemc",
+  "branch": "fix/reg-field-full-width",
+  "kind": "uvm",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "142b260b9bf014d6d96dd2e1f380af2fa9ab7e29",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/70regs/01fields/20full_width/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/70regs/01fields/20full_width/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/70regs/01fields/20full_width"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/reg/uvm_reg_field.cpp",
+   "src/uvmsc/reg/uvm_vreg_field.cpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "reg: a 64-bit field rejects every nonzero value\n\nuvm_reg_field::set(), poke() and write() and the uvm_vreg_field accessors report every nonzero value written to a field of 64 bits as too large for the field, and do not apply it. Narrower fields work.\n\nRequired: every value that fits into the field is accepted, for every field size up to 64 bits; values with bits set above a narrower field are still reported. The warning of set() prints the whole value in hexadecimal after 0x (it currently prints a decimal number after 0x). For example, set(0x1ff) on an 8-bit field named full reports the warning [RegModel] \"Specified value (0x1ff) greater than field 'full' size (8 bits)\" (lowercase hex without leading zeros) and, as before, keeps only the low 8 bits.",
+  "description_original": "reg: accept every value of a field which is 64 bits wide\n\nuvm_reg_field::set(), poke() and write() and the uvm_vreg_field accessors checked whether a value fits into the field with value >> m_size. For a 64 bit field this shifts a 64 bit value by 64, which is undefined; on common platforms it returns the value itself, so every nonzero value was reported as too large.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 1,
+    "failed": 1,
+    "seconds": 14.3
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 1,
+    "failed": 0,
+    "seconds": 14.4
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "70regs/01fields/20full_width: set/poke/write of a 64-bit and a narrow field, the warning text for an oversized value.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:reg-map-clone",
+  "project": "uvm-systemc",
+  "branch": "fix/reg-map-clone",
+  "kind": "uvm",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "e969e92cf6d7ee072f67dc0e919e3bf4765ef516",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/70regs/03maps/10clone/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/70regs/03maps/10clone/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/70regs/03maps/10clone"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/reg/uvm_reg_map.cpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "uvm_reg_map: clone() fails silently\n\nuvm_reg_map::clone() returns a null pointer without any report, so a caller only finds out that the map was not cloned when it uses the result. The other register model classes (register, field, memory, register file, block, virtual register and virtual field) report a fatal error in clone(), and so does uvm_reg_map::clone() in the UVM 1800.2 reference implementation.\n\nRequired: uvm_reg_map::clone() reports UVM_FATAL with the id UVM/REGMAP/NOCLONE and the text\n  uvm_reg_map does not support clone()\nand returns a null pointer.",
+  "description_original": "uvm_reg_map: report a fatal error in clone()\n\nuvm_reg_map::clone() silently returned a null pointer, so a caller only found out that the map had not been cloned when it used the result. The other register model classes (register, field, memory, register file, block, virtual register and virtual field) report a fatal error in clone(), and so does uvm_reg_map::clone() in the UVM 1800.2 reference implementation.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 1,
+    "failed": 1,
+    "seconds": 14.3
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 1,
+    "failed": 0,
+    "seconds": 14.2
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "70regs/03maps/10clone: cloning a map reports the UVM/REGMAP/NOCLONE fatal (caught by a report catcher) and returns null.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:sequencer-rsp-export",
+  "project": "uvm-systemc",
+  "branch": "fix/sequencer-rsp-export",
+  "kind": "uvm",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "6b5819930a528dc68d0ee673ba1cfc5da3a8013a",
+  "commits": 1,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/30seq/04rsp_export/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/30seq/04rsp_export/test.cpp"
+  ],
+  "tests": [
+   "uvm-systemc/unit_tests/30seq/04rsp_export"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/seq/uvm_sequencer_base.cpp",
+   "src/uvmsc/seq/uvm_sequencer_base.h",
+   "src/uvmsc/seq/uvm_sequencer_param_base.h"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "seq: responses written to the rsp_export of a sequencer are lost\n\nA driver may send its responses through its rsp_port, connected to the rsp_export of the sequencer, instead of calling put_response(). The sequencer ignores them, so get_response() in the sequence never returns.\n\nRequired, as in UVM-SV: a response written to rsp_export reaches the sequence like one passed to put_response(). The driver may write a local item that is destroyed right after write(); the sequence still gets the response with get_response(), including the fields of the derived item class. Responses written to rsp_export are counted by get_num_rsps_received() like those passed to put_response().",
+  "description_original": "seq: deliver the responses written to the rsp_export of a sequencer\n\nA driver may send its responses through its rsp_port, which is connected to the rsp_export of the sequencer, instead of calling put_response(). The sequencer passed them to analysis_write(), which did nothing, so get_response() in the sequence never returned.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 1,
+    "failed": 1,
+    "seconds": 14.5
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 1,
+    "failed": 0,
+    "seconds": 14.4
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "30seq/04rsp_export: a driver writes responses to rsp_port; the sequence gets them with get_response() and sees the derived fields.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "crave:bdd-solver-odr",
+  "project": "crave",
+  "branch": "fix/bdd-solver-odr",
+  "kind": "constraint",
+  "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+  "gold": "09ba7fe142bb9d75c2ef590b2c46652959cac3a1",
+  "commits": 3,
+  "hidden_files": [
+   "crave/tests/CMakeLists.txt",
+   "crave/tests/core/solver_independent_tests.cpp",
+   "crave/tests/core/test_BddSampler.cpp",
+   "crave/tests/core/test_Distribution.cpp",
+   "crave/tests/core/test_UserConstraint.cpp",
+   "crave/tests/sysc/process_stability.cmake",
+   "crave/tests/sysc/process_stability.cpp"
+  ],
+  "tests": [
+   "failed_shapes_depend_on_max_nodes",
+   "failed_shapes_do_not_displace_samplers",
+   "get_leaves_random_numbers_unchanged",
+   "many_objects_share_samplers",
+   "no_sampler_for_complex_constraints",
+   "samples_all_solutions",
+   "samples_wide_variable",
+   "shared_by_constraints_of_the_same_shape",
+   "single_variable_constraint_spread",
+   "single_variable_constraint_spread_64_bits",
+   "unused_samplers_are_released"
+  ],
+  "gold_source_files": [
+   "crave/metaSMT/src/metaSMT/backend/CUDD_Context.hpp",
+   "crave/metaSMT/src/metaSMT/backend/CUDD_Distributed.hpp",
+   "crave/src/CMakeLists.txt",
+   "crave/src/crave/backend/FactoryMetaSMT.hpp",
+   "crave/src/crave/backend/VariableDefaultSolver.hpp",
+   "crave/src/lib/BddSampler.cpp",
+   "crave/src/lib/BddSampler.hpp",
+   "crave/src/lib/ComplexityEstimationVisitor.cpp",
+   "crave/src/lib/VariableDefaultSolver.cpp",
+   "crave/src/lib/metaSMTNodeVisitor.cpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "Constraints on a single variable are never sampled with BDDs\n\nVariableDefaultSolver is meant to sample the solutions of the constraints on a single variable with a BDD solver (CUDD), so that such a variable gets different values in different runs. Even when CRAVE is built with CUDD, no BDD sampler is ever created for such a variable, so it gets the same value in every run. Enabling them as they are is not an option: every variable would get a CUDD manager of its own (about 8 MB each), sampling is not uniform for BDDs with more than 32 variables (for a 64-bit x >= 100 the bits 31..7 are practically always 0), and multiplications, divisions and modulo by a constant are estimated as cheap although their BDDs grow exponentially with the bit size.\n\nRequired internal API, which the hidden tests use directly:\n- static bool FactoryMetaSMT::isDefined(SolverTypes type) returns whether CRAVE was built with that backend (e.g. CUDD); it must be usable from code that only includes <crave/ConstrainedRandom.hpp>.\n- static VariableDefaultSolver::complexity_limit_for_bdd: constraints whose estimated complexity exceeds it get no BDD. For multiplication, division and modulo the complexity is the product of the complexities of the operands; a constant operand is counted with the complexity of the other operand (8-bit x * 10 -> 64, constant * constant -> 0), and the product is doubled when both operands are non-constant (8-bit x * y -> 128).\n- A new header crave/src/lib/BddSampler.hpp (included by the tests as <lib/BddSampler.hpp>) with\n    namespace crave { class BddSampler {\n     public:\n      static std::shared_ptr<BddSampler> get(std::vector<NodePtr> const& constraints, bool create = true);\n      bool sample(std::string* bits);    // one solution, equally likely, most significant bit first\n      static std::size_t count();        // samplers that currently exist\n      static unsigned max_nodes;         // limit for the number of nodes of a BDD\n      static unsigned max_recent;        // most recently requested samplers kept while unused\n    }; }\n  get() returns the sampler for the conjunction of constraints on one variable, leaving out constraints over the complexity limit; it returns null when CRAVE has no CUDD, no constraint is left, the constraints have no solution, the BDD would need more than max_nodes nodes, or create is false and no such sampler exists. Constraints of the same shape (differing only in the variable) share one sampler; unused samplers are released except the max_recent most recent ones. A shape that failed is remembered for the current max_nodes (and retried after max_nodes changes) without displacing existing samplers. get() leaves crave::rng unchanged; sample() draws from it. Sampling works for any number of BDD variables.\n\nDetails the tests rely on:\n- max_nodes limits the nodes that are alive in the BDD manager while the BDD is built, intermediate results included; building stops as soon as the limit is exceeded. Example: with max_nodes = 2000 and no complexity limit neither x * 12345 == c (32 bits) nor (x * x) * x != c (16 bits) gets a sampler.\n- Defaults: BddSampler::max_nodes = 100000, BddSampler::max_recent = 16, VariableDefaultSolver::complexity_limit_for_bdd = 400 (unsigned, public, writable at run time).\n- sample() returns true and sets *bits to one character per bit of the variable (length = bit size), most significant bit first; a bit that is free may be given as a character other than '0' or '1', the caller then chooses it at random.",
+  "description_original": "CUDD_Distributed: sample solutions of BDDs with more than 32 variables\n\nThe solutions below a node were counted with 32 bit integers, which overflow for BDDs with more than 32 variables. The branches were then chosen with wrong probabilities: for a 64 bit variable with x >= 100 the bits 31..7 of the solutions were practically always 0.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "build",
+    "passed": false,
+    "seconds": 172.4
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 11,
+    "failed": 0,
+    "seconds": 200.2
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [
+   "hidden tests include the new internal header lib/BddSampler.hpp: a refactor task, statement must name it",
+   "Refactor task: the hidden tests use the new internal header lib/BddSampler.hpp, so the statement prescribes its interface.",
+   "replayed onto the host build base (original base/gold in replay)"
+  ],
+  "excluded": false,
+  "description_checks": "11 BddSampler/Distribution/UserConstraint cases: all solutions sampled, 64-bit spread, sharing by shape, release with max_recent, complexity limit, rng untouched by get(), failed-shape bookkeeping, single-variable spread for 32 and 64 bits.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "replay": {
+   "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+   "orig_gold": "49da55ab66dc898aa4b77eda559e7c03b3cfc9ea",
+   "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+   "build_branches": {
+    "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+    "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+    "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+    "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+    "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+    "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+    "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+    "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+    "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+   },
+   "conflicts_resolved": [
+    "49da55ab6"
+   ],
+   "changed_lines_identical": true
+  },
+  "repo": "~/.cache/scbench/replay/crave/src",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "crave:default-dist-bdd",
+  "project": "crave",
+  "branch": "fix/default-dist-bdd",
+  "kind": "constraint",
+  "base": "09ba7fe142bb9d75c2ef590b2c46652959cac3a1",
+  "gold": "86123447f46ba64a19324d379aed21282038b61f",
+  "commits": 1,
+  "hidden_files": [
+   "crave/tests/experimental/test_ExperimentalDistribution.cpp"
+  ],
+  "tests": [
+   "complex_constraint_by_constant",
+   "complex_constraint_spread",
+   "constrained_variable_spread",
+   "constrained_variable_spread_64_bits",
+   "constrained_variable_spread_randomize_with",
+   "constrained_variable_user_dist",
+   "constrained_variable_user_dist_randomize_with",
+   "many_items_share_samplers"
+  ],
+  "gold_source_files": [
+   "crave/src/crave/backend/VariableDefaultSolver.hpp",
+   "crave/src/crave/experimental/SystemC.hpp",
+   "crave/src/crave/experimental/Variable.hpp",
+   "crave/src/crave/frontend/Distribution.hpp",
+   "crave/src/crave/ir/Context.hpp",
+   "crave/src/crave/ir/VariableContainer.hpp",
+   "crave/src/lib/VariableDefaultSolver.cpp",
+   "crave/src/lib/VariableSolver.cpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "The default distribution stops constrained variables from being spread\n\nEvery crv_variable has a default distribution over the complete range of its type. A crv_variable with a constraint of its own, e.g. v() <= 10, always gets the same value (0 for v() <= 10, 6 for randomize_with(v() > 5)), although the same constraint on a randv/Variable is spread by BDD sampling. An inline distribution given to randomize_with() for such a variable is skewed: with dist(v(), range(6, 10)) the five values are not equally likely.\n\nRequired: the values of a variable with constraints of its own are spread over the solutions of those constraints, for 32 and 64-bit variables, with randomize() and randomize_with(). Weighted and inline distributions of the user are still met. A variable without constraints of its own, or whose constraints are too complex for a BDD, still gets its values from the default distribution. Items with the same constraints share their BDD samplers. It is not required that the solutions of constraints between several variables become equally likely.",
+  "description_original": "Do not let the default distribution disable BDD sampling\n\nEvery crv_variable has a default distribution over the complete range of its type. The solver treated it like a distribution given by the user: no BDD sampler was used for the variable, and the only source of randomness was the suggestion \"variable == value drawn from the complete range\". With a constraint like v() <= 10 this suggestion practically never holds and is dropped, so the variable always got the same value (0 for v() <= 10, 6 for randomize_with(v() > 5)).",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 8,
+    "failed": 3,
+    "seconds": 176.8
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 8,
+    "failed": 0,
+    "seconds": 177.1
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [
+   "replayed onto the host build base (original base/gold in replay)"
+  ],
+  "excluded": false,
+  "description_checks": "8 Distribution_t cases: spread (>= 9 distinct values, 5 for randomize_with(v() > 5) in a small range) for 32/64-bit, user and inline distributions within bounds, complex constraints keep the default distribution, shared samplers.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "replay": {
+   "orig_base": "49da55ab66dc898aa4b77eda559e7c03b3cfc9ea",
+   "orig_gold": "a712ee8c216308b9f08a8975d06847cc477427ca",
+   "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+   "build_branches": {
+    "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+    "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+    "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+    "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+    "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+    "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+    "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+    "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+    "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+   },
+   "conflicts_resolved": [
+    "49da55ab6"
+   ],
+   "changed_lines_identical": true
+  },
+  "repo": "~/.cache/scbench/replay/crave/src",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "crave:if-then-else-integer-operands",
+  "project": "crave",
+  "branch": "fix/if-then-else-integer-operands",
+  "kind": "constraint",
+  "base": "d9aaff993ae00694f1b1f333613c5b1a91861271",
+  "gold": "3f3d3b09bcc83be91eaf03b1b5595a4f8165a1a4",
+  "commits": 1,
+  "hidden_files": [
+   "crave/tests/core/test_Operators.cpp",
+   "crave/tests/experimental/test_ExperimentalOperators.cpp"
+  ],
+  "tests": [
+   "if_then_else_int_t1",
+   "if_then_else_mixed_branches",
+   "if_then_int_t1"
+  ],
+  "gold_source_files": [
+   "crave/src/lib/FixWidthVisitor.cpp",
+   "crave/src/lib/metaSMTNodeVisitorImpl.hpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "if_then and if_then_else crash with integer operands\n\nThe solver backends expect a boolean condition in if_then and if_then_else, so an integer condition such as if_then(x(), ...) crashes Z3 with a segmentation fault and CUDD with boost::bad_get. if_then_else with integer branches, such as if_then_else(c, x(), x() + 1u) == 0u, crashes as well.\n\nRequired: an integer condition is true when it is not zero, as in C++ (and as the logical operators already treat integer operands). An if_then_else with integer branches has the width of its wider branch, the narrower branch extended to it, and is signed when a branch is signed. Mixing a boolean and an integer branch throws std::runtime_error instead of crashing the solver.\n\nDetails the tests rely on:\n- The exception is thrown when the constraint is added (e.g. by gen(if_then_else(c, f, x) == 1u)), like the existing error for an invalid bitslice, not at next().",
+  "description_original": "Accept integer operands of if_then and if_then_else\n\nThe solver backends expect a boolean condition in if_then and if_then_else, so an integer condition such as if_then(x(), ...) crashed Z3 with a segmentation fault and CUDD with boost::bad_get. As for the logical operators, compare an integer condition with zero, as C++ does.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 4,
+    "failed": 4,
+    "seconds": 174.4
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 4,
+    "failed": 0,
+    "seconds": 175.9
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [
+   "replayed onto the host build base (original base/gold in replay)"
+  ],
+  "excluded": false,
+  "description_checks": "4 cases (core with Z3 and experimental API): integer conditions in if_then/if_then_else, integer branches of different widths/signedness, std::runtime_error for mixed branches.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "replay": {
+   "orig_base": "9661da26c07a33040d422c686349ca4b4d7b4322",
+   "orig_gold": "826ec5e5d616decc5f0967b25e6f128c53c5a6e5",
+   "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+   "build_branches": {
+    "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+    "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+    "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+    "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+    "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+    "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+    "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+    "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+    "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+   },
+   "conflicts_resolved": [],
+   "changed_lines_identical": true
+  },
+  "repo": "~/.cache/scbench/replay/crave/src",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "crave:logical-operators-on-integers",
+  "project": "crave",
+  "branch": "fix/logical-operators-on-integers",
+  "kind": "constraint",
+  "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+  "gold": "d9aaff993ae00694f1b1f333613c5b1a91861271",
+  "commits": 1,
+  "hidden_files": [
+   "crave/tests/experimental/test_ExperimentalOperators.cpp"
+  ],
+  "tests": [
+   "logical_int_operands_t1",
+   "logical_not_t3"
+  ],
+  "gold_source_files": [
+   "crave/src/crave/ir/visitor/FixWidthVisitor.hpp",
+   "crave/src/lib/FixWidthVisitor.cpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "Logical operators reject integer operands\n\nThe solver backends define !, && and || on booleans only, so a constraint such as !(x() & (x() - 1)) on an integer variable makes Z3 throw a sort mismatch exception (CRAVE issue #20).\n\nRequired: an integer operand of !, && and || is true when it is not zero, as in C++.",
+  "description_original": "Accept integer operands of logical operators\n\nThe solver backends define !, && and || on booleans only, so a constraint such as !(x() & (x() - 1)) on an integer variable made Z3 throw a sort mismatch exception.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 2,
+    "failed": 2,
+    "seconds": 192.6
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 2,
+    "failed": 0,
+    "seconds": 174.0
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [
+   "replayed onto the host build base (original base/gold in replay)"
+  ],
+  "excluded": false,
+  "description_checks": "2 experimental-API cases: !(int expression) and && / || with integer operands give the C++ results.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "replay": {
+   "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+   "orig_gold": "9661da26c07a33040d422c686349ca4b4d7b4322",
+   "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+   "build_branches": {
+    "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+    "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+    "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+    "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+    "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+    "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+    "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+    "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+    "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+   },
+   "conflicts_resolved": [],
+   "changed_lines_identical": true
+  },
+  "repo": "~/.cache/scbench/replay/crave/src",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "crave:vector-randomization",
+  "project": "crave",
+  "branch": "fix/vector-randomization",
+  "kind": "constraint",
+  "base": "09ba7fe142bb9d75c2ef590b2c46652959cac3a1",
+  "gold": "baa01c7671ad3879124d05f8a38cd0c46227fd4f",
+  "commits": 3,
+  "hidden_files": [
+   "crave/tests/experimental/test_ExperimentalVector_Constraint.cpp"
+  ],
+  "tests": [
+   "vector_element_spread",
+   "vector_element_spread_64_bits",
+   "vector_index_constraint",
+   "vector_shared_sampler",
+   "vector_size_only",
+   "vector_sorted"
+  ],
+  "gold_source_files": [
+   "crave/src/crave/backend/Generator.hpp",
+   "crave/src/crave/backend/VectorGenerator.hpp",
+   "crave/src/lib/Generator.cpp",
+   "crave/src/lib/VectorGenerator.cpp",
+   "crave/src/lib/metaSMTNodeVisitorImpl.hpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "crv_vector elements are not randomized\n\nTwo problems with vectors:\n- A crv_vector in a crv_sequence_item which only has a constraint on its size, or no constraint at all next to other constraints of the item, is never generated: it stays empty and the size constraint is not met.\n- The elements of a constrained vector get the same values in every run: with foreach(v(), v()[_i] <= 0x7f) all elements are always 0.\n\nRequired: such vectors are generated with their size constraint met, and each element is spread over the solutions of its own constraints (as single variables already are); elements with the same constraints share one BDD sampler: a vector adds at most one sampler to BddSampler::count() per distinct element constraint. If the constraints depend on the index, a vector creates at most 16 samplers; the other elements are left to the solver. The elements of a vector without element constraints get random values over the whole range of the element type. Constraints between elements still hold. A vector whose sampled element values mostly contradict a constraint between elements (100 elements, strictly increasing, each <= 100000) must still be randomized quickly; every test has a timeout of 60 s.",
+  "description_original": "Generate vectors without element constraints in a crv_sequence_item\n\nA crv_vector registers itself with Generator::addVecId() when the generator of a crv_sequence_item is built. The first call of next() or nextCov() then finds changed constraints and calls reset(), which also forgot these vectors again. A vector which only has a constraint on its size, or no constraint at all next to other constraints of the item, was therefore never generated: it stayed empty and the size constraint was not met.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 6,
+    "failed": 3,
+    "seconds": 235.2
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 6,
+    "failed": 0,
+    "seconds": 304.9
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [
+   "replayed onto the host build base (original base/gold in replay)"
+  ],
+  "excluded": false,
+  "description_checks": "6 vector cases: size-only vector in a sequence item, element spread for 32/64-bit elements, index constraints, elements differ.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "replay": {
+   "orig_base": "49da55ab66dc898aa4b77eda559e7c03b3cfc9ea",
+   "orig_gold": "def520b811c27d94a85efca46a415d49b00aaa3a",
+   "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+   "build_branches": {
+    "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+    "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+    "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+    "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+    "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+    "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+    "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+    "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+    "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+   },
+   "conflicts_resolved": [
+    "49da55ab6"
+   ],
+   "changed_lines_identical": true
+  },
+  "repo": "~/.cache/scbench/replay/crave/src",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "fc4sc:merge-instances",
+  "project": "fc4sc",
+  "branch": "feature/merge-instances",
+  "kind": "coverage",
+  "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+  "gold": "aa571f1771f41ef2203053457a182c647c9d0a6d",
+  "commits": 2,
+  "hidden_files": [
+   "test/fc4sc/merge_instances_test.cpp"
+  ],
+  "tests": [
+   "merge_instances.coverpoint_bins_are_merged",
+   "merge_instances.cross_bins_are_merged",
+   "merge_instances.goal_of_the_type_applies",
+   "merge_instances.hits_are_added_for_at_least",
+   "merge_instances.weighted_average_by_default",
+   "merge_instances.written_to_ucis_xml"
+  ],
+  "gold_source_files": [
+   "includes/fc4sc_master.hpp",
+   "includes/fc4sc_options.hpp",
+   "includes/xml_printer.hpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "type_option().merge_instances is ignored\n\nThe type coverage of a covergroup is always the weighted average of the coverage of its instances; type_option().merge_instances has no effect.\n\nRequired, as in SystemVerilog: with merge_instances set, the type coverage is computed on the union of the bins of all enabled instances: bins of the same name in a coverpoint are one bin and their hits are added (so at_least applies to the sum), and cross bins are merged by the names of the coverpoint bins they are made of. The goal and weight of the type apply as before, and get_coverage(hit, total) gives the number of merged bins. The option is written to the options of each covergroup instance in the UCIS XML file (attribute merge_instances). Without the option the weighted average stays.\n\nDetails the tests rely on:\n- The attribute is written as merge_instances=\"true\" or merge_instances=\"false\", like per_instance.\n- With merge_instances the type coverage is the average over the coverpoints and crosses of their merged coverage; the total of a merged cross is the product of the bin counts of its coverpoints.",
+  "description_original": "Merge the instances of a covergroup type for type_option.merge_instances\n\nThe type coverage of a covergroup was always computed as the weighted average of the coverage of its instances, and merge_instances was not used. With merge_instances set, the type coverage is now computed on the union of the bins of all enabled instances: bins of the same name in a coverpoint are one bin and their hits are added up, and cross bins are merged by the names of the coverpoint bins they are made of. The goal and weight of the type apply as before, and get_coverage(hit, total) gives the number of merged bins.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 6,
+    "failed": 5,
+    "seconds": 27.3
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 6,
+    "failed": 0,
+    "seconds": 69.3
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "6 merge_instances cases: default average, merged coverpoint bins, hits added for at_least, merged cross bins, type goal, merge_instances in the XML.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "fc4sc:transition-bins",
+  "project": "fc4sc",
+  "branch": "feature/transition-bins",
+  "kind": "coverage",
+  "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+  "gold": "4ac3c1e0997d9a36b1483d19f407901111905170",
+  "commits": 10,
+  "hidden_files": [
+   "test/fc4sc/transition_bin_test.cpp"
+  ],
+  "tests": [
+   "transition_bin.bad_transitions",
+   "transition_bin.bool_type",
+   "transition_bin.cross",
+   "transition_bin.declared_before_value_bins",
+   "transition_bin.expansion_is_bounded",
+   "transition_bin.hit_once_per_sample",
+   "transition_bin.ignore",
+   "transition_bin.ignored_transitions",
+   "transition_bin.ignored_values",
+   "transition_bin.illegal",
+   "transition_bin.illegal_values",
+   "transition_bin.mixed_with_value_bins",
+   "transition_bin.sample_condition",
+   "transition_bin.sampling_does_not_scale_with_sequences",
+   "transition_bin.sequences",
+   "transition_bin.set_and_array",
+   "transition_bin.single_sequence",
+   "transition_bin.written_to_ucis_xml"
+  ],
+  "gold_source_files": [
+   "includes/fc4sc.hpp",
+   "includes/fc4sc_base.hpp",
+   "includes/fc4sc_bin.hpp",
+   "includes/fc4sc_coverpoint.hpp",
+   "includes/xml_printer.hpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "fc4sc has no transition bins\n\nThere is no way to cover SystemVerilog transition bins, which are hit when a coverpoint takes a sequence of values in consecutive samples.\n\nRequired API (namespace fc4sc):\n- trans<T>(steps...): a list of steps, each a value, an interval, or a std::vector of values or intervals; fc4sc::repeat(step, uint64_t n) and fc4sc::repeat(step, uint64_t min, uint64_t max) for [*n] and [*min:max]. trans<T>::sequences() returns the value sequences (std::vector<std::vector<T>>). A transition without steps, or a repetition other than 0 < min <= max, throws std::invalid_argument, and so does one that expands to more than 1<<16 value sequences or more than 1<<20 values in all.\n- transition_bin<T>(name, trans...) (\"bins b = (1 => 2 => 3), (5 => 6);\"), transition_bin_array<T> (a bin per value sequence, \"bins b[] = ...\"), illegal_transition_bin<T> and ignore_transition_bin<T>, which work like illegal_bin and ignore_bin. They mix with value bins in a coverpoint, also when declared before them.\nA bin is hit at most once per sample; only samples that are taken (sample condition true) are part of a transition; a sample of an ignored value is a miss, hits no transition bin, and breaks the transitions containing it; a sample of an illegal value throws and, like an ignored value, breaks the transitions: after 1, 9 (illegal), 2 none of (1 => 9), (9 => 2), (1 => 2) is hit; trans<bool> works. The goto and non-consecutive repetitions and default sequence bins are not required. A transition bin keeps a hit count per value sequence (when several of its sequences end with a sample only one is counted). In the UCIS XML file its coverpointBin has no range element but, for each value sequence in the order of sequences(), exactly: '<sequence>' newline '<contents coverageCount=\"N\"></contents>' newline, one '<seqValue>V</seqValue>' newline per value, '</sequence>' newline.\n\nDetails the tests rely on:\n- fc4sc.hpp exports trans, transition_bin, transition_bin_array, illegal_transition_bin and ignore_transition_bin to the global namespace with using-declarations, as it does for bin and ignore_bin; repeat stays fc4sc::repeat.\n- Performance is tested: the time of a sample must not grow with the number of value sequences of a bin (65536 are used) nor with the number of different sequence lengths (1400 are used), only with the longest sequence that can still match; a transition over the limits is rejected without being expanded (repeat counts up to 2^40, an interval of 2^31 values), and a transition within the limits (one sequence of 1000000 values) is expanded in time linear in its values.\n- An ignore_transition_bin excludes exactly its own value sequences: a sample that completes one of them does not count that sequence in any transition bin and does not throw for an illegal_transition_bin with the same sequence, but a shorter or longer sequence that ends with the same sample is still hit (with (0 => 1 => 2) ignored, 0,1,2 hits (1 => 2)). The ignore transition bin counts each completion in its own hit count and is listed with the ignore bins in declaration order (get_ignore_bins_base); likewise illegal transition bins with get_illegal_bins_base.\n- A sample that hits a transition bin counts for the crosses of the coverpoint, with the index of that bin in the coverpoint (bins are indexed in declaration order, value and transition bins together).\n- sequences() order: the repetition counts of the steps from min to max (first step outermost), and for each the value combinations with the last step varying fastest; the values of a step in the order given, an interval ascending. Each repetition of a step takes any value of the step. transition_bin_array creates the bins name[0], name[1], ... in that order.\n- Sampling a transition of an illegal_transition_bin throws fc4sc::illegal_bin_sample_exception with the usual message, the value being the sequence written as '9 => 9' (values joined by ' => ').\n- The same two limits apply to all the transitions of a bin together; the bin constructor throws std::invalid_argument. Exactly 1<<16 sequences is allowed.\n- Signatures: fc4sc::repeat(step, uint64_t n) and fc4sc::repeat(step, uint64_t min, uint64_t max). A transition without steps or with a bad repetition throws when the trans is constructed; the size limits may be reported by sequences().",
+  "description_original": "Add transition bins\n\nThere was no way to cover the SystemVerilog transition bins, which are hit when a coverpoint takes a sequence of values in consecutive samples.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "build",
+    "passed": false,
+    "seconds": 21.4
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 18,
+    "failed": 0,
+    "seconds": 35.8
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "18 transition_bin cases: sequences(), bad transitions, single/set/array bins, once per sample, sample condition, mixing with value/ignore/illegal bins, bool, crosses, XML.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "fc4sc:wildcard-bins",
+  "project": "fc4sc",
+  "branch": "feature/wildcard-bins",
+  "kind": "coverage",
+  "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+  "gold": "b1bfceb81142185256ac2ca1aca3b68b144d19ac",
+  "commits": 3,
+  "hidden_files": [
+   "test/fc4sc/wildcard_bin_test.cpp"
+  ],
+  "tests": [
+   "wildcard_bin.bad_patterns",
+   "wildcard_bin.bad_sizes",
+   "wildcard_bin.binary_patterns",
+   "wildcard_bin.literal_extension",
+   "wildcard_bin.literal_patterns",
+   "wildcard_bin.sampling",
+   "wildcard_bin.signed_literals",
+   "wildcard_bin.signed_types",
+   "wildcard_bin.values"
+  ],
+  "gold_source_files": [
+   "includes/fc4sc.hpp",
+   "includes/fc4sc_bin.hpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "fc4sc has no wildcard bins\n\nThere is no way to write SystemVerilog wildcard bins, whose values have don't-care bits.\n\nRequired API (namespace fc4sc):\n- wildcard<T>(pattern) returns the values matching a pattern of 0, 1 and don't-care bits (x, z or ?) as intervals, so that it can be given to bin, illegal_bin and ignore_bin like any other intervals: bin<int>(\"b\", wildcard<int>(\"4'b11??\")).\n- wildcard_values<T>(pattern) returns the matching values one by one, for a bin_array with a bin per value (\"wildcard bins b[]\").\nThe pattern is a string of binary digits or a SystemVerilog literal with a 'b, 'o or 'h base, following the SystemVerilog literal rules: an unsized literal whose leftmost digit is x is extended with x; x and 0 bits above the type do not constrain, but a 1 bit above it is an error; digits that do not fit the size are an error; signed bases ('sb, 'so, 'sh) are accepted and a sized signed literal is sign extended only when T is signed; sizes up to 65536 bits. wildcard() returns the matching values as the fewest intervals and refuses (std::invalid_argument) a pattern needing more than 1<<16 intervals. Every malformed pattern (empty, bad digit or base such as 'd, no digits) throws std::invalid_argument. A wildcard bin is written to the UCIS XML file with the ranges of its values.\n\nDetails the tests rely on:\n- fc4sc.hpp also makes both names available at global scope (using fc4sc::wildcard; using fc4sc::wildcard_values;), like the other fc4sc names.\n- wildcard<T>() returns std::vector<interval_t<T>> and wildcard_values<T>() returns std::vector<T>, both sorted ascending as values of T.\n- Underscores are ignored in every form, and base letters, the s flag and the digits x, z are case-insensitive.\n- Sized literals shorter than their size are extended like unsized ones (with don't-cares when the leftmost digit is a don't-care); every bit added by sign extension of a don't-care is an independent don't-care.\n- A size of 0 or above 65536 throws std::invalid_argument at once, whatever the number of digits.",
+  "description_original": "Add wildcard bins\n\nThere was no way to write the SystemVerilog wildcard bins, whose values have don't care bits.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "build",
+    "passed": false,
+    "seconds": 33.1
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 9,
+    "failed": 0,
+    "seconds": 20.0
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "9 wildcard_bin cases: binary/octal/hex patterns, x/z/?, unsized and sized, signed literals on signed and unsigned types, bad patterns and sizes, bin arrays, XML.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "fc4sc:cross-order",
+  "project": "fc4sc",
+  "branch": "fix/cross-order",
+  "kind": "coverage",
+  "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+  "gold": "3ca14ca87bf1a575abe4fb17915ee9cada6d67f8",
+  "commits": 2,
+  "hidden_files": [
+   "test/fc4sc/bin_order_test.cpp",
+   "test/fc4sc/cross_order_test.cpp"
+  ],
+  "tests": [
+   "bin_order.declaration_order",
+   "cross_order.declaration_order"
+  ],
+  "gold_source_files": [
+   "examples/fir/coverage_results_gold.xml",
+   "includes/fc4sc_coverpoint.hpp",
+   "includes/fc4sc_cross.hpp"
+  ],
+  "scaffold": null,
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "description": "The coverpoints of a cross and the bins of a coverpoint come out in reverse order\n\n- For cross(this, \"x\", &a, &b), get_cross_coverpoints() returns {b, a}, and the keys of get_cross_bins() and the crossExpr elements of the UCIS XML file are in the reverse order. In SystemVerilog, and in UCIS files of other tools, the coverpoints of a cross follow its declaration.\n- A coverpoint built with its constructor, as in coverpoint<int>(this, \"c\", bin<int>(\"a\", 1), bin<int>(\"b\", 2)), registers its bins from the last argument to the first, while one built with the COVERPOINT macro keeps their order. The order of the bins sets their indices (get_bin_hit_count(), cross bin indices, the order of the coverpointBin elements in the UCIS XML file).\n\nRequired: both keep the order of declaration, in the API and in the UCIS XML output. The reference output of the fir example follows the new order.\n\nDetails the tests rely on:\n- In the UCIS XML the regular bins come first, then the illegal bins, then the ignore bins; within each group the bins keep their order of declaration.",
+  "description_original": "Keep the coverpoints of a cross in the order they are given\n\nThe constructors of a cross reversed the list of crossed coverpoints. The bin indices of every cross bin, get_cross_coverpoints(), and the crossExpr elements of the UCIS XML file were therefore in the reverse of the order given to the cross: cross(this, \"x\", &a, &b) was written as a cross of b and a. In SystemVerilog, and in UCIS files written by other tools, the coverpoints of a cross follow its declaration.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author 2026-11-16",
+  "verified": {
+   "base": {
+    "stage": "ctest",
+    "passed": false,
+    "total": 2,
+    "failed": 2,
+    "seconds": 17.0
+   },
+   "gold": {
+    "stage": "ctest",
+    "passed": true,
+    "total": 2,
+    "failed": 0,
+    "seconds": 28.3
+   },
+   "host": "linux",
+   "manifest": "access-2026-11-16.json"
+  },
+  "flags": [],
+  "excluded": false,
+  "description_checks": "bin_order.declaration_order and cross_order.declaration_order: get_bin_hit_count by index, get_cross_coverpoints order, cross bin index tuples, crossExpr and bin name order in the XML.",
+  "description_edited": "agent, pre-reviewed by a second model",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "source": "candidates-access.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:sequence-randomization",
+  "project": "uvm-systemc",
+  "branch": "feature/sequence-randomization",
+  "kind": "uvm",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "49a70541f4d44af08d19baaedb5a1735ddbd35d2",
+  "parent": null,
+  "commits": 4,
+  "scaffold": null,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/30seq/05randomize/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "uvm-systemc/unit_tests/30seq/05randomize"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/macros/uvm_object_defines.h",
+   "src/uvmsc/macros/uvm_sequence_defines.h",
+   "src/uvmsc/seq/uvm_sequence_base.cpp",
+   "src/uvmsc/seq/uvm_sequence_base.h",
+   "src/uvmsc/seq/uvm_sequence_item.cpp",
+   "src/uvmsc/seq/uvm_sequence_item.h",
+   "src/uvmsc/seq/uvm_sequencer_base.cpp",
+   "src/uvmsc/seq/uvm_sequencer_param_base.h"
+  ],
+  "description": "seq: sequence items and sequences are never randomized\n\nUVM-SV calls randomize() on a sequence item in the UVM_DO macros (between start_item() and finish_item()), on a sequence in the UVM_DO macros before start(), in send_request() when rerandomize is set, and on the default sequence of a phase before it is started. UVM-SystemC calls nothing: items and sequences keep the values they were created with, and send_request() with rerandomize reports the error SEQR-RND.\n\nRequired, following UVM-SV:\n- Where UVM-SV calls randomize(), call the member randomize() of the item's or sequence's own class if it is a public, unambiguous member function callable without arguments that returns bool or an integral type. A class whose randomize() is otherwise (returns nothing or a pointer, is private or protected, takes arguments, is ambiguous) is not randomized and still compiles. A virtual randomize() may not be added to uvm_sequence_item, because classes that also derive from another class with randomize() (such as the crave2uvm adapters) would become ambiguous; instead uvm_sequence_item has the implementation-defined virtual member function\n    public: virtual bool m_uvm_randomize();   // default: does nothing and returns true; also returns true when randomize() is not called\n  which UVM_OBJECT_UTILS and UVM_OBJECT_PARAM_UTILS override to call the class's randomize() as described.\n- uvm_sequence_base gets the public member bool do_not_randomize (default false): a sequence with it set is started without being randomized, as in UVM-SV.\n- Warnings when randomize() returns false, as UVM-SV: RNDFLD in the UVM_DO macros, SQRSNDREQ in send_request(), STRDEFSEQ for a default sequence. send_request() no longer reports SEQR-RND.\n- The constraints of UVM_DO_WITH (and the other _WITH macros) are not applied; each use of such a macro warns once with the id RNDCSTR.\n\nDetails the tests rely on:\n- A class with a member randomize() that is not called is warned about once per class, the first time one of its objects would be randomized, with the global uvm_report_warning (context \"reporter\", no file and line), id RNDNOTCALLED and the text: The member randomize of class <class> is not called to randomize its objects. Declare it as a public member function without arguments, which returns bool or an integral type, and which is not ambiguous.\n- A class derived from a class with UVM_OBJECT_UTILS but without the macro itself is warned about the same way, with the text: The class of object <object name> is derived from <base class> without UVM_OBJECT_UTILS or UVM_OBJECT_PARAM_UTILS, so it is randomized with the randomize() of <base class>. A randomize() which it declares is only called if it overrides a virtual one.\n- RNDCSTR is reported by the sequence with file and line, after the randomization, with the text \"The constraints of <macro name in lower case> are not applied: <constraints as written>\", e.g. The constraints of uvm_do_with are not applied: req_with->value == 5.\n- SQRSNDREQ is reported by the sequencer without file and line with the text \"Failed to rerandomize sequence item in send_request\"; the item is sent also when randomize() fails.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "seq: randomize sequence items and sequences where UVM-SV does",
+  "description_checks": "30seq/05randomize: items and sequences randomized through UVM_DO, send_request(rerandomize) and the default sequence; do_not_randomize; one RNDCSTR warning per UVM_DO_WITH; items whose randomize() returns nothing or is private compile and are not randomized.",
+  "flags": [],
+  "verified": {
+   "linux": {
+    "base": {
+     "stage": "build",
+     "passed": false,
+     "seconds": 64.0
+    },
+    "gold": {
+     "stage": "ctest",
+     "passed": true,
+     "total": 1,
+     "failed": 0,
+     "seconds": 57.5
+    }
+   },
+   "mac": "pending"
+  },
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "uvm-systemc:tlm-req-rsp-channel-exports",
+  "project": "uvm-systemc",
+  "branch": "feature/tlm-req-rsp-channel-exports",
+  "kind": "uvm",
+  "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+  "gold": "5950e23d2de0307b9b1727604dc0a4889fcc973f",
+  "parent": null,
+  "commits": 1,
+  "scaffold": null,
+  "hidden_files": [
+   "tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/golden/test.log",
+   "tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel"
+  ],
+  "gold_source_files": [
+   "src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h"
+  ],
+  "description": "tlm1: uvm_tlm_req_rsp_channel lacks the ports and exports of the LRM\n\nIEEE 1800.2 section 14.12 defines for uvm_tlm_req_rsp_channel the analysis ports request_ap and response_ap and the exports put_request_export, put_response_export, get_request_export, get_response_export, get_peek_request_export, get_peek_response_export, master_export and slave_export. The class only inherits the unnamed exports of tlm::tlm_req_rsp_channel, so get_peek_request_export, get_peek_response_export and both analysis ports are missing.\n\nRequired: uvm_tlm_req_rsp_channel declares all these ports and exports as named members, children of the channel. Every request and response that is put into the channel with put() or nb_put(), through the put exports or through master_export and slave_export, is written to request_ap or response_ap once, after the FIFO has accepted it; a refused nb_put() is not written.\n\nDetails the tests rely on:\n- This holds also for a channel constructed without a name, whose generated name is uvm_tlm_req_rsp_channel_<n> (sc_gen_unique_name).\n- The exports are sc_export of the matching tlm interface (tlm_put_if, tlm_get_if, tlm_get_peek_if, tlm_master_if<REQ,RSP>, tlm_slave_if<REQ,RSP>), the ports uvm_analysis_port<REQ> and <RSP>; each is an sc_object named after the member.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "tlm1: add the analysis ports and exports of uvm_tlm_req_rsp_channel\n\nThe language reference manual (section 14.12) defines the ports request_ap and response_ap and the exports put_request_export, put_response_export, get_request_export, get_response_export, get_peek_request_export, get_peek_response_export, master_export and slave_export for uvm_tlm_req_rsp_channel. The class only inherited the unnamed exports of tlm::tlm_req_rsp_channel, so get_peek_request_export, get_peek_response_export and both analysis ports were missing.",
+  "description_checks": "11tlm/10tlm1/req_rsp_channel: requests and responses driven through every export; what request_ap and response_ap received; no write for a refused nb_put.",
+  "flags": [],
+  "verified": {
+   "linux": {
+    "base": {
+     "stage": "build",
+     "passed": false,
+     "seconds": 23.2
+    },
+    "gold": {
+     "stage": "ctest",
+     "passed": true,
+     "total": 1,
+     "failed": 0,
+     "seconds": 22.7
+    }
+   },
+   "mac": "pending"
+  },
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "crave:array-reductions",
+  "project": "crave",
+  "branch": "feature/array-reductions",
+  "kind": "constraint",
+  "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+  "gold": "047c61002d528d807c9ce9b6eef6ec25a591b453",
+  "parent": null,
+  "commits": 2,
+  "scaffold": null,
+  "hidden_files": [
+   "crave/tests/experimental/test_ExperimentalOperators.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "array_bitwise_t1",
+   "array_bool_t1",
+   "array_product_t1",
+   "array_product_t2"
+  ],
+  "gold_source_files": [
+   "crave/src/crave/experimental/Array.hpp"
+  ],
+  "description": "crv_array has only a sum() reduction\n\nSystemVerilog has the array reduction methods sum(), product(), and(), or() and xor() (IEEE 1800-2017 7.12.3). crv_array offers only sum(). Also, the reductions of a crv_array<bool, N> crash both solver backends.\n\nRequired: crv_array gets product(), and_(), or_() and xor_() next to sum() (the trailing underscore avoids the C++ alternative tokens), usable in constraints like sum(). As in SystemVerilog the result has the type of the elements, so a product of unsigned char elements wraps around at 8 bits. For a crv_array<bool, N>, and_(), or_(), xor_() and product() give the boolean results (all, any, odd parity, all) and work with both Z3 and CUDD.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "Add product and bitwise reductions to crv_array\n\ncrv_array only offered sum().",
+  "description_checks": "4 cases: product with 8-bit wrap-around, bitwise and/or/xor reductions, and the reductions of a bool array.",
+  "flags": [
+   "replayed onto the host build base (original base/gold in replay)"
+  ],
+  "verified": {
+   "linux": {
+    "base": {
+     "stage": "build",
+     "passed": false,
+     "seconds": 264.8
+    },
+    "gold": {
+     "stage": "ctest",
+     "passed": true,
+     "total": 4,
+     "failed": 0,
+     "seconds": 301.7
+    }
+   },
+   "mac": "pending",
+   "linux_note": "Linux check was at the original base/gold; the Mac check is at the replayed ones"
+  },
+  "replay": {
+   "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+   "orig_gold": "b82ea0d921e23e08c75b2b482a2b2e04b00fd5cd",
+   "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+   "build_branches": {
+    "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+    "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+    "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+    "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+    "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+    "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+    "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+    "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+    "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+   },
+   "conflicts_resolved": [],
+   "changed_lines_identical": true
+  },
+  "repo": "~/.cache/scbench/replay/crave/src",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "crave:rand-mode",
+  "project": "crave",
+  "branch": "feature/rand-mode",
+  "kind": "constraint",
+  "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+  "gold": "b1779a96bf33edcbcceacc1eb39ece94c399f30d",
+  "parent": null,
+  "commits": 2,
+  "scaffold": null,
+  "hidden_files": [
+   "crave/tests/experimental/test_ExperimentalConstraintManagement.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "rand_mode_object",
+   "rand_mode_variable"
+  ],
+  "gold_source_files": [
+   "crave/src/crave/experimental/Object.hpp",
+   "crave/src/crave/experimental/SystemC.hpp",
+   "crave/src/crave/experimental/Variable.hpp",
+   "crave/src/crave/experimental/VariableBase.hpp",
+   "crave/src/crave/ir/ReferenceExpressionImpl.hpp",
+   "crave/src/lib/experimental/Experimental.cpp"
+  ],
+  "description": "There is no rand_mode()\n\nSystemVerilog can disable the randomization of a random variable with rand_mode() (IEEE 1800-2017 18.8): such a variable keeps its value and the constraints treat it as a state variable. CRAVE has no way to do this.\n\nRequired public API:\n- crv_variable<T>::rand_mode(bool on) and bool crv_variable<T>::rand_mode() const.\n- rand_mode(bool on) of a crv_object (e.g. a crv_sequence_item or crv_array) sets the rand_mode of every variable in its hierarchy, as rand_mode() of an object in SystemVerilog does; the variables of a crv_vector are not affected.\nWhile its randomization is disabled, randomize() keeps the variable's current value and fails if that value violates a constraint. This also works for variables of SystemC types such as sc_bv. Unlike SystemVerilog, a soft constraint that contradicts the current value of such a variable is not dropped (randomize() fails); this does not need to change.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "Add rand_mode() to crv_variable and crv_object\n\nSystemVerilog can disable the randomization of a random variable with rand_mode() (IEEE 1800-2017, 18.8). Such a variable is not randomized and the constraints treat it as a state variable with its current value. CRAVE had no way to do so.",
+  "description_checks": "rand_mode_variable and rand_mode_object: values kept, constraints honoured against the kept value, failure on a violated constraint, object-level rand_mode over the hierarchy.",
+  "flags": [
+   "replayed onto the host build base (original base/gold in replay)"
+  ],
+  "verified": {
+   "linux": {
+    "base": {
+     "stage": "build",
+     "passed": false,
+     "seconds": 285.7
+    },
+    "gold": {
+     "stage": "ctest",
+     "passed": true,
+     "total": 2,
+     "failed": 0,
+     "seconds": 288.1
+    }
+   },
+   "mac": "pending",
+   "linux_note": "Linux check was at the original base/gold; the Mac check is at the replayed ones"
+  },
+  "replay": {
+   "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+   "orig_gold": "d5dbe49c14da983da0fff96238476999fd73ec58",
+   "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+   "build_branches": {
+    "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+    "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+    "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+    "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+    "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+    "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+    "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+    "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+    "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+   },
+   "conflicts_resolved": [],
+   "changed_lines_identical": true
+  },
+  "repo": "~/.cache/scbench/replay/crave/src",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "crave:randomize-callbacks",
+  "project": "crave",
+  "branch": "feature/randomize-callbacks",
+  "kind": "constraint",
+  "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+  "gold": "526a47350de68f9619816748319cac85393d7a0d",
+  "parent": null,
+  "commits": 1,
+  "scaffold": null,
+  "hidden_files": [
+   "crave/tests/experimental/test_ExperimentalSequenceItem.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "pre_post_randomize",
+   "pre_post_randomize_with"
+  ],
+  "gold_source_files": [
+   "crave/src/crave/experimental/Object.hpp",
+   "crave/src/lib/experimental/Object.cpp",
+   "crave/src/lib/experimental/SequenceItem.cpp"
+  ],
+  "description": "crv_sequence_item has no pre_randomize() and post_randomize()\n\nSystemVerilog calls pre_randomize() before and post_randomize() after randomize() computes new random values (IEEE 1800-2017 18.6.2), on the randomized object and on its random object members. CRAVE offers no such hooks.\n\nRequired public API: crv_object gets\n    virtual void pre_randomize();    // default: does nothing\n    virtual void post_randomize();   // default: does nothing\nrandomize() and randomize_with() call them on the object and, recursively, on the objects of its hierarchy, a parent before its children. pre_randomize() is called before the constraints are built, so it can set up state the constraints use; post_randomize() is called only if a solution is found.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "Call pre_randomize() and post_randomize() in randomize()\n\nSystemVerilog calls pre_randomize() before and post_randomize() after randomize() computes new random values (IEEE 1800-2017, 18.6.2), on the randomized object and on its random object members. crv_sequence_item offered no such hooks.",
+  "description_checks": "pre_post_randomize and pre_post_randomize_with: call order parent then child, pre before constraints, post only on success.",
+  "flags": [
+   "replayed onto the host build base (original base/gold in replay)"
+  ],
+  "verified": {
+   "linux": {
+    "base": {
+     "stage": "build",
+     "passed": false,
+     "seconds": 289.7
+    },
+    "gold": {
+     "stage": "ctest",
+     "passed": true,
+     "total": 2,
+     "failed": 0,
+     "seconds": 296.3
+    }
+   },
+   "mac": "pending",
+   "linux_note": "Linux check was at the original base/gold; the Mac check is at the replayed ones"
+  },
+  "replay": {
+   "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+   "orig_gold": "0624d189fda489954e6cef04663b7da8ab59d495",
+   "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+   "build_branches": {
+    "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+    "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+    "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+    "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+    "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+    "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+    "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+    "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+    "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+   },
+   "conflicts_resolved": [],
+   "changed_lines_identical": true
+  },
+  "repo": "~/.cache/scbench/replay/crave/src",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "crave:sv-signedness",
+  "project": "crave",
+  "branch": "feature/sv-signedness",
+  "kind": "constraint",
+  "base": "d35e87cbc331a42f8c57a9019216f3dbc77c8baf",
+  "gold": "a83d3a611da44b197eb6d9e5662900552d252d51",
+  "parent": "fix/bool-integer-promotion",
+  "commits": 2,
+  "scaffold": null,
+  "hidden_files": [
+   "crave/tests/core/test_Evaluations.cpp",
+   "crave/tests/core/test_SvSignedness.cpp",
+   "crave/tests/core/use_Boolector.cpp",
+   "crave/tests/core/use_CVC4.cpp",
+   "crave/tests/core/use_Cudd.cpp",
+   "crave/tests/core/use_STP.cpp",
+   "crave/tests/core/use_SWORD.cpp",
+   "crave/tests/core/use_Yices2.cpp",
+   "crave/tests/core/use_Z3.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "default_signedness",
+   "sv_signedness_at_definition",
+   "sv_signedness_config",
+   "sv_signedness_evaluator_values",
+   "sv_signedness_rules",
+   "sv_signedness_solutions",
+   "sv_signedness_solver_evaluator_agree"
+  ],
+  "gold_source_files": [
+   "crave/src/crave/ConstrainedRandom.hpp",
+   "crave/src/crave/ir/Context.hpp",
+   "crave/src/crave/ir/visitor/EvalVisitor.hpp",
+   "crave/src/crave/ir/visitor/FixWidthVisitor.hpp",
+   "crave/src/crave/utils/CraveSettings.hpp",
+   "crave/src/lib/ConstrainedRandom.cpp",
+   "crave/src/lib/ConstrainedRandomInit.cpp",
+   "crave/src/lib/CraveSettings.cpp",
+   "crave/src/lib/EvalVisitor.cpp",
+   "crave/src/lib/Evaluator.cpp",
+   "crave/src/lib/FixWidthVisitor.cpp"
+  ],
+  "description": "No option for the SystemVerilog signedness rules\n\nCRAVE's signedness rules differ from C++ and SystemVerilog: an operation with a signed operand is signed, a signed operand is sign-extended to the width of the other operand, and a comparison of a signed and an unsigned operand compares their values. For a signed char c of -1, c > 5u and c + 0u > 5u do not hold, whereas they hold in SystemVerilog and C++.\n\nRequired: an opt-in for the rules of IEEE 1800-2017 11.8.1 and 11.8.2, with the default rules unchanged:\n- set_sv_signedness(bool) and bool sv_signedness() (namespace crave), and the option sv_signedness (0 or 1) in the <crave> element of the config file, read by crave::init().\n- In this mode an expression is unsigned if one of its operands is unsigned, its operands are converted to that type, and an operand is sign-extended only if the type is signed. A constant keeps the signedness of its type, a boolean is an unsigned bit, a bit slice is unsigned, and the type of a shift is that of its left operand. The widths of expressions are not changed (the width rules of 11.6 are not applied).\n- A constraint keeps the rules that were set when it was defined, and the evaluator gives the same values as the solver for both backends.\n\nDetails the tests rely on:\n- If the config file has no sv_signedness option, init() keeps the current setting and saves it to the file, as it does for the other options.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "Add an option for the signedness rules of SystemVerilog\n\nBy default, an operation with a signed operand is signed, a signed operand is sign-extended to the width of the other operand, and a comparison of a signed and an unsigned operand compares their values. For a signed char c of -1, c > 5u and c + 0u > 5u do not hold, whereas they hold in SystemVerilog and in C++.",
+  "description_checks": "7 cases: default rules unchanged, the mode set at definition time, the config file option, evaluator values, the signedness rules, solutions on both backends.",
+  "flags": [
+   "replayed onto the host build base (original base/gold in replay)"
+  ],
+  "verified": {
+   "linux": null,
+   "mac": "pending",
+   "linux_note": "Linux check was at the original base/gold; the Mac check is at the replayed ones"
+  },
+  "replay": {
+   "orig_base": "06c6cdf812138176ecc7cd247bedeac324b6ffec",
+   "orig_gold": "73c8ecfa9b1448bc95219467747302d0609655ab",
+   "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+   "build_branches": {
+    "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+    "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+    "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+    "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+    "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+    "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+    "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+    "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+    "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+   },
+   "conflicts_resolved": [],
+   "changed_lines_identical": true
+  },
+  "repo": "~/.cache/scbench/replay/crave/src",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "crave:bool-integer-promotion",
+  "project": "crave",
+  "branch": "fix/bool-integer-promotion",
+  "kind": "constraint",
+  "base": "3f3d3b09bcc83be91eaf03b1b5595a4f8165a1a4",
+  "gold": "d35e87cbc331a42f8c57a9019216f3dbc77c8baf",
+  "parent": "fix/if-then-else-integer-operands",
+  "commits": 2,
+  "scaffold": null,
+  "hidden_files": [
+   "crave/tests/core/test_Operators.cpp",
+   "crave/tests/experimental/test_ExperimentalOperators.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "bool_integer_operands",
+   "bool_integer_promotion_width",
+   "if_then_else_mixed_t1"
+  ],
+  "gold_source_files": [
+   "crave/src/crave/ir/visitor/FixWidthVisitor.hpp",
+   "crave/src/lib/FixWidthVisitor.cpp"
+  ],
+  "description": "Booleans mixed with integers crash the solvers\n\nA boolean variable or constraint mixed with an integer, such as f == x or y == f + 1 with a bool f, crashes the solver backends (Z3 throws, CUDD fails with boost::bad_get). if_then_else() with a boolean and an integer branch, such as if_then_else(c, f, x), is rejected with an exception. Arithmetic and bitwise operators with two boolean operands (f + g) and the unary - and ~ of a boolean crash as well.\n\nRequired, as in C++: a boolean operand of an arithmetic, bitwise or comparison operation with an integer operand, and a boolean branch of if_then_else() whose other branch is an integer, is promoted to an int (1 for true, 0 for false); with f true, x == f - 2 gives x == -1. Comparisons of two booleans stay boolean. A constraint that is an integer expression, such as if_then_else(c, b, b == 1), stands for its comparison with zero.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "Promote boolean operands to integers as C++ does\n\nA boolean variable or constraint mixed with an integer, such as f == x or y == f + 1 with a bool f, crashed the solver backends, which do not accept a boolean where they expect a bit-vector: Z3 threw an exception and CUDD boost::bad_get. if_then_else() with a boolean and an integer branch, such as if_then_else(c, f, x), was rejected with an exception.",
+  "description_checks": "3 cases: bool and integer operands in constraints, the int width of the promotion (f - 2 == -1), and if_then_else with a bool and an int branch.",
+  "flags": [
+   "replayed onto the host build base (original base/gold in replay)"
+  ],
+  "verified": {
+   "linux": null,
+   "mac": "pending",
+   "linux_note": "Linux check was at the original base/gold; the Mac check is at the replayed ones"
+  },
+  "replay": {
+   "orig_base": "826ec5e5d616decc5f0967b25e6f128c53c5a6e5",
+   "orig_gold": "06c6cdf812138176ecc7cd247bedeac324b6ffec",
+   "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+   "build_branches": {
+    "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+    "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+    "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+    "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+    "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+    "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+    "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+    "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+    "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+   },
+   "conflicts_resolved": [],
+   "changed_lines_identical": true
+  },
+  "repo": "~/.cache/scbench/replay/crave/src",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "crave:mixed-sign-division",
+  "project": "crave",
+  "branch": "fix/mixed-sign-division",
+  "kind": "constraint",
+  "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+  "gold": "ef591a780d727e8a0b5866808c36d28008afc7c3",
+  "parent": null,
+  "commits": 3,
+  "scaffold": null,
+  "hidden_files": [
+   "crave/tests/core/test_Operators.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "divide_mixed_signedness"
+  ],
+  "gold_source_files": [
+   "crave/src/lib/FixWidthVisitor.cpp",
+   "crave/src/lib/metaSMTNodeVisitorImpl.hpp"
+  ],
+  "description": "Division of a signed by an unsigned operand crashes Z3\n\nA division of a signed and an unsigned operand, such as x / 2u == c with an int x, crashes Z3.\n\nRequired: the quotient of a signed and an unsigned operand is that of their values, truncated toward zero, for every operand width (129u / -1 is -129 for 8-bit operands, not 127; -8 / 2u is -4 for an int, -9 / 2u is -4 for a long long), with both Z3 and CUDD, and it can be used in the rest of a constraint like any other expression. The result of a division by zero is not specified.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "Keep the width of a division of a signed and an unsigned operand\n\nA division of a signed and an unsigned operand extended both operands by a bit, so its quotient was one bit wider than the operands. Every operation on it mixed bit vectors of different widths, which crashed Z3, e.g. for x / 2u == c with an int x.",
+  "description_checks": "Operators_t/divide_mixed_signedness: quotients of mixed-sign 8-bit divisions match C++.",
+  "flags": [
+   "replayed onto the host build base (original base/gold in replay)"
+  ],
+  "verified": {
+   "linux": {
+    "base": {
+     "stage": "ctest",
+     "passed": false,
+     "total": 1,
+     "failed": 1,
+     "seconds": 293.5
+    },
+    "gold": {
+     "stage": "ctest",
+     "passed": true,
+     "total": 1,
+     "failed": 0,
+     "seconds": 307.3
+    }
+   },
+   "mac": "pending",
+   "linux_note": "Linux check was at the original base/gold; the Mac check is at the replayed ones"
+  },
+  "replay": {
+   "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+   "orig_gold": "b6391522c62919b93d8856c90944abb50e45afdb",
+   "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+   "build_branches": {
+    "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+    "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+    "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+    "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+    "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+    "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+    "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+    "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+    "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+   },
+   "conflicts_resolved": [],
+   "changed_lines_identical": true
+  },
+  "repo": "~/.cache/scbench/replay/crave/src",
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "fc4sc:covergroup-options-methods",
+  "project": "fc4sc",
+  "branch": "feature/covergroup-options-methods",
+  "kind": "coverage",
+  "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+  "gold": "f480efba81631030810d3ee6318b6e7e5e69cb7b",
+  "parent": "feature/cmake-ci",
+  "commits": 5,
+  "scaffold": null,
+  "hidden_files": [
+   "test/fc4sc/cvp_get_coverage_test.cpp",
+   "test/fc4sc/detect_overlap_test.cpp",
+   "test/fc4sc/set_inst_name_test.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "cvp_get_coverage.across_instances",
+   "cvp_get_coverage.covergroup_type_coverage_agrees",
+   "cvp_get_coverage.single_instance_equals_inst_coverage",
+   "detect_overlap.silent_by_default",
+   "detect_overlap.warns_for_overlapping_bins",
+   "detect_overlap.warns_when_set_after_sampling",
+   "detect_overlap.warns_when_stopped",
+   "set_inst_name.renames_instance",
+   "set_inst_name.renames_instance_in_scope"
+  ],
+  "gold_source_files": [
+   "includes/fc4sc_base.hpp",
+   "includes/fc4sc_covergroup.hpp",
+   "includes/fc4sc_coverpoint.hpp",
+   "includes/fc4sc_cross.hpp",
+   "includes/fc4sc_master.hpp",
+   "includes/fc4sc_options.hpp"
+  ],
+  "description": "Coverpoints and crosses lack get_coverage(), covergroups lack set_inst_name(), and detect_overlap does nothing\n\nIEEE 1800-2017 19.8 has get_coverage() and get_coverage(covered, total) on coverpoints and crosses, and set_inst_name(string) on covergroups; option.detect_overlap (19.7) warns when two bins of a coverpoint overlap. fc4sc has none of this: detect_overlap is written to the database but has no effect.\n\nRequired public API (namespace fc4sc):\n- double get_coverage() and double get_coverage(int& covered, int& total) on coverpoint and cross, callable through cvp_base (the result of get_coverpoint() and the elements of covergroup::cvps). They return the type coverage: the average of the coverage of the coverpoint or cross in each enabled instance of the covergroup type, weighted with the weights of the covergroup instances (as for the type coverage of a covergroup); covered and total are summed over the instances.\n- void covergroup::set_inst_name(const std::string&) renames an instance, also as the key it is found with in its scope, and the database is written with the new name. It throws if the name is empty or used by another covergroup or scope instance in the scope.\n- With option.detect_overlap set, one warning is printed (on stderr) for each pair of regular bins of a coverpoint that have values in common, on the first sample after the option is set (also when sampling is stopped). Illegal and ignore bins are not checked, and sampling is not changed. Without the option nothing is printed.\n\nDetails the tests rely on:\n- The warning is one line on stderr that contains the word \"Warning\" once and the text \"bins <a> and <b> of coverpoint <name> overlap\".\n- set_inst_name throws a const char* (as name_check does) and changes nothing in that case.\n- The old name is removed from the scope and from its data model (cvg_insts of both) and can be used again; setting the current name is allowed.\n- If the sum of the instance weights is 0 the result of get_coverage() is 100.\n- The coverage in an instance that is averaged is its get_inst_coverage(), goal included.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "Add get_coverage to coverpoints and crosses\n\nSystemVerilog has get_coverage() and get_coverage(covered, total) on coverpoints and crosses as well as on covergroups (IEEE 1800-2017 19.8). They return the type coverage of the coverpoint or cross: its coverage across all the instances of the covergroup type.",
+  "description_checks": "9 cases: cvp/cross get_coverage across instances and agreeing with the covergroup, set_inst_name, detect_overlap warnings (captured stderr) silent by default.",
+  "flags": [],
+  "verified": {
+   "linux": {
+    "base": {
+     "stage": "build",
+     "passed": false,
+     "seconds": 15.0
+    },
+    "gold": {
+     "stage": "ctest",
+     "passed": true,
+     "total": 9,
+     "failed": 0,
+     "seconds": 23.4
+    }
+   },
+   "mac": "pending"
+  },
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "fc4sc:default-bins",
+  "project": "fc4sc",
+  "branch": "feature/default-bins",
+  "kind": "coverage",
+  "base": "4ac3c1e0997d9a36b1483d19f407901111905170",
+  "gold": "049d660f5d0bfd7a9cc93cf17c5e1aec69c6346a",
+  "parent": "feature/transition-bins",
+  "commits": 2,
+  "scaffold": null,
+  "hidden_files": [
+   "test/fc4sc/default_bin_test.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "default_bin.array",
+   "default_bin.constructor",
+   "default_bin.not_crossed",
+   "default_bin.single",
+   "default_bin.wide_types_written_to_ucis_xml",
+   "default_bin.written_to_ucis_xml"
+  ],
+  "gold_source_files": [
+   "includes/fc4sc.hpp",
+   "includes/fc4sc_base.hpp",
+   "includes/fc4sc_bin.hpp",
+   "includes/fc4sc_coverpoint.hpp",
+   "includes/xml_printer.hpp"
+  ],
+  "description": "fc4sc has no default bins\n\nSystemVerilog has default bins (IEEE 1800-2017 19.5): \"bins others = default;\" holds the values of a coverpoint that are in no other bin, and \"bins others[] = default;\" has a bin for each such value. A default bin is not counted in the coverage of the coverpoint and is excluded from cross coverage.\n\nRequired public API (namespace fc4sc): default_bin<T>(name) and default_bin_array<T>(name), usable in a coverpoint in any position like the other bins. Their values are the values in no bin, illegal bin or ignore bin of the coverpoint. An ignored or illegal value does not hit them; a sample that hits only a default bin is a miss of the crosses. A default bin is not counted by coverpoint::size() and has no index among the bins of get_bins_base() / get_bin_hit_count(), wherever it is declared; it has the bin type bin_t::default_bin_, and coverpoint::get_default_bins_base() returns the default bins. In the UCIS XML file a default bin is written as an ignore bin with its values as ranges in decimal in the coverpoint's own type (also for unsigned and 64-bit types), and a default bin array as one bin per value hit, named like others[5] for the value 5.\n\nDetails the tests rely on:\n- The data model of a coverpoint (coverpoint_base_data_model) holds its default bins in default_bins_data; each is a default_bin_data_model<T> whose public std::map<T, uint64_t> value_hits has the hit count of each value.\n- Transition bins do not remove values from a default bin; a value can hit a transition bin and the default bin.\n- get_intervals_to_int() of a default bin returns its values as ascending, non-adjacent intervals from the minimum to the maximum of the type.\n- get_default_bins_base() returns std::vector<bin_base*> like get_bins_base(); get_hitcount() of a default bin, array or not, is the number of samples that hit it.\n- Each range of a default bin is written with the number of hits in that range as its coverageCount.\n- Ranges and bins are written in the format of the existing bins (from=\"..\" newline to =\"..\"), each array bin with type=\"ignore\" and its hit count.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "Add default bins to the coverpoints\n\nSystemVerilog has default bins (IEEE 1800-2017, 19.5): a bin declared as \"bins others = default;\" holds the values of its coverpoint which are in no other bin, and \"bins others[] = default;\" has a bin for each such value. A default bin is not counted in the coverage of the coverpoint, and is excluded from cross coverage.",
+  "description_checks": "6 cases: single and array default bins, constructor form, not crossed, XML output including wide types.",
+  "flags": [
+   "The hidden test uses internal data-model names (default_bins_data, default_bin_data_model<T>::value_hits); the statement prescribes them."
+  ],
+  "verified": {
+   "linux": {
+    "base": {
+     "stage": "build",
+     "passed": false,
+     "seconds": 17.1
+    },
+    "gold": {
+     "stage": "ctest",
+     "passed": true,
+     "total": 6,
+     "failed": 0,
+     "seconds": 27.9
+    }
+   },
+   "mac": "pending"
+  },
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "fc4sc:cross-all-hit-bins",
+  "project": "fc4sc",
+  "branch": "fix/cross-all-hit-bins",
+  "kind": "coverage",
+  "base": "4ac3c1e0997d9a36b1483d19f407901111905170",
+  "gold": "3670e71e33068376732f88f15b803d14d50f66da",
+  "parent": "feature/transition-bins",
+  "commits": 1,
+  "scaffold": null,
+  "hidden_files": [
+   "test/fc4sc/cross_all_hit_bins_test.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "cross_all_hit_bins.overlapping_bins",
+   "cross_all_hit_bins.value_and_transition_bin"
+  ],
+  "gold_source_files": [
+   "includes/fc4sc_base.hpp",
+   "includes/fc4sc_bin.hpp",
+   "includes/fc4sc_coverpoint.hpp",
+   "includes/fc4sc_cross.hpp"
+  ],
+  "description": "A cross counts only one bin per coverpoint per sample\n\nWhen a sample hits several bins of a coverpoint, as overlapping bins do, or a value bin and a transition bin, a cross counts only one combination and loses the others. In SystemVerilog (IEEE 1800-2017 19.6) a cross counts every combination of the bins of its coverpoints that are hit by a sample.\n\nRequired: a cross counts, once per sample, every combination of the bins hit by the last sample of each of its coverpoints.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "Count every bin hit by a sample in the crosses\n\nA cross took one bin of each coverpoint per sample: the last bin hit, kept in last_bin_index_hit. When a sample hit several bins of a coverpoint, as bins with overlapping values do, or a value bin and a transition bin, the cross counted one combination and lost the others. In SystemVerilog (IEEE 1800-2017, 19.6), a cross counts every combination of the bins of its coverpoints which are hit by a sample.",
+  "description_checks": "cross_all_hit_bins.overlapping_bins and value_and_transition_bin: all combinations counted in get_cross_bins().",
+  "flags": [],
+  "verified": {
+   "linux": {
+    "base": {
+     "stage": "ctest",
+     "passed": false,
+     "total": 2,
+     "failed": 2,
+     "seconds": 25.1
+    },
+    "gold": {
+     "stage": "ctest",
+     "passed": true,
+     "total": 2,
+     "failed": 0,
+     "seconds": 21.8
+    }
+   },
+   "mac": "pending"
+  },
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "fc4sc:cross-inst-coverage-counts",
+  "project": "fc4sc",
+  "branch": "fix/cross-inst-coverage-counts",
+  "kind": "coverage",
+  "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+  "gold": "332826b741747cddc5cc51a6c2dab1129db7c1e8",
+  "parent": "feature/cmake-ci",
+  "commits": 1,
+  "scaffold": null,
+  "hidden_files": [
+   "test/fc4sc/cross_get_inst_coverage_counts_test.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "cross_get_inst_coverage.counts_overload_returns_percentage",
+   "cross_get_inst_coverage.covergroup_counts_overload_agrees"
+  ],
+  "gold_source_files": [
+   "includes/fc4sc_cross.hpp"
+  ],
+  "description": "cross::get_inst_coverage(covered, total) returns 0 or 1\n\nThe overload of cross::get_inst_coverage() with the bin counts returns 0 until every cross bin is covered and then 1, where get_inst_coverage() returns a percentage, and it ignores the goal option. covergroup::get_inst_coverage(covered, total) uses it, so the coverage of a covergroup with a cross is wrong as well.\n\nRequired: cross::get_inst_coverage(int& covered, int& total) returns the same percentage as get_inst_coverage(), goal included, and sets covered and total to the bin counts.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "Return a percentage from cross get_inst_coverage(covered, total)\n\nThe overload with the bin counts returned covered / total, an integer division, so it returned 0 until every cross bin was covered and then 1, where get_inst_coverage() returns a percentage. It also ignored the goal option. covergroup::get_inst_coverage(covered, total) uses it, so the coverage of a covergroup with a cross was wrong as well.",
+  "description_checks": "2 cases: the counts overload returns the percentage, and the covergroup's counts overload agrees.",
+  "flags": [],
+  "verified": {
+   "linux": {
+    "base": {
+     "stage": "ctest",
+     "passed": false,
+     "total": 2,
+     "failed": 2,
+     "seconds": 21.3
+    },
+    "gold": {
+     "stage": "ctest",
+     "passed": true,
+     "total": 2,
+     "failed": 0,
+     "seconds": 21.9
+    }
+   },
+   "mac": "pending"
+  },
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ },
+ {
+  "id": "fc4sc:xml-escape-names-comments",
+  "project": "fc4sc",
+  "branch": "fix/xml-escape-names-comments",
+  "kind": "coverage",
+  "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+  "gold": "78b5dc51519ad039c2517bfaa6edd19a82e61fed",
+  "parent": "feature/cmake-ci",
+  "commits": 2,
+  "scaffold": null,
+  "hidden_files": [
+   "test/fc4sc/xml_escape_test.cpp"
+  ],
+  "regolden_existing": [],
+  "program_outside_tests": [],
+  "tests": [
+   "xml_escape.file_names_and_control_characters",
+   "xml_escape.names_and_comments"
+  ],
+  "gold_source_files": [
+   "includes/xml_printer.hpp"
+  ],
+  "description": "The UCIS XML file can be malformed\n\nThe comment option of covergroups, coverpoints and crosses, the names of covergroup and scope instances, the scope type names, the coverpoint names of a cross, the source file names and the user name are written to the UCIS XML file without escaping, so a quote, an ampersand or an angle bracket makes the file malformed. An unset USER variable is streamed as a null pointer, and control characters that XML 1.0 does not allow (e.g. in a comment) also make the file malformed.\n\nRequired: all these names and comments are escaped like the coverpoint and bin names already are; an empty user name is written when USER is not set; tabs and line ends are written as decimal character references (&#9;, &#10;, &#13;) and other disallowed control characters are replaced with '?'.",
+  "description_reviewed": true,
+  "description_status": "reviewed by the author (approved as written)",
+  "description_original": "Escape instance names and comments in the UCIS XML file\n\nThe names of coverpoints, crosses, bins and covergroup types were escaped, but the comment option of covergroups, coverpoints and crosses, the names of covergroup and scope instances, the scope type names and the coverpoint names of a cross were written as they are. A comment or an instance name with a quote, an ampersand or an angle bracket made the file malformed.",
+  "description_checks": "2 cases: names and comments with XML special characters, file names and control characters; the XML parses.",
+  "flags": [],
+  "verified": {
+   "linux": {
+    "base": {
+     "stage": "ctest",
+     "passed": false,
+     "total": 2,
+     "failed": 2,
+     "seconds": 18.0
+    },
+    "gold": {
+     "stage": "ctest",
+     "passed": true,
+     "total": 2,
+     "failed": 0,
+     "seconds": 21.5
+    }
+   },
+   "mac": "pending"
+  },
+  "description_reviewed_by": "author",
+  "description_reviewed_on": "2026-11-16",
+  "description_review_record": "approved by Mayur in the project thread, 2026-11-17T00:23Z (message cmsg_01YLqXZRs8Ht8HfCT1GbinKCQPn6q4J8934Gs71HfiQyeD)",
+  "source": "candidates-access-b.json",
+  "manifest": "access-2026-11-16b"
+ }
+]

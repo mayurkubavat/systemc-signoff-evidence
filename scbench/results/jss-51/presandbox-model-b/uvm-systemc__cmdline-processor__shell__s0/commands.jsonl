@@ -1,0 +1,59 @@
+{"tool": "run_command", "args": "ls -la && git status -s"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && which cmake ninja ctest"}
+{"tool": "run_command", "args": "rg -n \"option\\(\" CMakeLists.txt"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__cmdline-processor__shell__s0/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "200 <worktree>/uvm-systemc__cmdline-processor__shell__s0/CMakeLists.txt 121"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=\"$SYSTEMC_HOME\" && cmake --build build"}
+{"tool": "run_command", "args": "ls src/uvmsc/base src/uvmsc/misc src/uvmsc/report src/uvmsc/conf src/uvmsc/factory src/uvmsc/phasing"}
+{"tool": "run_command", "args": "rg -n \"ENABLE_REGRESSION|add_test|enable_testing\" CMakeLists.txt tests/"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=\"$SYSTEMC_HOME\" -DENABLE_REGRESSION=ON && cmake --build build && ctest --test-dir build --output-on-failure -j8"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__cmdline-processor__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake --build build --target all-tests"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvm 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_base.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "rg -i \"cmdline\" src/ tests/"}
+{"tool": "read_file", "args": "115 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/conf/uvm_resource_db_options.cpp 65"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/conf/uvm_config_db_options.cpp 60"}
+{"tool": "read_file", "args": "130 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/phasing/uvm_phase.cpp 85"}
+{"tool": "manage_task", "args": "list"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_root.h 1"}
+{"tool": "read_file", "args": "250 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_root.cpp 1"}
+{"tool": "read_file", "args": "612 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_root.cpp 251"}
+{"tool": "manage_task", "args": "list"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/misc/uvm_misc.h 1"}
+{"tool": "read_file", "args": "150 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_globals.h 1"}
+{"tool": "run_command", "args": "rg -n \"uvm_is_match|uvm_glob_to_regex|uvm_re_match|uvm_set_config_int\" src/"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure -j8"}
+{"tool": "read_file", "args": "310 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_globals.cpp 215"}
+{"tool": "read_file", "args": "520 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_globals.cpp 420"}
+{"tool": "manage_task", "args": "list"}
+{"tool": "run_command", "args": "rg -n \"set_report_|uvm_component::uvm_component\" src/uvmsc/base/uvm_component.cpp"}
+{"tool": "read_file", "args": "130 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_component.cpp 70"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_component.cpp 131"}
+{"tool": "manage_task", "args": "list"}
+{"tool": "run_command", "args": "rg -n \"max_quit_count\" src/"}
+{"tool": "read_file", "args": "175 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/report/uvm_default_report_server.cpp 135"}
+{"tool": "run_command", "args": "rg -n \"enum uvm_verbosity|enum uvm_severity|uvm_action|uvm_bitstream_t|UVM_DEFAULT_TIMEOUT\" src/uvmsc/"}
+{"tool": "manage_task", "args": "list"}
+{"tool": "manage_task", "args": "status <id>/task-56"}
+{"tool": "manage_task", "args": "list"}
+{"tool": "manage_task", "args": "kill <id>/task-56"}
+{"tool": "run_command", "args": "ctest --test-dir build -R unit_tests --output-on-failure -j8"}
+{"tool": "run_command", "args": "rg -n -A 20 \"uvm_string_queue_join\" src/uvmsc/misc/uvm_misc.cpp"}
+{"tool": "run_command", "args": "rg -n \"uvm_string_queue_join\" src/ tests/"}
+{"tool": "read_file", "args": "360 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_globals.cpp 310"}
+{"tool": "read_file", "args": "410 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_object_globals.h 368"}
+{"tool": "run_command", "args": "rg -n \"severity_override\" src/uvmsc/"}
+{"tool": "run_command", "args": "rg -n \"phase_timeout\" src/"}
+{"tool": "read_file", "args": "525 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_object_globals.h 495"}
+{"tool": "run_command", "args": "rg -n \"default_sequence\" src/ tests/"}
+{"tool": "run_command", "args": "rg -n \"find_wrapper_by_name\" src/uvmsc/factory/"}
+{"tool": "run_command", "args": "rg -n \"m_phase_trace|is_tracing\" src/uvmsc/"}
+{"tool": "run_command", "args": "rg -n \"UVM_PHASE_STARTED|execute\\(\" src/uvmsc/phasing/"}
+{"tool": "read_file", "args": "1155 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/phasing/uvm_phase.cpp 1085"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/phasing/uvm_topdown_phase.cpp 65"}
+{"tool": "run_command", "args": "rg -n \"m_apply_verbosity_settings\" src/"}
+{"tool": "read_file", "args": "1620 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_component.cpp 1550"}
+{"tool": "run_command", "args": "rg -n \"m_name\\s*=\" src/uvmsc/base/uvm_component.cpp"}
+{"tool": "read_file", "args": "1675 <worktree>/uvm-systemc__cmdline-processor__shell__s0/src/uvmsc/base/uvm_component.cpp 1625"}

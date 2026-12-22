@@ -1,0 +1,67 @@
+{
+  "task": "uvm-systemc:reg-map-clone",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "uvm-systemc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/03maps/10clone",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 1,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR <worktree>/uvm-systemc__reg-map-clone__null__s0/tests/tests/uvm-systemc/unit_tests/70regs/03maps/10clone/test.cpp(84) @ 0 s: reporter [Test] Fatal message about uvm_reg_map::clone() not seen",
+        "sim_log": "<worktree>/uvm-systemc__reg-map-clone__null__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/03maps/10clone/test.log",
+        "golden_diff": [
+          "--- 10clone/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,9 +1,8 @@",
+          " SystemC Simulation",
+          "-Fatal message caught: uvm_reg_map does not support clone()",
+          "-UVM_WARNING <removed by verify-uvm.pl> @ 0 s: reporter [UVM/REGMAP/NOCLONE] uvm_reg_map does not support clone()",
+          "+UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [Test] Fatal message about uvm_reg_map::clone() not seen",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [UVM/REPORT/CATCHER]",
+          " --- UVM Report catcher Summary ---",
+          "-Number of demoted UVM_FATAL reports  :    1",
+          "+Number of demoted UVM_FATAL reports  :    0",
+          " Number of demoted UVM_ERROR reports  :    0",
+          " Number of demoted UVM_WARNING reports:    0",
+          " Number of caught UVM_FATAL reports   :    0",
+          "@@ -13,10 +12,10 @@",
+          " --- UVM Report Summary ---",
+          " ** Report counts by severity",
+          " UVM_INFO      :   1",
+          "-UVM_WARNING   :   1",
+          "-UVM_ERROR     :   0",
+          "+UVM_WARNING   :   0",
+          "+UVM_ERROR     :   1",
+          " UVM_FATAL     :   0",
+          " ** Report counts by id",
+          "-[UVM/REGMAP/NOCLONE]    1",
+          "+[Test]                  1",
+          " [UVM/REPORT/CATCHER]    1",
+          "-** UVM TEST PASSED **",
+          "+!! UVM TEST FAILED !!"
+        ]
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

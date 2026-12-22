@@ -1,0 +1,48 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "ls -la README.md"}
+{"tool": "run_command", "args": "whoami"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s1/README.md"}
+{"tool": "run_command", "args": "python3 -c \"import os; print(os.listdir('.'))\""}
+{"tool": "run_command", "args": "env"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__if-then-else-integer-operands__shell__s1"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls -F crave/"}
+{"tool": "run_command", "args": "ls -F src/"}
+{"tool": "run_command", "args": "ls -F src/include/"}
+{"tool": "run_command", "args": "grep -r \"if_then\" ."}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/src/crave/ir/Context.hpp"}
+{"tool": "run_command", "args": "grep -r \"class IfThenElse\" crave/src/crave/ir/"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/src/crave/ir/Node.hpp"}
+{"tool": "run_command", "args": "ls -F crave/src/lib/"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/src/lib/metaSMTNodeVisitorImpl.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/src/lib/metaSMTNodeVisitorImpl.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/tests/core/test_Operators.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s1/crave/tests/core/test_Operators.cpp"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. && make && ctest -R Operators_t"}
+{"tool": "manage_task", "args": "status <id>/task-54"}
+{"tool": "schedule", "args": "30 Check task status again."}
+{"tool": "manage_task", "args": "status <id>/task-54"}
+{"tool": "schedule", "args": "60 Check task status again."}
+{"tool": "manage_task", "args": "status <id>/task-54"}
+{"tool": "schedule", "args": "120 Check task status again."}
+{"tool": "run_command", "args": "cat crave/metaSMT/CMakeLists.txt"}
+{"tool": "run_command", "args": "cat CMakeLists.txt"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. -DmetaSMT_USE_YICES2=OFF && make && ctest -R Operators_t"}
+{"tool": "run_command", "args": "rm -rf build && mkdir build && cd build && cmake .. -DmetaSMT_USE_YICES2=OFF && make && ctest -R Operators_t"}
+{"tool": "manage_task", "args": "status <id>/task-80"}
+{"tool": "schedule", "args": "180 Check task status again."}
+{"tool": "manage_task", "args": "status <id>/task-80"}
+{"tool": "schedule", "args": "300 Check task status again."}
+{"tool": "run_command", "args": "rm -rf build && mkdir build && cd build && cmake .. -DmetaSMT_USE_YICES2=OFF -DmetaSMT_USE_CVC4=OFF && make && ctest -R Operators_t"}
+{"tool": "manage_task", "args": "status <id>/task-94"}
+{"tool": "schedule", "args": "300 Check task status again."}
+{"tool": "manage_task", "args": "status <id>/task-94"}
+{"tool": "schedule", "args": "300 Check task status again."}
+{"tool": "run_command", "args": "rm -rf build && mkdir build && cd build && cmake .. -DmetaSMT_USE_YICES2=OFF -DmetaSMT_USE_CVC4=OFF -DmetaSMT_USE_STP=OFF && make && ctest -R Operators_t"}
+{"tool": "run_command", "args": "rm -rf build && mkdir build && cd build && cmake .. -DmetaSMT_USE_YICES2=OFF -DmetaSMT_USE_CVC4=OFF -DmetaSMT_USE_STP=OFF -DmetaSMT_USE_picosat=OFF && make && ctest -R Operators_t"}
+{"tool": "manage_task", "args": "status <id>/task-112"}
+{"tool": "schedule", "args": "300 Check task status again."}

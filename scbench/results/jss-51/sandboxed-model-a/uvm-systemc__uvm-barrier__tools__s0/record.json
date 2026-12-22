@@ -1,0 +1,97 @@
+{
+  "task": "uvm-systemc:uvm-barrier",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 252,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "mcp__scbench__build": 1,
+      "run_command": 4,
+      "run_workflow": 49
+    },
+    "tool_calls_total": 54,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 193061,
+      "output_tokens": 6879,
+      "thinking_tokens": 367,
+      "cache_read_input_tokens": 2262633
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 83.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/examples/simple/factory/basic",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "examples-simple-factory-basic",
+          "seconds": 2.2,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__uvm-barrier__tools__s0/src/uvmsc/base/uvm_barrier.h",
+              "line": 24,
+              "col": 32,
+              "message": "virtual function 'get_type_name' has a different return type ('const std::string &' (aka 'const basic_string<char> &')) than the function it overrides (which has return type 'const std::string' (aka 'const basic_string<char>'))"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-barrier__tools__s0/src/uvmsc/base/uvm_barrier.cpp",
+              "line": 9,
+              "col": 32,
+              "message": "no member named 'type_name' in 'uvm::uvm_barrier'"
+            }
+          ],
+          "error_count": 2,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/11barrier",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-11barrier",
+          "seconds": 2.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__uvm-barrier__tools__s0/src/uvmsc/base/uvm_barrier.h",
+              "line": 24,
+              "col": 32,
+              "message": "virtual function 'get_type_name' has a different return type ('const std::string &' (aka 'const basic_string<char> &')) than the function it overrides (which has return type 'const std::string' (aka 'const basic_string<char>'))"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-barrier__tools__s0/src/uvmsc/base/uvm_barrier.cpp",
+              "line": 9,
+              "col": 32,
+              "message": "no member named 'type_name' in 'uvm::uvm_barrier'"
+            }
+          ],
+          "error_count": 2,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 7 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

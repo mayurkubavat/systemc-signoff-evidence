@@ -1,0 +1,10 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "echo \"hello\""}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "run_command", "args": "ls -F ."}
+{"tool": "manage_subagents", "args": "list"}
+{"tool": "run_command", "args": "ls <worktree>/"}
+{"tool": "run_command", "args": "grep -r \"uvm_objection\" ."}
+{"tool": "run_command", "args": "ls"}

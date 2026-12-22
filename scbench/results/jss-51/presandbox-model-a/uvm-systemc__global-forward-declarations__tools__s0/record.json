@@ -1,0 +1,52 @@
+{
+  "task": "uvm-systemc:global-forward-declarations",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 184,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 6,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 1,
+      "mcp__scbench__run_test": 3,
+      "read_file": 24,
+      "run_command": 24
+    },
+    "tool_calls_total": 61,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 246781,
+      "output_tokens": 18154,
+      "thinking_tokens": 13073,
+      "cache_read_input_tokens": 2062642
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 280.4,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/00basic/99fixes/06global_names",
+        "seconds": 0.4,
+        "uvm_counts": null,
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/00basic/99fixes/06global_names/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 9 insertions(+), 9 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

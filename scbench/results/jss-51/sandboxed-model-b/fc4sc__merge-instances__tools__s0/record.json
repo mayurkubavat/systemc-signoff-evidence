@@ -1,0 +1,68 @@
+{
+  "task": "fc4sc:merge-instances",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 183,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 7,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 5,
+      "read_file": 13,
+      "run_command": 4,
+      "run_workflow": 16,
+      "write_file": 1
+    },
+    "tool_calls_total": 47,
+    "num_turns": 52,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 186964,
+      "output_tokens": 12896,
+      "thinking_tokens": 3646,
+      "cache_read_input_tokens": 2205696
+    },
+    "duration_ms": 147077,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 150.2,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "merge_instances.coverpoint_bins_are_merged",
+          "merge_instances.cross_bins_are_merged",
+          "merge_instances.goal_of_the_type_applies",
+          "merge_instances.hits_are_added_for_at_least",
+          "merge_instances.weighted_average_by_default",
+          "merge_instances.written_to_ucis_xml"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 67,
+          "failed": 2,
+          "total": 6
+        },
+        "failed": [
+          "merge_instances.cross_bins_are_merged",
+          "merge_instances.written_to_ucis_xml"
+        ],
+        "log_tail": "    Start 50: merge_instances.written_to_ucis_xml\n6/6 Test #50: merge_instances.written_to_ucis_xml ...........***Failed    0.00 sec\nNote: Google Test filter = merge_instances.written_to_ucis_xml\n[==========] Running 1 test from 1 test suite.\n[----------] Global test environment set-up.\n[----------] 1 test from merge_instances\n[ RUN      ] merge_instances.written_to_ucis_xml\n<worktree>/fc4sc__merge-instances__tools__s0/test/fc4sc/merge_instances_test.cpp:198: Failure\nExpected: (xml.find(\"merge_instances=\\\"true\\\"\", first + 1)) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615\n\n[  FAILED  ] merge_instances.written_to_ucis_xml (0 ms)\n[----------] 1 test from merge_instances (0 ms total)\n\n[----------] Global test environment tear-down\n[==========] 1 test from 1 test suite ran. (0 ms total)\n[  PASSED  ] 0 tests.\n[  FAILED  ] 1 test, listed below:\n[  FAILED  ] merge_instances.written_to_ucis_xml\n\n 1 FAILED TEST\n\n\n67% tests passed, 2 tests failed out of 6\n\nTotal Test time (real) =   0.02 sec\n\nThe following tests FAILED:\n\t 48 - merge_instances.cross_bins_are_merged (Failed)\n\t 50 - merge_instances.written_to_ucis_xml (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 75 insertions(+), 12 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

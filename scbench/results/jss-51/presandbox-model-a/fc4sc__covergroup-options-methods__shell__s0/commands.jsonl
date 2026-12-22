@@ -1,0 +1,58 @@
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME: $SYSTEMC_HOME\"\nls -la"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME\nninja -C build\nctest --test-dir build --output-on-failure"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__covergroup-options-methods__shell__s0/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__covergroup-options-methods__shell__s0/test/fc4sc/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DFC4SC_BUILD_TESTS=ON -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME"}
+{"tool": "run_command", "args": "ninja -C build\nctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "find includes -type f"}
+{"tool": "read_file", "args": "150 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_base.hpp 1"}
+{"tool": "read_file", "args": "300 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_base.hpp 151"}
+{"tool": "read_file", "args": "450 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_base.hpp 301"}
+{"tool": "read_file", "args": "600 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_base.hpp 451"}
+{"tool": "read_file", "args": "800 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_base.hpp 601"}
+{"tool": "read_file", "args": "1020 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_base.hpp 801"}
+{"tool": "read_file", "args": "150 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_covergroup.hpp 1"}
+{"tool": "read_file", "args": "300 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_covergroup.hpp 151"}
+{"tool": "read_file", "args": "450 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_covergroup.hpp 301"}
+{"tool": "read_file", "args": "626 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_covergroup.hpp 451"}
+{"tool": "read_file", "args": "150 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_master.hpp 1"}
+{"tool": "read_file", "args": "300 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_master.hpp 151"}
+{"tool": "read_file", "args": "450 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_master.hpp 301"}
+{"tool": "read_file", "args": "612 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_master.hpp 451"}
+{"tool": "read_file", "args": "150 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_coverpoint.hpp 1"}
+{"tool": "read_file", "args": "300 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_coverpoint.hpp 151"}
+{"tool": "read_file", "args": "450 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_coverpoint.hpp 301"}
+{"tool": "read_file", "args": "600 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_coverpoint.hpp 451"}
+{"tool": "read_file", "args": "750 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_coverpoint.hpp 601"}
+{"tool": "read_file", "args": "901 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_coverpoint.hpp 751"}
+{"tool": "read_file", "args": "150 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_cross.hpp 1"}
+{"tool": "read_file", "args": "350 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_cross.hpp 151"}
+{"tool": "read_file", "args": "446 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_cross.hpp 351"}
+{"tool": "read_file", "args": "150 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_options.hpp 1"}
+{"tool": "read_file", "args": "150 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_scope.hpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/xml_printer.hpp 1"}
+{"tool": "run_command", "args": "grep -rn \"detect_overlap\" includes/ test/"}
+{"tool": "run_command", "args": "grep -rn \"print_data_xml\" includes/ test/"}
+{"tool": "read_file", "args": "551 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/xml_printer.hpp 500"}
+{"tool": "read_file", "args": "320 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/xml_printer.hpp 250"}
+{"tool": "read_file", "args": "260 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/xml_printer.hpp 230"}
+{"tool": "run_command", "args": "grep -rn \"throw \" includes/ test/"}
+{"tool": "run_command", "args": "grep -rn \"name_check\" test/ includes/"}
+{"tool": "read_file", "args": "50 <worktree>/fc4sc__covergroup-options-methods__shell__s0/test/fc4sc/context_test.cpp 1"}
+{"tool": "run_command", "args": "grep -rn \"EXPECT_THROW\" test/"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__covergroup-options-methods__shell__s0/test/fc4sc/scope_test.cpp 1"}
+{"tool": "run_command", "args": "grep -rn \"public cvg_base\" includes/"}
+{"tool": "run_command", "args": "grep -rn \"#include.*fc4sc\" test/"}
+{"tool": "run_command", "args": "grep -rn \"cvg_insts\" includes/"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_bin.hpp 1"}
+{"tool": "read_file", "args": "600 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_bin.hpp 500"}
+{"tool": "run_command", "args": "grep -rn \"intersection(\" includes/"}
+{"tool": "read_file", "args": "120 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_intervals.hpp 60"}
+{"tool": "read_file", "args": "60 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_intervals.hpp 1"}
+{"tool": "run_command", "args": "grep -rn \"interval(\" includes/fc4sc_bin.hpp"}
+{"tool": "read_file", "args": "220 <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_bin.hpp 130"}
+{"tool": "run_command", "args": "grep -rn \"overlap\" test/"}
+{"tool": "read_file", "args": "60 <worktree>/fc4sc__covergroup-options-methods__shell__s0/test/fc4sc/bin_range_overlap.cpp 1"}
+{"tool": "read_file", "args": "125 <worktree>/fc4sc__covergroup-options-methods__shell__s0/test/fc4sc/bin_range_overlap.cpp 55"}
+{"tool": "run_command", "args": "grep -rn \"coverage_save\" includes/ test/"}
+{"tool": "run_command", "args": "grep -rn \"COVERPOINT\" test/"}

@@ -1,0 +1,70 @@
+{
+  "task": "fc4sc:cross-inst-coverage-counts",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": -9,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 5,
+      "manage_task": 1,
+      "read_file": 3,
+      "run_command": 47,
+      "write_file": 1
+    },
+    "tool_calls_total": 57,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 182710,
+      "output_tokens": 8009,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 1755844
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 7,
+      "nudged_at": null,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 7,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 342.5,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "cross_get_inst_coverage.counts_overload_returns_percentage",
+          "cross_get_inst_coverage.covergroup_counts_overload_agrees"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 2
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 3 insertions(+), 29 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

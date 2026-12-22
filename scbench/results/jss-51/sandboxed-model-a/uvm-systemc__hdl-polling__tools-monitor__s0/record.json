@@ -1,0 +1,103 @@
+{
+  "task": "uvm-systemc:hdl-polling",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 12,
+      "mcp__scbench__build": 5,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 3,
+      "read_file": 10,
+      "run_command": 4,
+      "run_workflow": 16,
+      "write_file": 2
+    },
+    "tool_calls_total": 53,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 192897,
+      "output_tokens": 12777,
+      "thinking_tokens": 3934,
+      "cache_read_input_tokens": 1891117
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 15,
+      "nudged_at": null,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 15,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 109.7,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/examples/simple/factory/basic",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "examples-simple-factory-basic",
+          "seconds": 1.9,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__tools-monitor__s0/src/uvmsc/base/../../../include/uvm/uvm_hdl_polling.h",
+              "line": 5,
+              "col": 10,
+              "message": "'../../src/uvmsc/base/uvm_object_defines.h' file not found"
+            }
+          ],
+          "error_count": 1,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/13hdl_polling",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-13hdl_polling",
+          "seconds": 1.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__tools-monitor__s0/src/uvmsc/base/../../../include/uvm/uvm_hdl_polling.h",
+              "line": 5,
+              "col": 10,
+              "message": "'../../src/uvmsc/base/uvm_object_defines.h' file not found"
+            }
+          ],
+          "error_count": 1,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 3 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "fail"
+}

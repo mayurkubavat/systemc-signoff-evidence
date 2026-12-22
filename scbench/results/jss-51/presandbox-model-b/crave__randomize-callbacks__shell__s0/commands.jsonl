@@ -1,0 +1,40 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -R src/include crave/src"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/crave/experimental/Object.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/lib/experimental/Object.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/crave/experimental/SequenceItem.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "run_command", "args": "mkdir build"}
+{"tool": "run_command", "args": "echo $SYSTEMC_HOME"}
+{"tool": "run_command", "args": "cd build && cmake .. -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME && make"}
+{"tool": "manage_task", "args": "status <id>/task-20"}
+{"tool": "manage_task", "args": "status <id>/task-20"}
+{"tool": "manage_task", "args": "kill <id>/task-20"}
+{"tool": "run_command", "args": "ls -R build"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/crave/experimental/Object.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/crave/experimental/Object.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "run_command", "args": "ls -R crave/tests"}
+{"tool": "write_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/tests/experimental/test_RandomizeCallbacks.cpp"}
+{"tool": "run_command", "args": "ls crave/tests"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/tests/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/tests/experimental/test_ExperimentalSequenceItem.cpp"}
+{"tool": "write_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/tests/experimental/test_RandomizeCallbacks.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "run_command", "args": "cd build && make experimental_tests && ./crave/tests/experimental/experimental_tests --run_test=t_randomize_callbacks"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__shell__s0/crave/CMakeLists.txt"}
+{"tool": "run_command", "args": "cd build && make experimental_tests && ./crave/tests/experimental/experimental_tests --run_test=t_randomize_callbacks"}
+{"tool": "run_command", "args": "cd build && make help | grep experimental_tests"}
+{"tool": "run_command", "args": "cd build && cmake .. -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME"}
+{"tool": "manage_task", "args": "status <id>/task-83"}
+{"tool": "manage_task", "args": "kill <id>/task-83"}
+{"tool": "run_command", "args": "cd build && cmake .. -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME -DCRAVE_ENABLE_TESTS=ON"}

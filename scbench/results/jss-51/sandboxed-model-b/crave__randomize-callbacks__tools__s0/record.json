@@ -1,0 +1,61 @@
+{
+  "task": "crave:randomize-callbacks",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 157,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 6,
+      "manage_task": 3,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 4,
+      "read_file": 7,
+      "run_command": 8,
+      "run_workflow": 4,
+      "write_file": 1
+    },
+    "tool_calls_total": 34,
+    "num_turns": 40,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 129451,
+      "output_tokens": 7898,
+      "thinking_tokens": 3555,
+      "cache_read_input_tokens": 831488
+    },
+    "duration_ms": 175221,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 178.3,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "pre_post_randomize",
+          "pre_post_randomize_with"
+        ],
+        "seconds": 0.5,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 2
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 24 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

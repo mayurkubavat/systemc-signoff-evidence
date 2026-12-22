@@ -1,0 +1,81 @@
+{
+  "task": "uvm-systemc:hdl-polling",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 173,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 5,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 7,
+      "run_command": 12,
+      "write_file": 2
+    },
+    "tool_calls_total": 30,
+    "num_turns": 44,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 146265,
+      "output_tokens": 10781,
+      "thinking_tokens": 4777,
+      "cache_read_input_tokens": 1159168
+    },
+    "duration_ms": 90989,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 93.9,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/examples/simple/factory/basic",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 8,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__hdl-polling__tools__s0/build-grade/tests/Testing/uvm-systemc/examples/simple/factory/basic/test.log"
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/13hdl_polling",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-13hdl_polling",
+          "seconds": 1.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__tools__s0/src/uvmsc/cb/uvm_callbacks.h",
+              "line": 252,
+              "col": 10,
+              "message": "'m_register_cb' is a protected member of 'uvm::uvm_hdl_polling'"
+            }
+          ],
+          "error_count": 1,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 1 insertion(+)"
+    ]
+  },
+  "status": "fail"
+}

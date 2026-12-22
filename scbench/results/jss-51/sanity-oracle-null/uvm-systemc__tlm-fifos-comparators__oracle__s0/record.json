@@ -1,0 +1,87 @@
+{
+  "task": "uvm-systemc:tlm-fifos-comparators",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "uvm-systemc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      },
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      },
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      }
+    ],
+    "seconds": 25.8,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 25.8,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__tlm-fifos-comparators__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.log"
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__tlm-fifos-comparators__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo/test.log"
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 5,
+          "UVM_WARNING": 2,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__tlm-fifos-comparators__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 7 files changed, 20 insertions(+)"
+    ]
+  },
+  "status": "pass"
+}

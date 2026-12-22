@@ -1,0 +1,74 @@
+{
+  "task": "uvm-systemc:global-forward-declarations",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 210,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 4,
+      "mcp__scbench__build": 6,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 2,
+      "mcp__scbench__run_test": 6,
+      "read_file": 12,
+      "run_command": 19,
+      "run_workflow": 4
+    },
+    "tool_calls_total": 54,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 234996,
+      "output_tokens": 10089,
+      "thinking_tokens": 4074,
+      "cache_read_input_tokens": 2039808
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 321.7,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/99fixes/06global_names",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-99fixes-06global_names",
+          "seconds": 3.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names/test.cpp",
+              "line": 32,
+              "col": 1,
+              "message": "reference to 'uvm_printer' is ambiguous"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names/test.cpp",
+              "line": 33,
+              "col": 1,
+              "message": "reference to 'uvm_event_callback' is ambiguous"
+            }
+          ],
+          "error_count": 2,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 15 files changed, 30 insertions(+), 15 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

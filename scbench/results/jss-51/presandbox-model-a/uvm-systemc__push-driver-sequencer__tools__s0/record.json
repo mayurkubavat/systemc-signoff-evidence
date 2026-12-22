@@ -1,0 +1,66 @@
+{
+  "task": "uvm-systemc:push-driver-sequencer",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 8,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 13,
+      "run_command": 27,
+      "write_file": 3
+    },
+    "tool_calls_total": 55,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 202526,
+      "output_tokens": 9664,
+      "thinking_tokens": 2876,
+      "cache_read_input_tokens": 2124359
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 103.6,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/03push",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-03push",
+          "seconds": 4.4,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools__s0/src/uvmsc/comps/uvm_push_driver.h",
+              "line": 42,
+              "col": 12,
+              "message": "constructor for 'uvm::uvm_push_driver<item>' must explicitly initialize the base class 'uvm_blocking_put_imp<item, uvm_push_driver<item, item>>' which does not have a default constructor"
+            }
+          ],
+          "error_count": 1,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 2 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

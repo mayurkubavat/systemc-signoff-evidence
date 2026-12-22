@@ -1,0 +1,57 @@
+{
+  "task": "uvm-systemc:sequence-randomization",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "uvm-systemc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/05randomize",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-05randomize",
+          "seconds": 6.3,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp",
+              "line": 238,
+              "col": 5,
+              "message": "use of undeclared identifier 'do_not_randomize'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp",
+              "line": 291,
+              "col": 30,
+              "message": "no member named 'm_uvm_randomize' in 'uvm::uvm_sequence_item'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp",
+              "line": 329,
+              "col": 12,
+              "message": "no member named 'do_not_randomize' in 'count_seq'"
+            }
+          ],
+          "error_count": 3,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

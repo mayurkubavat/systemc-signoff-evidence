@@ -1,0 +1,135 @@
+{
+  "task": "crave:rand-mode",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 7,
+      "manage_task": 2,
+      "read_file": 28,
+      "run_command": 16,
+      "schedule": 2,
+      "write_file": 1
+    },
+    "tool_calls_total": 56,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 200266,
+      "output_tokens": 12028,
+      "thinking_tokens": 4652,
+      "cache_read_input_tokens": 2232320
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 200.9,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "rand_mode_object",
+          "rand_mode_variable"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 92.9,
+          "errors": [
+            {
+              "file": "/opt/homebrew/include/boost/proto/context/callable.hpp",
+              "line": 54,
+              "col": 70,
+              "message": "no member named 'proto_arity_c' in 'crave::Constant'"
+            },
+            {
+              "file": "/opt/homebrew/include/boost/proto/context/callable.hpp",
+              "line": 54,
+              "col": 70,
+              "message": "no member named 'proto_arity_c' in 'crave::Constant'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s1/crave/src/lib/experimental/../../crave/experimental/../backend/../ir/ConstraintManager.hpp",
+              "line": 63,
+              "col": 28,
+              "message": "indirection requires pointer operand ('typename proto::result_of::eval<crave::Constant, crave::Context>::type' (aka 'int') invalid)"
+            },
+            {
+              "file": "/opt/homebrew/include/boost/proto/eval.hpp",
+              "line": 118,
+              "col": 16,
+              "message": "type 'typename Context::template eval<crave::Constant>' does not provide a call operator"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s1/crave/tests/core/test_rand_mode.cpp",
+              "line": 6,
+              "col": 32,
+              "message": "expected class name"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s1/crave/tests/core/test_rand_mode.cpp",
+              "line": 7,
+              "col": 5,
+              "message": "no template named 'crv_variable'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s1/crave/tests/core/test_rand_mode.cpp",
+              "line": 8,
+              "col": 5,
+              "message": "unknown type name 'crv_constraint'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s1/crave/tests/core/test_rand_mode.cpp",
+              "line": 10,
+              "col": 20,
+              "message": "unknown type name 'crv_object_name'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s1/crave/tests/core/test_rand_mode.cpp",
+              "line": 10,
+              "col": 44,
+              "message": "member initializer 'crv_sequence_item' does not name a non-static data member or base class"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s1/crave/tests/core/test_rand_mode.cpp",
+              "line": 14,
+              "col": 20,
+              "message": "no matching constructor for initialization of 'rand_mode_item'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s1/crave/tests/core/test_rand_mode.cpp",
+              "line": 15,
+              "col": 10,
+              "message": "no member named 'rand_mode' in 'rand_mode_item'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s1/crave/tests/core/test_rand_mode.cpp",
+              "line": 17,
+              "col": 22,
+              "message": "no member named 'randomize' in 'rand_mode_item'"
+            }
+          ],
+          "error_count": 12,
+          "warning_count": 146,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 5 files changed, 50 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

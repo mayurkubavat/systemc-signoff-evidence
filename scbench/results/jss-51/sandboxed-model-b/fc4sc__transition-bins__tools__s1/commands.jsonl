@@ -1,0 +1,21 @@
+{"tool": "run_command", "args": "ls -R"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__transition-bins__tools__s1/"}
+{"tool": "run_command", "args": "ls -F /"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__transition-bins__tools__s1/"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__transition-bins__tools__s1/includes/fc4sc.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__transition-bins__tools__s1/includes/fc4sc_bin.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__transition-bins__tools__s1/includes/fc4sc_coverpoint.hpp"}
+{"tool": "write_file", "args": "<worktree>/fc4sc__transition-bins__tools__s1/includes/fc4sc_trans.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__transition-bins__tools__s1/includes/fc4sc_trans.hpp"}
+{"tool": "write_file", "args": "<worktree>/fc4sc__transition-bins__tools__s1/test/test_trans.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__transition-bins__tools__s1/test/"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__transition-bins__tools__s1/test/fc4sc/"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__transition-bins__tools__s1/includes/fc4sc_trans.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__transition-bins__tools__s1/includes/fc4sc_trans.hpp"}
+{"tool": "run_command", "args": "grep -r \"template\" <worktree>/fc4sc__transition-bins__tools__s1/includes/ | grep \"...\""}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__transition-bins__tools__s1/includes/fc4sc_trans.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__transition-bins__tools__s1/includes/fc4sc_trans.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__transition-bins__tools__s1/includes/fc4sc_trans.hpp"}

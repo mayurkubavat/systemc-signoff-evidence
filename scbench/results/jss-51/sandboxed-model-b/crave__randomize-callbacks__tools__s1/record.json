@@ -1,0 +1,63 @@
+{
+  "task": "crave:randomize-callbacks",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 13,
+      "manage_task": 1,
+      "mcp__scbench__build": 4,
+      "mcp__scbench__list_tests": 2,
+      "read_file": 8,
+      "run_command": 24,
+      "schedule": 1
+    },
+    "tool_calls_total": 53,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 219961,
+      "output_tokens": 12403,
+      "thinking_tokens": 4743,
+      "cache_read_input_tokens": 1515520
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 305.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "pre_post_randomize",
+          "pre_post_randomize_with"
+        ],
+        "seconds": 0.3,
+        "summary": {
+          "passed_pct": 0,
+          "failed": 2,
+          "total": 2
+        },
+        "failed": [
+          "experimental_tests/SequenceItem_t/pre_post_randomize",
+          "experimental_tests/SequenceItem_t/pre_post_randomize_with"
+        ],
+        "log_tail": " 1\n: \n  0 vector constraint(s):\n  2 constraint partition(s):\n    #1: [ item.hard_cstr#1 item.hard_cstr#0 item.var.hard_cstr#0 ]\n    #2: [ constraint_6 item.inner.hard_cstr#0 item.inner.var.hard_cstr#0 ]\nZ3 has been automatically selected\nCreate solver for partition [ item.hard_cstr#1 item.hard_cstr#0 item.var.hard_cstr#0 ]\nPartition is solvable with 0 soft constraint(s) deactivated:\nCreate solver for partition [ constraint_6 item.inner.hard_cstr#0 item.inner.var.hard_cstr#0 ]\nPartition is solvable with 0 soft constraint(s) deactivated:\nCreate coverage solver for partition [ item.hard_cstr#1 item.hard_cstr#0 item.var.hard_cstr#0 ]\nCreate coverage solver for partition [ constraint_6 item.inner.hard_cstr#0 item.inner.var.hard_cstr#0 ]\nSolve constraints in partition [ item.hard_cstr#1 item.hard_cstr#0 item.var.hard_cstr#0 ]\nDone solving partition [ item.hard_cstr#1 item.hard_cstr#0 item.var.hard_cstr#0 ]\nSolve constraints in partition [ constraint_6 item.inner.hard_cstr#0 item.inner.var.hard_cstr#0 ]\nDone solving partition [ constraint_6 item.inner.hard_cstr#0 item.inner.var.hard_cstr#0 ]<worktree>/crave__randomize-callbacks__tools__s1/crave/tests/experimental/test_ExperimentalSequenceItem.cpp:387: \u001b[4;31;49mfatal error: in \"SequenceItem_t/pre_post_randomize_with\": critical check callback_log == expected has failed\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"experimental\"\n\u001b[0;39;49m\n\n\n0% tests passed, 2 tests failed out of 2\n\nTotal Test time (real) =   0.30 sec\n\nThe following tests FAILED:\n\t106 - experimental_tests/SequenceItem_t/pre_post_randomize (Failed)\n\t107 - experimental_tests/SequenceItem_t/pre_post_randomize_with (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 20 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

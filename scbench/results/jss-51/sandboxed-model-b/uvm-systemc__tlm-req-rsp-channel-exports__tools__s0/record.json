@@ -1,0 +1,157 @@
+{
+  "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 200,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 3,
+      "mcp__scbench__build": 1,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 3,
+      "run_command": 29,
+      "run_workflow": 18
+    },
+    "tool_calls_total": 56,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 212752,
+      "output_tokens": 9988,
+      "thinking_tokens": 681,
+      "cache_read_input_tokens": 1398784
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 127.7,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-10tlm1-req_rsp_channel",
+          "seconds": 11.1,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 69,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_put_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 70,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_put_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 71,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_get_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 72,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_get_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 73,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_get_peek_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 74,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_get_peek_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 75,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_master_if<int, int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 76,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_slave_if<int, int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 54,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_put_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 55,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_put_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 56,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_get_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 57,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_get_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 58,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_get_peek_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 59,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_get_peek_if<int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 60,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_master_if<int, int>>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 61,
+              "col": 5,
+              "message": "no matching constructor for initialization of 'sc_core::sc_export<tlm::tlm_slave_if<int, int>>'"
+            }
+          ],
+          "error_count": 16,
+          "warning_count": 2,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 36 insertions(+), 4 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

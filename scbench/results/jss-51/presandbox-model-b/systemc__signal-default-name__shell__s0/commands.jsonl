@@ -1,0 +1,39 @@
+{"tool": "run_command", "args": "rg -n \"class sc_signal\\b\" src/"}
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "read_file", "args": "450 <worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h 140"}
+{"tool": "read_file", "args": "120 <worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_buffer.h 1"}
+{"tool": "read_file", "args": "673 <worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h 451"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && which cmake ninja ctest"}
+{"tool": "run_command", "args": "ls tests/systemc/communication/"}
+{"tool": "read_file", "args": "120 <worktree>/systemc__signal-default-name__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "ls tests/"}
+{"tool": "read_file", "args": "100 <worktree>/systemc__signal-default-name__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "rg -n \"ENABLE_TESTS|BUILD_TESTS|tests\" CMakeLists.txt"}
+{"tool": "run_command", "args": "rg -n \"sc_gen_unique_name\" src/sysc/communication/"}
+{"tool": "run_command", "args": "rg -n \"sc_signal_t\\(\" src/sysc/"}
+{"tool": "read_file", "args": "150 <worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h 50"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DENABLE_REGRESSION=ON"}
+{"tool": "run_command", "args": "ls -R tests/systemc/communication/sc_signal tests/systemc/communication/sc_buffer"}
+{"tool": "read_file", "args": "100 <worktree>/systemc__signal-default-name__shell__s0/tests/systemc/communication/sc_signal/constructors/test01.cpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/systemc__signal-default-name__shell__s0/tests/systemc/communication/sc_signal/constructors/golden/test01.log 1"}
+{"tool": "read_file", "args": "90 <worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal_resolved.h 50"}
+{"tool": "read_file", "args": "130 <worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal_rv.h 90"}
+{"tool": "edit_file", "args": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h"}
+{"tool": "edit_file", "args": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h"}
+{"tool": "edit_file", "args": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h"}
+{"tool": "edit_file", "args": "<worktree>/systemc__signal-default-name__shell__s0/src/sysc/communication/sc_signal.h"}
+{"tool": "run_command", "args": "cmake --build build --target systemc tests-systemc-communication-sc_signal-constructors tests-systemc-communication-sc_buffer-test01"}
+{"tool": "run_command", "args": "cmake --build build --target systemc tests/systemc-communication-sc_signal-constructors tests/systemc-communication-sc_buffer-test01"}
+{"tool": "run_command", "args": "ctest --test-dir build -R \"sc_signal/constructors|sc_buffer/test01\" --output-on-failure"}
+{"tool": "run_command", "args": "ctest --test-dir build -N -R \"sc_signal\""}
+{"tool": "run_command", "args": "ctest --test-dir build -N | head -n 25"}
+{"tool": "run_command", "args": "ls -la build/ build/tests/"}
+{"tool": "run_command", "args": "ctest --test-dir build/tests -R \"sc_signal/constructors|sc_buffer/test01\" --output-on-failure"}
+{"tool": "read_file", "args": "150 <worktree>/systemc__signal-default-name__shell__s0/tests/CMakeLists.txt 100"}
+{"tool": "write_file", "args": "<worktree>/systemc__signal-default-name__shell__s0/tests/systemc/communication/sc_signal/default_name/default_name.cpp"}
+{"tool": "write_file", "args": "<worktree>/systemc__signal-default-name__shell__s0/tests/systemc/communication/sc_signal/default_name/golden/default_name.log"}
+{"tool": "run_command", "args": "cmake --build build --target tests/systemc-communication-sc_signal-default_name"}
+{"tool": "run_command", "args": "ctest --test-dir build/tests -R \"sc_signal/default_name\" --output-on-failure"}
+{"tool": "run_command", "args": "cmake --build build --target all-tests"}
+{"tool": "run_command", "args": "git status && git diff src/"}
+{"tool": "run_command", "args": "ctest --test-dir build/tests -j8 --output-on-failure"}

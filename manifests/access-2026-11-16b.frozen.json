@@ -1,0 +1,1191 @@
+{
+  "name": "access-2026-11-16b.frozen",
+  "frozen_utc": "2026-11-17T01:16:10Z",
+  "note": "Frozen for the IEEE Access paper. Fixes after this snapshot wait for a later revision.",
+  "snapshot": {
+    "file": "manifests/access-2026-11-16b.json",
+    "sha256": "10d4151b9b5b6bdf422678221bea5375e88d22944e77518bab80071471b2ed4e",
+    "libraries": {
+      "systemc": {
+        "development": "93115a0b1790b4fbdd2a73b2ff4c0143ab37dd8c",
+        "upstream_sha": "cf66346d8b752958a39cee435b3558686f6796dd",
+        "branch_count": 5
+      },
+      "uvm-systemc": {
+        "development": "b409cb35423b4753cf98d17affd5bc36cb18765f",
+        "upstream_sha": "9e12a34376d02d32d1668353ca03074e5487a848",
+        "branch_count": 46
+      },
+      "crave": {
+        "development": "d14db7b394242a85f08e1da87b49ae0603c3ba87",
+        "upstream_sha": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+        "branch_count": 25
+      },
+      "fc4sc": {
+        "development": "12f1345688a9596400d4286954b1ab5474b0463e",
+        "upstream_sha": "31b9339a34a40975fea0bb92a0ef876a6624b857",
+        "branch_count": 21
+      }
+    },
+    "branch_total": 97
+  },
+  "task_set": {
+    "file": "tasks/access-v1.json",
+    "sha256": "b9086cc5b0deed4956d2f9531e0a2f75ed845ac13f3761f18497174740c72632",
+    "tasks": 51,
+    "per_library": {
+      "systemc": 1,
+      "uvm-systemc": 30,
+      "crave": 11,
+      "fc4sc": 9
+    }
+  },
+  "harness": {
+    "commit": "df2e007da8833ac89343d401a89f6aca071b9bd3",
+    "src_clean": true
+  },
+  "environment": {
+    "install_prefix": "~/.cache/scbench/access-b-tree/prefix (built from the manifest heads)",
+    "cmake": "cmake version 3.31.3",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.4.1.1)",
+    "ninja": "1.12.1",
+    "googletest": "1.14.0 (offline install, CMAKE_PREFIX_PATH)"
+  },
+  "tasks": [
+    {
+      "id": "uvm-systemc:component-schedule-lifetime",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "879c015eacc3db0846e6c5a531c143a5d192e990",
+      "tests": [
+        "uvm-systemc/unit_tests/40phasing/20component_lifetime"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/40phasing/20component_lifetime/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/40phasing/20component_lifetime/test.cpp"
+      ],
+      "statement_sha256": "c5908bfbb090215b2c4760c336407b19d01b79e58607f8bfd8226a1101963131",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:config-db-exists",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "1013c1956c8cfe03871c6d6ec37217a5b30de2f6",
+      "tests": [
+        "uvm-systemc/unit_tests/00basic/99fixes/03config_db_exists"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/03config_db_exists/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/03config_db_exists/test.cpp"
+      ],
+      "statement_sha256": "5afacf5d199ad56043e81b9fc2545420ff1ba3e959c03bb29c36d8bbf2daa888",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:global-forward-declarations",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "0ae0ff273d160e26869ac73760ab09ef62e57cbf",
+      "tests": [
+        "uvm-systemc/unit_tests/00basic/99fixes/06global_names"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names/test.cpp"
+      ],
+      "statement_sha256": "264a09dded6ce706b42e889c4ca252fadb5e28e949a70c5dc742d0446e56c9cd",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:hdl-type-mismatch-message",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "6d0044e90283ff400b00fb123310e0829c7f4484",
+      "tests": [
+        "uvm-systemc/unit_tests/70regs/30bkdr/30type_mismatch"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/30type_mismatch/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/30type_mismatch/test.cpp"
+      ],
+      "statement_sha256": "0b0f4c426f8a15a668ee92c3d421f8c732f27295b4ca180602e978565350cb1a",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:re-match-search",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "36483c08d50ddcc32a47e4c52e226f4f7c126875",
+      "tests": [
+        "uvm-systemc/unit_tests/00basic/99fixes/04re_match"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/04re_match/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/04re_match/test.cpp"
+      ],
+      "statement_sha256": "b0f9fb2be94d05a4641d2a221c51f8171192d6b3480df8a0a029047fbe51e999",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:reg-deterministic-order",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "d7af0781dc5411bd0c17353331accf11b7cb53a8",
+      "tests": [
+        "uvm-systemc/unit_tests/70regs/02regs/30creation_order"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order/test.cpp"
+      ],
+      "statement_sha256": "c5f357c0bb377d3ca4ed42806ad6dd2bff6cc318ecfbdec7d3eaea724ab54c76",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:reg-map-internal-names",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "a2e326f02dd74f38ca6dee4d03c81c6c79526d53",
+      "tests": [
+        "uvm-systemc/unit_tests/00basic/99fixes/05factory_reg_rw"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/05factory_reg_rw/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/05factory_reg_rw/test.cpp"
+      ],
+      "statement_sha256": "17e4473b65c28fb41a107490c9421ad9012c76108794d827eef149bfff29dcb5",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:reg-map-small-memory",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "302a443cdbb773a4d7ce349b08443f7d81d70f3f",
+      "tests": [
+        "uvm-systemc/unit_tests/70regs/05mem/30stride"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/05mem/30stride/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/70regs/05mem/30stride/test.cpp"
+      ],
+      "statement_sha256": "1dab1931663ce9feec6a5b50189996ad44ad355800b02eaafad79668db11a736",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:resource-pool-spell-check",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "be58442ad606ca22141465a54784092178b7b9a8",
+      "tests": [
+        "uvm-systemc/unit_tests/00basic/99fixes/02resource_read_by_name"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02resource_read_by_name/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02resource_read_by_name/test.cpp"
+      ],
+      "statement_sha256": "ba9c5f8cc40c86a03c204d3dab35fab1bebd2defefeb1a6ac5f923a390a14c69",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:sequencer-killed-requests",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "ce20f0e2cce7a3e25b88ffbcf94ebe29fa175348",
+      "tests": [
+        "uvm-systemc/unit_tests/30seq/01lock_zombie"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/01lock_zombie/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/30seq/01lock_zombie/test.cpp"
+      ],
+      "statement_sha256": "bc0f94d93ed6466600a8847f3b10337356465d17197bc4ec8187d6d362493431",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:uvm-pool",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "174aa6069c1e9b770b40511b54ee6d48db303934",
+      "tests": [
+        "uvm-systemc/unit_tests/00basic/10pool"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/10pool/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp"
+      ],
+      "statement_sha256": "13c8ffdd751fb84b433e45efc3e02048eceb13a74430946455e8b6891fed7233",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:uvm-heartbeat",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "c4945ec0437ed8041cab949197c189b148daf67e",
+      "gold": "c1eb3febe7a12026c8af863aca52dc7885dfda82",
+      "tests": [
+        "uvm-systemc/unit_tests/00basic/12heartbeat"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp"
+      ],
+      "statement_sha256": "ff87c8f606b1a42af15e397ea4f6592758230f1d067d43f1b261dcbc4a2f1ca4",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:uvm-sequence-library",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "67336eb9f47024e0f1e6061b8bb8456ea2336fe3",
+      "tests": [
+        "uvm-systemc/unit_tests/30seq/02sequence_library"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/02sequence_library/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/30seq/02sequence_library/test.cpp"
+      ],
+      "statement_sha256": "449dc6cadda81fdafebbf19a5d45194bfd488ee0ad9035c2fd740d4dae3a3592",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:objection-callbacks",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "c4945ec0437ed8041cab949197c189b148daf67e",
+      "tests": [
+        "uvm-systemc/unit_tests/40phasing/30objection_callbacks"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/40phasing/30objection_callbacks/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/40phasing/30objection_callbacks/test.cpp"
+      ],
+      "statement_sha256": "a90ee2bafff24148dcd20cff8ff651e197ef0c18c369a60cd41b0854682878d4",
+      "reviewed": true
+    },
+    {
+      "id": "systemc:signal-default-name",
+      "project": "systemc",
+      "repo": "oss-workbench",
+      "base": "cf66346d8b752958a39cee435b3558686f6796dd",
+      "gold": "ad3d332ca74ab906bf0899850543ae5a0bb70db4",
+      "tests": [
+        "systemc/communication/sc_signal/default_name"
+      ],
+      "hidden_files": [
+        "tests/systemc/communication/sc_signal/default_name/default_name.cpp",
+        "tests/systemc/communication/sc_signal/default_name/golden/default_name.log"
+      ],
+      "statement_sha256": "9c89ad3c8b7c260ecdd010e919c673ef87217d1b81704df2ce5385c5316f9888",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:algorithmic-comparator",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "0164557ae6e5b5af7d07286eedfc18ddf0357a5f",
+      "gold": "9f9689410b8bed8a0e2d10b207ae95e9b87a9851",
+      "tests": [
+        "uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp"
+      ],
+      "statement_sha256": "b8b45013cc28090779d6823019810df08abd049f8477d9a35b3672e3cf22557c",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:cmdline-config-bitstream",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "7951a5cbbcba8c42413f354ce491e22cdc4f2d74",
+      "gold": "27c242a64509b01c283e7a99c880d98788af099c",
+      "tests": [
+        "uvm-systemc/unit_tests/05cmdline/06config_bitstream"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/06config_bitstream/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/06config_bitstream/test.cpp"
+      ],
+      "statement_sha256": "c02c8399bbacedd3c8d00726418094082187b402c6fe4d0f2146e8432734fa75",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:cmdline-objection-trace",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "7951a5cbbcba8c42413f354ce491e22cdc4f2d74",
+      "gold": "d35776f76a140f49098d7465f9999eff607ad07c",
+      "tests": [
+        "uvm-systemc/unit_tests/05cmdline/05objection_trace"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/05objection_trace/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/05objection_trace/test.cpp"
+      ],
+      "statement_sha256": "bc8b5fb5384aa940e5d06823a99b0df11849f306aa1b784380df0dd2a754f01c",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:cmdline-processor",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "7951a5cbbcba8c42413f354ce491e22cdc4f2d74",
+      "tests": [
+        "uvm-systemc/unit_tests/05cmdline/01processor",
+        "uvm-systemc/unit_tests/05cmdline/02testname",
+        "uvm-systemc/unit_tests/05cmdline/03settings",
+        "uvm-systemc/unit_tests/05cmdline/04report"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/04report/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/04report/test.cpp"
+      ],
+      "statement_sha256": "7762db3fa2c1cc90105bc1b06577d9051369b05ea5061b65b966a46c7f0f9ea4",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:hdl-polling",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "afa132771fd4129be871ee6754dfc49a4f59e804",
+      "tests": [
+        "uvm-systemc/examples/simple/factory/basic",
+        "uvm-systemc/unit_tests/00basic/13hdl_polling"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/examples/simple/factory/basic/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp"
+      ],
+      "statement_sha256": "51630f50f2bdd9c3d2de463858c1722fff6978d9d3cb4a2fb778e25509838e30",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:push-driver-sequencer",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "6b5819930a528dc68d0ee673ba1cfc5da3a8013a",
+      "gold": "9d3507e772b21e31791aaa4a9cd5279f01e60e90",
+      "tests": [
+        "uvm-systemc/unit_tests/30seq/03push"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/03push/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp"
+      ],
+      "statement_sha256": "f286acd42fc073254409cb1872d318e348ed47721bdcc6f2e7fd51c595cb57d9",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:random-seed",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "0814dcb4ce6163e808058c04057e01423a7e5866",
+      "tests": [
+        "uvm-systemc/examples_uvmsc/sequence/arbitration",
+        "uvm-systemc/unit_tests/00basic/01random_seed",
+        "uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "uvm-systemc/unit_tests/20sequences/02weighted_arbitration"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/examples_uvmsc/sequence/arbitration/golden/sc_main.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/02weighted_arbitration/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/02weighted_arbitration/test.cpp"
+      ],
+      "statement_sha256": "4031503be164a560383b2b94a3edb16b087877bd8aa304d1a8bcee5330e309d4",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:reg-backdoor-access",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "a895010087d9f42a5b72499169746f3eff441148",
+      "gold": "95f2f76248ade6664c6b2c4fdd1bd3b4ace56fe5",
+      "tests": [
+        "uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch",
+        "uvm-systemc/unit_tests/70regs/30bkdr/20reg_access"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/dut.h",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access/test.cpp"
+      ],
+      "statement_sha256": "bc2272fc53c96a8dcd099b454ffece280e33358e668c27dc7e7c5722f1b7b08b",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:reg-transaction-order-policy",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "c55a991369b76cb94b74bbb65d09cd230dae77d9",
+      "tests": [
+        "uvm-systemc/unit_tests/70regs/02regs/40order_policy"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.cpp"
+      ],
+      "statement_sha256": "da95ca16c90b1530fff9982746ac0155ba7f8e33fea80fe0be83baa3f95f2964",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:tlm-fifos-comparators",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "0164557ae6e5b5af7d07286eedfc18ddf0357a5f",
+      "tests": [
+        "uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo",
+        "uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo",
+        "uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp"
+      ],
+      "statement_sha256": "1d37e9350bde7fea119effe9411b799bc657e3b2f8c2d77f666a621e181c4a69",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:uvm-barrier",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "174aa6069c1e9b770b40511b54ee6d48db303934",
+      "gold": "cde2b9aa62c97847829dc4a409806f51bee054cc",
+      "tests": [
+        "uvm-systemc/examples/simple/factory/basic",
+        "uvm-systemc/unit_tests/00basic/11barrier"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/examples/simple/factory/basic/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/11barrier/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/00basic/11barrier/test.cpp"
+      ],
+      "statement_sha256": "419ff52d975e6573c0781ad1ea82744f1a6fe7f7dceef2533d56e9effa9360db",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:reg-field-full-width",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "142b260b9bf014d6d96dd2e1f380af2fa9ab7e29",
+      "tests": [
+        "uvm-systemc/unit_tests/70regs/01fields/20full_width"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/01fields/20full_width/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/70regs/01fields/20full_width/test.cpp"
+      ],
+      "statement_sha256": "b63464d9774b8f4353afa1fc87b6a07e5d09400649a64d2a085c754b7aa5e3c2",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:reg-map-clone",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "e969e92cf6d7ee072f67dc0e919e3bf4765ef516",
+      "tests": [
+        "uvm-systemc/unit_tests/70regs/03maps/10clone"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/03maps/10clone/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/70regs/03maps/10clone/test.cpp"
+      ],
+      "statement_sha256": "098eac61b853511ac3e2a9fa78c0642c60f637862a8dd25bfa5a5e4cdde23f9c",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:sequencer-rsp-export",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "6b5819930a528dc68d0ee673ba1cfc5da3a8013a",
+      "tests": [
+        "uvm-systemc/unit_tests/30seq/04rsp_export"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/04rsp_export/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/30seq/04rsp_export/test.cpp"
+      ],
+      "statement_sha256": "6321ace3685128625ba88cc5ab88a59670dbba4af622fee80f163e47466865a4",
+      "reviewed": true
+    },
+    {
+      "id": "crave:bdd-solver-odr",
+      "project": "crave",
+      "repo": "~/.cache/scbench/replay/crave/src",
+      "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+      "gold": "09ba7fe142bb9d75c2ef590b2c46652959cac3a1",
+      "tests": [
+        "failed_shapes_depend_on_max_nodes",
+        "failed_shapes_do_not_displace_samplers",
+        "get_leaves_random_numbers_unchanged",
+        "many_objects_share_samplers",
+        "no_sampler_for_complex_constraints",
+        "samples_all_solutions",
+        "samples_wide_variable",
+        "shared_by_constraints_of_the_same_shape",
+        "single_variable_constraint_spread",
+        "single_variable_constraint_spread_64_bits",
+        "unused_samplers_are_released"
+      ],
+      "hidden_files": [
+        "crave/tests/CMakeLists.txt",
+        "crave/tests/core/solver_independent_tests.cpp",
+        "crave/tests/core/test_BddSampler.cpp",
+        "crave/tests/core/test_Distribution.cpp",
+        "crave/tests/core/test_UserConstraint.cpp",
+        "crave/tests/sysc/process_stability.cmake",
+        "crave/tests/sysc/process_stability.cpp"
+      ],
+      "statement_sha256": "a03100b602c11b9c8ef700f7a82a1dfc225dff8ffbaba02b35716abfbcbbfef3",
+      "reviewed": true,
+      "replay": {
+        "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+        "orig_gold": "49da55ab66dc898aa4b77eda559e7c03b3cfc9ea",
+        "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+        "build_branches": {
+          "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+          "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+          "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+          "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+          "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+          "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+          "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+          "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+          "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+        },
+        "conflicts_resolved": [
+          "49da55ab6"
+        ],
+        "changed_lines_identical": true
+      }
+    },
+    {
+      "id": "crave:default-dist-bdd",
+      "project": "crave",
+      "repo": "~/.cache/scbench/replay/crave/src",
+      "base": "09ba7fe142bb9d75c2ef590b2c46652959cac3a1",
+      "gold": "86123447f46ba64a19324d379aed21282038b61f",
+      "tests": [
+        "complex_constraint_by_constant",
+        "complex_constraint_spread",
+        "constrained_variable_spread",
+        "constrained_variable_spread_64_bits",
+        "constrained_variable_spread_randomize_with",
+        "constrained_variable_user_dist",
+        "constrained_variable_user_dist_randomize_with",
+        "many_items_share_samplers"
+      ],
+      "hidden_files": [
+        "crave/tests/experimental/test_ExperimentalDistribution.cpp"
+      ],
+      "statement_sha256": "4eff1318f459b9b5b4cd8495ce05dccd8f96ca44d41751a377d9b4a23e12ed7e",
+      "reviewed": true,
+      "replay": {
+        "orig_base": "49da55ab66dc898aa4b77eda559e7c03b3cfc9ea",
+        "orig_gold": "a712ee8c216308b9f08a8975d06847cc477427ca",
+        "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+        "build_branches": {
+          "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+          "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+          "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+          "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+          "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+          "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+          "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+          "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+          "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+        },
+        "conflicts_resolved": [
+          "49da55ab6"
+        ],
+        "changed_lines_identical": true
+      }
+    },
+    {
+      "id": "crave:if-then-else-integer-operands",
+      "project": "crave",
+      "repo": "~/.cache/scbench/replay/crave/src",
+      "base": "d9aaff993ae00694f1b1f333613c5b1a91861271",
+      "gold": "3f3d3b09bcc83be91eaf03b1b5595a4f8165a1a4",
+      "tests": [
+        "if_then_else_int_t1",
+        "if_then_else_mixed_branches",
+        "if_then_int_t1"
+      ],
+      "hidden_files": [
+        "crave/tests/core/test_Operators.cpp",
+        "crave/tests/experimental/test_ExperimentalOperators.cpp"
+      ],
+      "statement_sha256": "fcaf31b01fb864f0848e0f6ab88aa57e236ad3d360b6be90e1fde5897b6e6b12",
+      "reviewed": true,
+      "replay": {
+        "orig_base": "9661da26c07a33040d422c686349ca4b4d7b4322",
+        "orig_gold": "826ec5e5d616decc5f0967b25e6f128c53c5a6e5",
+        "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+        "build_branches": {
+          "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+          "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+          "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+          "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+          "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+          "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+          "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+          "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+          "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+        },
+        "conflicts_resolved": [],
+        "changed_lines_identical": true
+      }
+    },
+    {
+      "id": "crave:logical-operators-on-integers",
+      "project": "crave",
+      "repo": "~/.cache/scbench/replay/crave/src",
+      "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+      "gold": "d9aaff993ae00694f1b1f333613c5b1a91861271",
+      "tests": [
+        "logical_int_operands_t1",
+        "logical_not_t3"
+      ],
+      "hidden_files": [
+        "crave/tests/experimental/test_ExperimentalOperators.cpp"
+      ],
+      "statement_sha256": "39b4d63f1d8811cf1bbbd3c08e08deb7325c4d47779a13f223ac87130f2e9ff0",
+      "reviewed": true,
+      "replay": {
+        "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+        "orig_gold": "9661da26c07a33040d422c686349ca4b4d7b4322",
+        "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+        "build_branches": {
+          "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+          "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+          "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+          "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+          "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+          "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+          "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+          "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+          "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+        },
+        "conflicts_resolved": [],
+        "changed_lines_identical": true
+      }
+    },
+    {
+      "id": "crave:vector-randomization",
+      "project": "crave",
+      "repo": "~/.cache/scbench/replay/crave/src",
+      "base": "09ba7fe142bb9d75c2ef590b2c46652959cac3a1",
+      "gold": "baa01c7671ad3879124d05f8a38cd0c46227fd4f",
+      "tests": [
+        "vector_element_spread",
+        "vector_element_spread_64_bits",
+        "vector_index_constraint",
+        "vector_shared_sampler",
+        "vector_size_only",
+        "vector_sorted"
+      ],
+      "hidden_files": [
+        "crave/tests/experimental/test_ExperimentalVector_Constraint.cpp"
+      ],
+      "statement_sha256": "b9eee694c14c79bb7fe1b2c7f0aa0ad98508cb41177ae9d614d931519689000d",
+      "reviewed": true,
+      "replay": {
+        "orig_base": "49da55ab66dc898aa4b77eda559e7c03b3cfc9ea",
+        "orig_gold": "def520b811c27d94a85efca46a415d49b00aaa3a",
+        "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+        "build_branches": {
+          "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+          "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+          "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+          "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+          "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+          "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+          "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+          "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+          "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+        },
+        "conflicts_resolved": [
+          "49da55ab6"
+        ],
+        "changed_lines_identical": true
+      }
+    },
+    {
+      "id": "fc4sc:merge-instances",
+      "project": "fc4sc",
+      "repo": "oss-workbench",
+      "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+      "gold": "aa571f1771f41ef2203053457a182c647c9d0a6d",
+      "tests": [
+        "merge_instances.coverpoint_bins_are_merged",
+        "merge_instances.cross_bins_are_merged",
+        "merge_instances.goal_of_the_type_applies",
+        "merge_instances.hits_are_added_for_at_least",
+        "merge_instances.weighted_average_by_default",
+        "merge_instances.written_to_ucis_xml"
+      ],
+      "hidden_files": [
+        "test/fc4sc/merge_instances_test.cpp"
+      ],
+      "statement_sha256": "ebaf701a726073f26d2b2f7ace823ee318ad5b9f265136f9af1479f8844e2c00",
+      "reviewed": true
+    },
+    {
+      "id": "fc4sc:transition-bins",
+      "project": "fc4sc",
+      "repo": "oss-workbench",
+      "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+      "gold": "4ac3c1e0997d9a36b1483d19f407901111905170",
+      "tests": [
+        "transition_bin.bad_transitions",
+        "transition_bin.bool_type",
+        "transition_bin.cross",
+        "transition_bin.declared_before_value_bins",
+        "transition_bin.expansion_is_bounded",
+        "transition_bin.hit_once_per_sample",
+        "transition_bin.ignore",
+        "transition_bin.ignored_transitions",
+        "transition_bin.ignored_values",
+        "transition_bin.illegal",
+        "transition_bin.illegal_values",
+        "transition_bin.mixed_with_value_bins",
+        "transition_bin.sample_condition",
+        "transition_bin.sampling_does_not_scale_with_sequences",
+        "transition_bin.sequences",
+        "transition_bin.set_and_array",
+        "transition_bin.single_sequence",
+        "transition_bin.written_to_ucis_xml"
+      ],
+      "hidden_files": [
+        "test/fc4sc/transition_bin_test.cpp"
+      ],
+      "statement_sha256": "0f89c7fc00eee26bbebfd9a786add59ccde2d728e01d497aaf5b7f8c14c20a3e",
+      "reviewed": true
+    },
+    {
+      "id": "fc4sc:wildcard-bins",
+      "project": "fc4sc",
+      "repo": "oss-workbench",
+      "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+      "gold": "b1bfceb81142185256ac2ca1aca3b68b144d19ac",
+      "tests": [
+        "wildcard_bin.bad_patterns",
+        "wildcard_bin.bad_sizes",
+        "wildcard_bin.binary_patterns",
+        "wildcard_bin.literal_extension",
+        "wildcard_bin.literal_patterns",
+        "wildcard_bin.sampling",
+        "wildcard_bin.signed_literals",
+        "wildcard_bin.signed_types",
+        "wildcard_bin.values"
+      ],
+      "hidden_files": [
+        "test/fc4sc/wildcard_bin_test.cpp"
+      ],
+      "statement_sha256": "3c6e4bbea7fdb87686613dc95a698f300ba38b32861aff6b9ffef55e5fe08256",
+      "reviewed": true
+    },
+    {
+      "id": "fc4sc:cross-order",
+      "project": "fc4sc",
+      "repo": "oss-workbench",
+      "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+      "gold": "3ca14ca87bf1a575abe4fb17915ee9cada6d67f8",
+      "tests": [
+        "bin_order.declaration_order",
+        "cross_order.declaration_order"
+      ],
+      "hidden_files": [
+        "test/fc4sc/bin_order_test.cpp",
+        "test/fc4sc/cross_order_test.cpp"
+      ],
+      "statement_sha256": "5cd2aa27cd019bf5c60de319d7fa80d4eb8423772a0e4f8d26c18d46d2649932",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:sequence-randomization",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "49a70541f4d44af08d19baaedb5a1735ddbd35d2",
+      "tests": [
+        "uvm-systemc/unit_tests/30seq/05randomize"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/05randomize/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp"
+      ],
+      "statement_sha256": "8162d4689c58f4e629c4f937931b73a6e1b16f863422b395b12b0fdc39bf5dbc",
+      "reviewed": true
+    },
+    {
+      "id": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "project": "uvm-systemc",
+      "repo": "oss-workbench",
+      "base": "9e12a34376d02d32d1668353ca03074e5487a848",
+      "gold": "5950e23d2de0307b9b1727604dc0a4889fcc973f",
+      "tests": [
+        "uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel"
+      ],
+      "hidden_files": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/golden/test.log",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp"
+      ],
+      "statement_sha256": "3912c24ca037750e462387db34ee21435e42d3b998279e08a94b880d633cf0be",
+      "reviewed": true
+    },
+    {
+      "id": "crave:array-reductions",
+      "project": "crave",
+      "repo": "~/.cache/scbench/replay/crave/src",
+      "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+      "gold": "047c61002d528d807c9ce9b6eef6ec25a591b453",
+      "tests": [
+        "array_bitwise_t1",
+        "array_bool_t1",
+        "array_product_t1",
+        "array_product_t2"
+      ],
+      "hidden_files": [
+        "crave/tests/experimental/test_ExperimentalOperators.cpp"
+      ],
+      "statement_sha256": "db3129627d700f2d0ed97c121dcb2c325b4def0936d52b3253a15ec67031a638",
+      "reviewed": true,
+      "replay": {
+        "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+        "orig_gold": "b82ea0d921e23e08c75b2b482a2b2e04b00fd5cd",
+        "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+        "build_branches": {
+          "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+          "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+          "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+          "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+          "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+          "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+          "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+          "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+          "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+        },
+        "conflicts_resolved": [],
+        "changed_lines_identical": true
+      }
+    },
+    {
+      "id": "crave:rand-mode",
+      "project": "crave",
+      "repo": "~/.cache/scbench/replay/crave/src",
+      "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+      "gold": "b1779a96bf33edcbcceacc1eb39ece94c399f30d",
+      "tests": [
+        "rand_mode_object",
+        "rand_mode_variable"
+      ],
+      "hidden_files": [
+        "crave/tests/experimental/test_ExperimentalConstraintManagement.cpp"
+      ],
+      "statement_sha256": "75d711693437f8f27c540a6f488de7cebd04b5f76e5e2472a425079c0e38ff03",
+      "reviewed": true,
+      "replay": {
+        "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+        "orig_gold": "d5dbe49c14da983da0fff96238476999fd73ec58",
+        "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+        "build_branches": {
+          "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+          "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+          "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+          "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+          "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+          "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+          "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+          "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+          "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+        },
+        "conflicts_resolved": [],
+        "changed_lines_identical": true
+      }
+    },
+    {
+      "id": "crave:randomize-callbacks",
+      "project": "crave",
+      "repo": "~/.cache/scbench/replay/crave/src",
+      "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+      "gold": "526a47350de68f9619816748319cac85393d7a0d",
+      "tests": [
+        "pre_post_randomize",
+        "pre_post_randomize_with"
+      ],
+      "hidden_files": [
+        "crave/tests/experimental/test_ExperimentalSequenceItem.cpp"
+      ],
+      "statement_sha256": "fc59fab55107342706bd46a3529265187411f1957dda9f64954bcada910052b6",
+      "reviewed": true,
+      "replay": {
+        "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+        "orig_gold": "0624d189fda489954e6cef04663b7da8ab59d495",
+        "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+        "build_branches": {
+          "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+          "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+          "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+          "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+          "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+          "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+          "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+          "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+          "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+        },
+        "conflicts_resolved": [],
+        "changed_lines_identical": true
+      }
+    },
+    {
+      "id": "crave:sv-signedness",
+      "project": "crave",
+      "repo": "~/.cache/scbench/replay/crave/src",
+      "base": "d35e87cbc331a42f8c57a9019216f3dbc77c8baf",
+      "gold": "a83d3a611da44b197eb6d9e5662900552d252d51",
+      "tests": [
+        "default_signedness",
+        "sv_signedness_at_definition",
+        "sv_signedness_config",
+        "sv_signedness_evaluator_values",
+        "sv_signedness_rules",
+        "sv_signedness_solutions",
+        "sv_signedness_solver_evaluator_agree"
+      ],
+      "hidden_files": [
+        "crave/tests/core/test_Evaluations.cpp",
+        "crave/tests/core/test_SvSignedness.cpp",
+        "crave/tests/core/use_Boolector.cpp",
+        "crave/tests/core/use_CVC4.cpp",
+        "crave/tests/core/use_Cudd.cpp",
+        "crave/tests/core/use_STP.cpp",
+        "crave/tests/core/use_SWORD.cpp",
+        "crave/tests/core/use_Yices2.cpp",
+        "crave/tests/core/use_Z3.cpp"
+      ],
+      "statement_sha256": "3591a4192b3356d28ff02bb9a65268cc601d6a39f4e0fb1520c13da47f2a4f42",
+      "reviewed": true,
+      "replay": {
+        "orig_base": "06c6cdf812138176ecc7cd247bedeac324b6ffec",
+        "orig_gold": "73c8ecfa9b1448bc95219467747302d0609655ab",
+        "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+        "build_branches": {
+          "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+          "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+          "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+          "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+          "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+          "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+          "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+          "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+          "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+        },
+        "conflicts_resolved": [],
+        "changed_lines_identical": true
+      }
+    },
+    {
+      "id": "crave:bool-integer-promotion",
+      "project": "crave",
+      "repo": "~/.cache/scbench/replay/crave/src",
+      "base": "3f3d3b09bcc83be91eaf03b1b5595a4f8165a1a4",
+      "gold": "d35e87cbc331a42f8c57a9019216f3dbc77c8baf",
+      "tests": [
+        "bool_integer_operands",
+        "bool_integer_promotion_width",
+        "if_then_else_mixed_t1"
+      ],
+      "hidden_files": [
+        "crave/tests/core/test_Operators.cpp",
+        "crave/tests/experimental/test_ExperimentalOperators.cpp"
+      ],
+      "statement_sha256": "147b19ed79923fb4a2129d7c7217c2674d626a613ff36bb9d3873f89bf063660",
+      "reviewed": true,
+      "replay": {
+        "orig_base": "826ec5e5d616decc5f0967b25e6f128c53c5a6e5",
+        "orig_gold": "06c6cdf812138176ecc7cd247bedeac324b6ffec",
+        "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+        "build_branches": {
+          "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+          "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+          "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+          "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+          "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+          "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+          "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+          "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+          "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+        },
+        "conflicts_resolved": [],
+        "changed_lines_identical": true
+      }
+    },
+    {
+      "id": "crave:mixed-sign-division",
+      "project": "crave",
+      "repo": "~/.cache/scbench/replay/crave/src",
+      "base": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+      "gold": "ef591a780d727e8a0b5866808c36d28008afc7c3",
+      "tests": [
+        "divide_mixed_signedness"
+      ],
+      "hidden_files": [
+        "crave/tests/core/test_Operators.cpp"
+      ],
+      "statement_sha256": "e0991971e8a8551cf411da967be8723fcdd6466d8be46a8ab42980297717f942",
+      "reviewed": true,
+      "replay": {
+        "orig_base": "881049157d97a04bf3d5b61d1d9f94300f9e2998",
+        "orig_gold": "b6391522c62919b93d8856c90944abb50e45afdb",
+        "envbase": "b0cd1fda1da416926ca73a46a6f29464d7c4d1f1",
+        "build_branches": {
+          "fix/cudd-without-autotools": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+          "fix/cxx17-clang-libcxx": "9618585a396b543fd1e0c76dde0056a314261eac",
+          "fix/macos-shared-systemc": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+          "fix/metasmt-cxx-standard": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+          "fix/system-boost": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+          "fix/z3-clang-build": "9743d0776532f830430c4b0bad5fce023b2470a2",
+          "fix/installed-package-config": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+          "fix/find-uvm-systemc": "a5fae78b40b809e435245813bc8638bc4c070adb",
+          "fix/systemc-tests-not-built": "01438015714ad109a18c43aec2b9cccd069db034"
+        },
+        "conflicts_resolved": [],
+        "changed_lines_identical": true
+      }
+    },
+    {
+      "id": "fc4sc:covergroup-options-methods",
+      "project": "fc4sc",
+      "repo": "oss-workbench",
+      "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+      "gold": "f480efba81631030810d3ee6318b6e7e5e69cb7b",
+      "tests": [
+        "cvp_get_coverage.across_instances",
+        "cvp_get_coverage.covergroup_type_coverage_agrees",
+        "cvp_get_coverage.single_instance_equals_inst_coverage",
+        "detect_overlap.silent_by_default",
+        "detect_overlap.warns_for_overlapping_bins",
+        "detect_overlap.warns_when_set_after_sampling",
+        "detect_overlap.warns_when_stopped",
+        "set_inst_name.renames_instance",
+        "set_inst_name.renames_instance_in_scope"
+      ],
+      "hidden_files": [
+        "test/fc4sc/cvp_get_coverage_test.cpp",
+        "test/fc4sc/detect_overlap_test.cpp",
+        "test/fc4sc/set_inst_name_test.cpp"
+      ],
+      "statement_sha256": "cd6ec7c91a4258593e617e138b0c247e6400c2827533d80fb579eb9137939ce0",
+      "reviewed": true
+    },
+    {
+      "id": "fc4sc:default-bins",
+      "project": "fc4sc",
+      "repo": "oss-workbench",
+      "base": "4ac3c1e0997d9a36b1483d19f407901111905170",
+      "gold": "049d660f5d0bfd7a9cc93cf17c5e1aec69c6346a",
+      "tests": [
+        "default_bin.array",
+        "default_bin.constructor",
+        "default_bin.not_crossed",
+        "default_bin.single",
+        "default_bin.wide_types_written_to_ucis_xml",
+        "default_bin.written_to_ucis_xml"
+      ],
+      "hidden_files": [
+        "test/fc4sc/default_bin_test.cpp"
+      ],
+      "statement_sha256": "1c79364913b139814d6d1921f2eaaa762b5f77debc3a2dfb21fba12ae7e412b0",
+      "reviewed": true
+    },
+    {
+      "id": "fc4sc:cross-all-hit-bins",
+      "project": "fc4sc",
+      "repo": "oss-workbench",
+      "base": "4ac3c1e0997d9a36b1483d19f407901111905170",
+      "gold": "3670e71e33068376732f88f15b803d14d50f66da",
+      "tests": [
+        "cross_all_hit_bins.overlapping_bins",
+        "cross_all_hit_bins.value_and_transition_bin"
+      ],
+      "hidden_files": [
+        "test/fc4sc/cross_all_hit_bins_test.cpp"
+      ],
+      "statement_sha256": "982f6aa8d7b16d5ad8e7e0542c824211288fdec5763bbca9c05d458962ca0766",
+      "reviewed": true
+    },
+    {
+      "id": "fc4sc:cross-inst-coverage-counts",
+      "project": "fc4sc",
+      "repo": "oss-workbench",
+      "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+      "gold": "332826b741747cddc5cc51a6c2dab1129db7c1e8",
+      "tests": [
+        "cross_get_inst_coverage.counts_overload_returns_percentage",
+        "cross_get_inst_coverage.covergroup_counts_overload_agrees"
+      ],
+      "hidden_files": [
+        "test/fc4sc/cross_get_inst_coverage_counts_test.cpp"
+      ],
+      "statement_sha256": "e70ca65c3aa69293e677a8c87d636d794975784088955055eec708cfeb42fd46",
+      "reviewed": true
+    },
+    {
+      "id": "fc4sc:xml-escape-names-comments",
+      "project": "fc4sc",
+      "repo": "oss-workbench",
+      "base": "bfe25e28118c4218c1285d9612a2283481bec13a",
+      "gold": "78b5dc51519ad039c2517bfaa6edd19a82e61fed",
+      "tests": [
+        "xml_escape.file_names_and_control_characters",
+        "xml_escape.names_and_comments"
+      ],
+      "hidden_files": [
+        "test/fc4sc/xml_escape_test.cpp"
+      ],
+      "statement_sha256": "c9c202f07b15cee31fcaf910eb8c6697eb05740b5fc14922c96772253cdc3797",
+      "reviewed": true
+    }
+  ]
+}

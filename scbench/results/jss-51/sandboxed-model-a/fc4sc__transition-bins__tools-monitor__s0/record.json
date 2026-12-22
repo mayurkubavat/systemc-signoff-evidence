@@ -1,0 +1,210 @@
+{
+  "task": "fc4sc:transition-bins",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 147,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "define_subagent": 1,
+      "edit_file": 5,
+      "mcp__scbench__build": 4,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 7,
+      "run_command": 6,
+      "write_file": 6
+    },
+    "tool_calls_total": 32,
+    "num_turns": 40,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 173741,
+      "output_tokens": 9722,
+      "thinking_tokens": 2674,
+      "cache_read_input_tokens": 1204259
+    },
+    "duration_ms": 134755,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 13,
+      "nudged_at": null,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 13,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 137.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "transition_bin.bad_transitions",
+          "transition_bin.bool_type",
+          "transition_bin.cross",
+          "transition_bin.declared_before_value_bins",
+          "transition_bin.expansion_is_bounded",
+          "transition_bin.hit_once_per_sample",
+          "transition_bin.ignore",
+          "transition_bin.ignored_transitions",
+          "transition_bin.ignored_values",
+          "transition_bin.illegal",
+          "transition_bin.illegal_values",
+          "transition_bin.mixed_with_value_bins",
+          "transition_bin.sample_condition",
+          "transition_bin.sampling_does_not_scale_with_sequences",
+          "transition_bin.sequences",
+          "transition_bin.set_and_array",
+          "transition_bin.single_sequence",
+          "transition_bin.written_to_ucis_xml"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 3.8,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 40,
+              "col": 24,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 41,
+              "col": 27,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 43,
+              "col": 24,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 49,
+              "col": 30,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 50,
+              "col": 30,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 84,
+              "col": 43,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 400,
+              "col": 27,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 401,
+              "col": 27,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 402,
+              "col": 27,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 403,
+              "col": 27,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 404,
+              "col": 52,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 405,
+              "col": 47,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 408,
+              "col": 31,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 411,
+              "col": 24,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 449,
+              "col": 41,
+              "message": "no viable constructor or deduction guide for deduction of template arguments of 'fc4sc::repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/includes/fc4sc_trans.hpp",
+              "line": 48,
+              "col": 19,
+              "message": "no matching member function for call to 'push_back'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/includes/fc4sc_bin.hpp",
+              "line": 307,
+              "col": 19,
+              "message": "too few template arguments for class template 'forbid_type'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/includes/fc4sc_trans.hpp",
+              "line": 48,
+              "col": 19,
+              "message": "no matching member function for call to 'push_back'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools-monitor__s0/includes/fc4sc_trans.hpp",
+              "line": 48,
+              "col": 19,
+              "message": "no matching member function for call to 'push_back'"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 7 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

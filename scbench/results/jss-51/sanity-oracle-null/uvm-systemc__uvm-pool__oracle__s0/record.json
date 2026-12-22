@@ -1,0 +1,49 @@
+{
+  "task": "uvm-systemc:uvm-pool",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "uvm-systemc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      }
+    ],
+    "seconds": 16.3,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 16.3,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/00basic/10pool",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 0,
+          "UVM_WARNING": 2,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__uvm-pool__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/00basic/10pool/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 5 files changed, 129 insertions(+), 99 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

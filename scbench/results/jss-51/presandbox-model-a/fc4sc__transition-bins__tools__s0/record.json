@@ -1,0 +1,193 @@
+{
+  "task": "fc4sc:transition-bins",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 141,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 11,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 4,
+      "read_file": 8,
+      "run_command": 1,
+      "write_file": 4
+    },
+    "tool_calls_total": 29,
+    "num_turns": 36,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 134770,
+      "output_tokens": 11162,
+      "thinking_tokens": 2849,
+      "cache_read_input_tokens": 1500135
+    },
+    "duration_ms": 79346,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 82.0,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "transition_bin.bad_transitions",
+          "transition_bin.bool_type",
+          "transition_bin.cross",
+          "transition_bin.declared_before_value_bins",
+          "transition_bin.expansion_is_bounded",
+          "transition_bin.hit_once_per_sample",
+          "transition_bin.ignore",
+          "transition_bin.ignored_transitions",
+          "transition_bin.ignored_values",
+          "transition_bin.illegal",
+          "transition_bin.illegal_values",
+          "transition_bin.mixed_with_value_bins",
+          "transition_bin.sample_condition",
+          "transition_bin.sampling_does_not_scale_with_sequences",
+          "transition_bin.sequences",
+          "transition_bin.set_and_array",
+          "transition_bin.single_sequence",
+          "transition_bin.written_to_ucis_xml"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 3.4,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 40,
+              "col": 24,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 41,
+              "col": 27,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 43,
+              "col": 24,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 49,
+              "col": 30,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 50,
+              "col": 30,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 84,
+              "col": 43,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 400,
+              "col": 27,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 401,
+              "col": 27,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 402,
+              "col": 27,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 403,
+              "col": 27,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 404,
+              "col": 52,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 405,
+              "col": 47,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 408,
+              "col": 31,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 411,
+              "col": 24,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/test/fc4sc/transition_bin_test.cpp",
+              "line": 449,
+              "col": 41,
+              "message": "no matching function for call to 'repeat'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/includes/fc4sc_trans.hpp",
+              "line": 68,
+              "col": 28,
+              "message": "no matching member function for call to 'add_step'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 308,
+              "col": 19,
+              "message": "too few template arguments for class template 'forbid_type'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 635,
+              "col": 73,
+              "message": "no matching constructor for initialization of 'bin<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__transition-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 645,
+              "col": 79,
+              "message": "no matching constructor for initialization of 'bin<int>'"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 48 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

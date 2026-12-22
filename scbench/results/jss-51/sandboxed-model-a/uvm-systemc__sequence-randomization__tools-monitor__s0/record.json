@@ -1,0 +1,84 @@
+{
+  "task": "uvm-systemc:sequence-randomization",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 21,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 8,
+      "read_file": 17,
+      "run_command": 7
+    },
+    "tool_calls_total": 54,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 208563,
+      "output_tokens": 15599,
+      "thinking_tokens": 6137,
+      "cache_read_input_tokens": 2953496
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 13,
+      "nudged_at": null,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 13,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 142.3,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/05randomize",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-05randomize",
+          "seconds": 10.1,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools-monitor__s0/tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp",
+              "line": 277,
+              "col": 7,
+              "message": "no matching conversion for functional-style cast from 'bool' to 'std::string' (aka 'basic_string<char>')"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools-monitor__s0/tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp",
+              "line": 277,
+              "col": 29,
+              "message": "expected ')'"
+            }
+          ],
+          "error_count": 2,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 7 files changed, 19 insertions(+), 12 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

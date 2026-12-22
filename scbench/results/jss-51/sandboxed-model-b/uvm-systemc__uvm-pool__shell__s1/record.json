@@ -1,0 +1,172 @@
+{
+  "task": "uvm-systemc:uvm-pool",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 112,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "define_subagent": 1,
+      "read_file": 5,
+      "run_command": 10
+    },
+    "tool_calls_total": 16,
+    "num_turns": 26,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 103783,
+      "output_tokens": 4273,
+      "thinking_tokens": 2233,
+      "cache_read_input_tokens": 460800
+    },
+    "duration_ms": 85889,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 88.7,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/10pool",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-10pool",
+          "seconds": 3.9,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 32,
+              "col": 18,
+              "message": "no template named 'uvm_pool'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 59,
+              "col": 3,
+              "message": "use of undeclared identifier 'uvm_pool'; did you mean 'uvm_root'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 62,
+              "col": 38,
+              "message": "use of undeclared identifier 'pool'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 62,
+              "col": 66,
+              "message": "use of undeclared identifier 'pool'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 65,
+              "col": 3,
+              "message": "use of undeclared identifier 'pool'; did you mean 'powl'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 65,
+              "col": 7,
+              "message": "member reference base type 'long double (long double, long double)' is not a structure or union"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 66,
+              "col": 3,
+              "message": "use of undeclared identifier 'pool'; did you mean 'powl'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 66,
+              "col": 7,
+              "message": "member reference base type 'long double (long double, long double)' is not a structure or union"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 67,
+              "col": 3,
+              "message": "use of undeclared identifier 'pool'; did you mean 'powl'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 67,
+              "col": 7,
+              "message": "member reference base type 'long double (long double, long double)' is not a structure or union"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 68,
+              "col": 3,
+              "message": "use of undeclared identifier 'pool'; did you mean 'powl'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 68,
+              "col": 7,
+              "message": "member reference base type 'long double (long double, long double)' is not a structure or union"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 70,
+              "col": 26,
+              "message": "use of undeclared identifier 'pool'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 70,
+              "col": 59,
+              "message": "use of undeclared identifier 'pool'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 71,
+              "col": 35,
+              "message": "use of undeclared identifier 'pool'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 72,
+              "col": 33,
+              "message": "use of undeclared identifier 'pool'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 73,
+              "col": 33,
+              "message": "use of undeclared identifier 'pool'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 73,
+              "col": 69,
+              "message": "use of undeclared identifier 'pool'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp",
+              "line": 75,
+              "col": 8,
+              "message": "use of undeclared identifier 'pool'; did you mean 'powl'?"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 2 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

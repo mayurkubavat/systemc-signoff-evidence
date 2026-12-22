@@ -1,79 +1,59 @@
-# scbench: agent tasks and verification tools for SystemC/UVM-SystemC
+# scbench: maintenance benchmark, MCP verification servers, and sandboxed evaluation runner
 
-A small benchmark of real maintenance tasks for the open SystemC verification
-libraries, and a tool server that exposes their build and regression flow to
-a coding agent. It measures whether an agent fixes a task with shell access
-only, or with typed verification tools.
+SCBench evaluates coding agents on real maintenance tasks mined from open
+Accellera SystemC verification libraries (SystemC, UVM-SystemC, CRAVE, and
+FC4SC), comparing raw shell access (`cmake`, `ninja`, `ctest`) against typed
+Model Context Protocol (MCP) verification wrappers (`scbench`), read-only IEEE
+1800.2 UVM reference search (`uvmref`), and a turn-based progress monitor.
 
-## What is here
+Version **2.0.0** retains all **15-task pilot** artifacts from v1.2.0 and adds
+the frozen **51-task benchmark** (147 hidden graded tests), macOS `sandbox-exec`
+filesystem isolation, scripted `oracle`/`null` sanity agents, pre-sandbox
+disclosure runs, and 336 sandboxed runs.
+
+## Layout
 
 | Path | What it is |
 | --- | --- |
-| `tasks/pilot.json` | The 15 tasks: library, branch, base and gold commits, hidden test files, and the task statement. `description` is the statement given to the agent; `description_original` is the commit text it was edited from; `description_note` says why it changed. |
-| `tasks/hidden/` | The hidden regression test of each task (test source and golden log), taken from the gold commit. The agent never sees these; grading restores them. |
-| `src/scbench/tools.py`, `server.py`, `parse.py` | The verification tools and their MCP server: `build`, `list_tests`, `run_test`, `run_regression`, `query_coverage` (FC4SC), `randomize_check` (CRAVE). |
-| `src/scbench/harness.py` | The harness: a workspace holding a one-commit snapshot of the base tree (no history, branches or remote), agent run, grading with the hidden test, one record per run. It runs any agent through a generic command adapter (`--agent-cmd` or `AGENT_CMD`; the interface is in the module docstring). |
-| `src/scbench/mine.py` | Builds task definitions from fix and feature branches. |
-| `prompts/guided.md` | The frozen instruction file used by the guided arms, with its sha256. |
-| `analysis/` | `summarize_pilot.py` (per-arm tables) and `edit_descriptions.py` (the task-statement edits). |
-| `results/` | Graded results of the pilot. `baseline-model-a`, `baseline-model-b`, `baseline-model-c`, `guided-model-a`, `guided-model-b`: one `record.json` per run (pass or fail, first failing reason, turns, tool-call counts, tokens) and `commands.jsonl` (every tool call with its arguments, local paths shortened), plus each directory's `config.json`, `summary.md/json` and `run.log`. `corrected-metrics.md` and `grid-corrected.csv` hold the reported numbers; `leak-audit.md` is the audit of the first harness version. |
-| `results/*-leaky-harness/` | Model A runs from the first harness version, kept for the audit and not used in any reported number (see below). |
+| `tasks/jss-51.json`, `tasks/access-v1.json` | Frozen 51-task benchmark (SystemC 1, UVM-SystemC 30, CRAVE 11, FC4SC 9; SHA-256 `b9086cc5...`). |
+| `tasks/access-v1.sensitivity.json` | Pre-registered statement-sensitivity tags for UVM-1.2 reference-citing tasks (SHA-256 `3dc77ded...`). |
+| `tasks/crave-replay-mapping.json` | Mapping from original CRAVE fork commits to commits replayed onto portable host build base `b0cd1fd` (`analysis/crave_replay.py`). |
+| `tasks/hidden-51/` | All 121 hidden test and golden-log files across the 51 tasks, restored outside the sandbox only during grading. |
+| `tasks/pilot.json`, `tasks/hidden/` | Preserved v1.2.0 15-task pilot definitions and hidden regression tests. |
+| `src/scbench/tools.py`, `server.py`, `parse.py` | Verification wrappers and `scbench` MCP server (`build`, `list_tests`, `run_test`, `run_regression`, `query_coverage`, `randomize_check`) plus per-task `TASK_INSTALLS` environment filtering. |
+| `src/scbench/uvmref.py`, `uvmref_server.py` | Read-only bounded symbol and text search (`uvm_ref_search`, `uvm_ref_read`) over Accellera UVM SystemVerilog reference headers. |
+| `src/scbench/sandbox.py` | macOS `sandbox-exec` profile denying file-content reads of local clones, task definitions, runner caches, and non-dependency library installs. |
+| `src/scbench/monitor.py` | Turn-based stall monitor (turn-20 prompt and turn-40 stop when no tracked source edit has occurred outside CMake build trees). |
+| `src/scbench/scripted_agent.py` | Model-free `oracle` (applies reference patch inside sandbox) and `null` (leaves worktree unedited) sanity agents. |
+| `src/scbench/harness.py` | Generic `AGENT_CMD` evaluation runner supporting one-commit base snapshots, `--script-check`, `--gold-check`, `--uvm-ref`, `--monitor`, and `sandbox-exec` wrapping. |
+| `analysis/` | `crave_replay.py`, `leak_audit_runs.py`, `GRID_PLAN_reduced.md`, `grid-reduced-runs.json`, plus v1.2.0 `summarize_pilot.py` and `edit_descriptions.py`. |
+| `results/jss-51/` | 51-task records: `sanity-oracle-null/` (102 runs), `sandboxed-model-a/` (102 runs), `sandboxed-model-b/` (234 runs), `sandboxed-model-c/` (quota-probe log, 0 graded runs), `presandbox-model-{a,b}/` (169 runs excluded from reported metrics; see `PRESANDBOX.md`), `tool-output-stats.json` (per-run tool output byte volume and truncation counts across the 315 graded runs), and `oracle-fidelity-77.json` (7-bucket audit of all 77 sandboxed UVM-SystemC golden-log failures). |
+| `results/baseline-model-*`, `results/guided-model-*` | Preserved v1.2.0 15-task pilot run records, command logs, and corrected summaries. |
 
-## The pilot
+## Reproducing CRAVE replay, sandbox sanity checks, and unit tests
 
-15 tasks (UVM-SystemC 14, SystemC 1), two arms (`shell`, `tools`), three seeds,
-60-turn cap and one hour per run, with three models labelled Model A, Model B
-and Model C. Two guided arms (`shell-guided`, `tools-guided`) add
-`prompts/guided.md` and run one seed. Each run starts from a fresh workspace with
-the task's base files, and the agent ran with only shell, file and (in the
-tools arm) MCP tools, with no user settings, memory or instructions loaded.
-
-## Rerunning
-
-You need the four library forks checked out as `<workbench>/<library>/src`
-(see the repository README), SystemC and UVM-SystemC installed
-(`SYSTEMC_HOME`, `UVM_SYSTEMC_HOME`), Python 3.10 or later and
-[uv](https://docs.astral.sh/uv/).
+With the four forks cloned at `<workbench>/<library>/src`, SystemC and
+UVM-SystemC installed (`SYSTEMC_HOME`, `UVM_SYSTEMC_HOME`), Python 3.10+, and
+[uv](https://docs.astral.sh/uv/):
 
 ```bash
 cd scbench
-uv run python -m scbench.harness --workbench <workbench> --tasks tasks/pilot.json \
-    --gold-check --out runs/gold                         # every task: gold passes, base fails
-AGENT_CMD="<your agent command>" uv run python -m scbench.harness \
-    --workbench <workbench> --tasks tasks/pilot.json --arms shell,tools --seeds 3 \
-    --model <label> --out runs/mine --jobs 3
-uv run python analysis/summarize_pilot.py runs/mine
+# 1. Run the runner, parser, isolation, UVM-ref, monitor, and sandbox unit tests
 uv run --extra dev pytest -q
+
+# 2. Replay the 11 CRAVE tasks onto the portable host build base (~/.cache/scbench/replay/crave/src)
+uv run python analysis/crave_replay.py ../manifests/access-2026-11-16b.json \
+    ~/.cache/scbench/replay/crave/src tasks/jss-51.json
+
+# 3. Verify all 51 tasks inside the sandbox with model-free oracle (51/51 pass) and null (0/51 pass) agents
+uv run python -m scbench.harness --workbench <workbench> --tasks tasks/jss-51.json \
+    --script-check --out runs/sanity-check
+
+# 4. Run an external agent via AGENT_CMD
+AGENT_CMD="<your agent command>" uv run python -m scbench.harness \
+    --workbench <workbench> --tasks tasks/jss-51.json --arms shell,tools --seeds 2 \
+    --model <label> --out runs/my-eval --jobs 2
 ```
-
-## Workspace isolation (version 1.2.0)
-
-The first harness version made each workspace a git worktree of the full fork
-clone, so the reference commits and task branches were reachable. An audit of
-all transcripts (`results/leak-audit.md`) found that Model A copied the
-reference change with git in 10 runs, all graded as passes; Models B and C
-never accessed the history. The harness now builds each workspace from a
-one-commit snapshot of the base tree, `tests/test_isolation.py` checks that
-`git log --all` and `git cat-file` cannot reach the reference commit from a
-workspace, and Model A was rerun on it. Only the rerun is reported; the first
-runs are kept in `results/*-leaky-harness/`. `results/corrected-metrics-copies-as-fails.md`
-gives the alternative numbers with the 10 copied runs counted as failures.
-
-## Limits of the pilot
-
-- The guided prompt was written after seeing the baseline failures on these
-  same tasks, so the guided results are not an independent test of it.
-- One of the vendor CLIs could not disable web search. Web-search calls are
-  counted per run, and the guided prompt forbids web use.
-- That CLI has no turn limit of its own; the harness counted model turns in its
-  output and stopped the agent at 60. The other CLI enforced the limit itself.
-- Model C's runs are partial: they were stopped at 14 of 90 runs to stay within
-  a usage quota.
-- One task (uvm-sequence-library) has a golden log that prints the order chosen
-  by the gold implementation's random generator, so an independent correct
-  implementation can fail it. Summaries also report pass rates without it.
-- Task statements were edited to remove fix hints and to add the public API or
-  exact message text that the hidden test checks (see `description_note`).
 
 ## License
 

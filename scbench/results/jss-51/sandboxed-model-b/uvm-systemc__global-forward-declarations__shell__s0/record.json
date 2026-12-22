@@ -1,0 +1,74 @@
+{
+  "task": "uvm-systemc:global-forward-declarations",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 182,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 4,
+      "read_file": 8,
+      "run_command": 38,
+      "write_file": 6
+    },
+    "tool_calls_total": 56,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 220832,
+      "output_tokens": 11275,
+      "thinking_tokens": 4579,
+      "cache_read_input_tokens": 1832960
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 222.9,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/99fixes/06global_names",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-99fixes-06global_names",
+          "seconds": 4.0,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names/test.cpp",
+              "line": 31,
+              "col": 1,
+              "message": "reference to 'uvm_object' is ambiguous"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names/test.cpp",
+              "line": 32,
+              "col": 1,
+              "message": "reference to 'uvm_printer' is ambiguous"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names/test.cpp",
+              "line": 33,
+              "col": 1,
+              "message": "reference to 'uvm_event_callback' is ambiguous"
+            }
+          ],
+          "error_count": 3,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

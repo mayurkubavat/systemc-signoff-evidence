@@ -1,0 +1,33 @@
+{"tool": "run_command", "args": "find . -maxdepth 4 -name \"*crv_object*\""}
+{"tool": "run_command", "args": "ls -R | grep -v \"\\.git\" | head -n 20"}
+{"tool": "run_command", "args": "find . -name \"*crv_object*\""}
+{"tool": "run_command", "args": "grep -r \"crv_object\" . | head -n 20"}
+{"tool": "run_command", "args": "find . -name \"crv_object.*\""}
+{"tool": "run_command", "args": "grep -r \"class crv_object\" ."}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/crave/experimental/Object.hpp"}
+{"tool": "run_command", "args": "grep -r \"bool crv_object::randomize\" ."}
+{"tool": "run_command", "args": "find . -name \"*.cpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/lib/experimental/Object.cpp"}
+{"tool": "run_command", "args": "grep -r \"bool randomize()\" ."}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/crave/experimental/SequenceItem.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/crave/experimental/Object.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/lib/experimental/Object.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. && make"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/tests/experimental/test_ExperimentalSequenceItem.cpp"}
+{"tool": "write_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/tests/experimental/test_pre_post_randomize.cpp"}
+{"tool": "run_command", "args": "find . -name \"CMakeLists.txt\""}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/tests/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "manage_task", "args": "status <id>/task-42"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "run_command", "args": "ls build"}
+{"tool": "run_command", "args": "ls build/crave"}
+{"tool": "run_command", "args": "ls crave/src/lib/experimental"}
+{"tool": "run_command", "args": "ls crave/src/crave/experimental"}
+{"tool": "run_command", "args": "ls crave/tests/experimental"}
+{"tool": "run_command", "args": "ls -l crave/src/lib/experimental/Object.cpp crave/src/crave/experimental/Object.hpp crave/src/lib/experimental/SequenceItem.cpp crave/src/crave/experimental/SequenceItem.hpp crave/tests/experimental/experimental_tests.cpp crave/tests/experimental/test_pre_post_randomize.cpp"}

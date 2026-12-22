@@ -7,7 +7,7 @@ server (server.py) and the grader in the harness (harness.py).
 Configuration comes from the environment so one server can be pointed at any
 checkout:
   SCBENCH_REPO     source tree to work on (default: current directory)
-  SCBENCH_PROFILE  uvm-systemc | systemc (default: guessed from the tree)
+  SCBENCH_PROFILE  uvm-systemc | systemc | crave | fc4sc (default: guessed from the tree)
   SCBENCH_BUILD    build directory (default: <repo>/build-scbench)
   SYSTEMC_HOME, UVM_SYSTEMC_HOME, CRAVE_HOME, FC4SC_HOME  installs
 """
@@ -15,6 +15,7 @@ from __future__ import annotations
 
 import os
 import re
+import shlex
 import shutil
 import subprocess
 import tempfile
@@ -27,11 +28,63 @@ from . import parse
 MAX_LOG = 200_000
 
 
+INSTALL_KEYS = ("SYSTEMC_HOME", "UVM_SYSTEMC_HOME", "CRAVE_HOME", "FC4SC_HOME")
+# The installs an agent may see for a task of each library. The installs are built from the
+# development branch, which contains the reference changes, so a task never sees its own library.
+TASK_INSTALLS = {"systemc": (), "uvm-systemc": ("SYSTEMC_HOME",),
+                 "crave": ("SYSTEMC_HOME", "UVM_SYSTEMC_HOME"), "fc4sc": ()}
+
+
+# Agents must not inherit the user's git configuration (hooks, aliases, includes outside the sandbox).
+GIT_ISOLATION = {"GIT_CONFIG_GLOBAL": os.devnull, "GIT_CONFIG_NOSYSTEM": "1"}
+
+INSTALL_LIBS = {"SYSTEMC_HOME": "systemc", "UVM_SYSTEMC_HOME": "uvm-systemc",
+                "CRAVE_HOME": "crave", "FC4SC_HOME": "fc4sc"}
+
+
+def task_env(env: dict[str, str], project: str | None) -> dict[str, str]:
+    """env without the installs a task of `project` must not see (unchanged if project is None).
+    CMAKE_PREFIX_PATH loses every entry inside a hidden install or named after a hidden library."""
+    if project is None:
+        return env
+    keep = TASK_INSTALLS.get(project, ())
+    hidden = [k for k in INSTALL_KEYS if k not in keep]
+    roots = [os.path.realpath(env[k]) for k in hidden if env.get(k)]
+    names = {INSTALL_LIBS[k] for k in hidden}
+
+    def named(path: str) -> bool:     # .../crave or a versioned .../crave-20261116-...
+        return any(c == n or c.startswith(n + "-") for c in Path(path).parts[-2:] for n in names)
+
+    def visible(entry: str) -> bool:
+        raw = os.path.expanduser(entry)
+        r = os.path.realpath(raw)
+        return (not any(r == x or r.startswith(x + os.sep) for x in roots)
+                and not named(raw) and not named(r))
+    out = {k: v for k, v in env.items() if k not in INSTALL_KEYS or k in keep}
+    if "CMAKE_PREFIX_PATH" in out:
+        out["CMAKE_PREFIX_PATH"] = os.pathsep.join(
+            e for e in out["CMAKE_PREFIX_PATH"].split(os.pathsep) if e and visible(e))
+    return out
+
+
+def host_env(base: dict[str, str] | None = None) -> dict[str, str]:
+    """The environment without the harness's own Python virtualenv on PATH.
+    Builds (e.g. Z3's configure, which needs distutils) and agents must see the
+    host's Python, not the harness venv."""
+    env = dict(os.environ if base is None else base)
+    venv = env.pop("VIRTUAL_ENV", None)
+    drop = {str(Path(venv) / "bin")} if venv else set()
+    here = Path(__file__).resolve().parents[2] / ".venv" / "bin"
+    drop.add(str(here))
+    env["PATH"] = os.pathsep.join(p for p in env.get("PATH", "").split(os.pathsep) if p and p not in drop)
+    return env
+
+
 def run_cmd(cmd: list[str], cwd: Path, timeout: int) -> tuple[int, str, float]:
     """Run a command; return (exit code, combined output tail, seconds)."""
     t0 = time.time()
     try:
-        p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=timeout)
+        p = subprocess.run(cmd, cwd=cwd, capture_output=True, text=True, timeout=timeout, env=host_env())
         return p.returncode, ((p.stdout or "") + (p.stderr or ""))[-MAX_LOG:], time.time() - t0
     except subprocess.TimeoutExpired as e:
         out = e.stdout.decode(errors="replace") if isinstance(e.stdout, bytes) else (e.stdout or "")
@@ -47,6 +100,9 @@ class Profile:
     ctest_subdir: str       # where ctest runs, relative to the build dir
     strip_prefix: str       # removed from the target name
     configure: list[str]
+    kind: str = "golden"    # "golden": a test is a folder with a golden log (UVM-SystemC, SystemC);
+                            # "cases": a test is a test case name (CRAVE Boost.Test, FC4SC googletest)
+    test_target: str = ""   # "cases": the build target holding all test programs ("" = all)
 
 
 def _env(name: str) -> str:
@@ -65,6 +121,29 @@ def profiles() -> dict[str, Profile]:
         "systemc": Profile(
             "systemc", "tests", "tests", "",
             common + ["-DENABLE_EXAMPLES=OFF"]),
+        # CRAVE with CUDD and Z3 (built from source by the CRAVE build), against the
+        # SystemC and UVM-SystemC installs. SCBENCH_UVM_SYSTEMC_TARBALL: a UVM-SystemC
+        # source tarball for older CRAVE trees that fetch UVM-SystemC instead of
+        # finding the install. SCBENCH_CRAVE_CMAKE: extra host-specific cache flags.
+        "crave": Profile(
+            "crave", "crave/tests", "crave/tests", "",
+            ["-G", "Ninja", "-DCMAKE_BUILD_TYPE=Release", "-DCMAKE_CXX_STANDARD=17",
+             "-DCMAKE_CXX_STANDARD_REQUIRED=ON",
+             "-DCMAKE_PREFIX_PATH=" + ";".join(x for x in (sc, _env("UVM_SYSTEMC_HOME")) if x),
+             "-DWITH_SYSTEMC=ON", "-DmetaSMT_USE_CUDD=ON", "-DmetaSMT_USE_Z3=ON",
+             "-DCRAVE_ENABLE_TESTS=ON", "-DCRAVE_BUILD_EXAMPLES=OFF"]
+            + [f"-DmetaSMT_USE_{x}=OFF" for x in ("YICES2", "Boolector", "CVC4", "MiniSat", "STP",
+                                                  "Aiger", "lingeling", "picosat")]
+            + ([f"-DUVM_SYSTEMC_URL=file://{_env('SCBENCH_UVM_SYSTEMC_TARBALL')}"]
+               if _env("SCBENCH_UVM_SYSTEMC_TARBALL") else [])
+            + shlex.split(_env("SCBENCH_CRAVE_CMAKE")),
+            kind="cases", test_target="crave/tests/all"),
+        "fc4sc": Profile(
+            "fc4sc", "test", "", "",
+            ["-G", "Ninja", "-DCMAKE_BUILD_TYPE=Debug", "-DCMAKE_CXX_STANDARD=17",
+             "-DCMAKE_CXX_STANDARD_REQUIRED=ON", "-DFC4SC_BUILD_TESTS=ON"]
+            + shlex.split(_env("SCBENCH_FC4SC_CMAKE")),
+            kind="cases"),
     }
 
 
@@ -79,6 +158,10 @@ class Workspace:
     def _guess(self) -> str:
         if (self.repo / "src" / "uvmsc").exists():
             return "uvm-systemc"
+        if (self.repo / "crave" / "metaSMT").exists():
+            return "crave"
+        if (self.repo / "includes" / "fc4sc.hpp").exists():
+            return "fc4sc"
         return "systemc"
 
     # -- helpers -----------------------------------------------------------
@@ -118,8 +201,51 @@ class Workspace:
             res["log_tail"] = parse.tail(out)
         return res
 
+    def case_names(self) -> list[str]:
+        """"cases" profiles: the test case names ctest knows them by
+        (CRAVE: <program>/<suite>/<case> ends with the case name; FC4SC: Suite.Name)."""
+        root = self.repo / self.profile.test_root
+        names = set()
+        for f in sorted(root.rglob("*.cpp")):
+            text = f.read_text(errors="replace")
+            if self.profile.name == "crave":
+                names.update(re.findall(r"BOOST_(?:AUTO|FIXTURE)_TEST_CASE\s*\(\s*(\w+)", text))
+            else:
+                names.update(f"{a}.{b}" for a, b in
+                             re.findall(r"^\s*TEST(?:_F|_P)?\s*\(\s*(\w+)\s*,\s*(\w+)\s*\)", text, re.M))
+        return sorted(names)
+
+    def case_regex(self, tests: list[str]) -> str:
+        alts = "|".join(re.escape(t) for t in tests)
+        return f"/({alts})$" if self.profile.name == "crave" else f"^({alts})$"
+
+    def run_cases(self, tests: list[str]) -> dict:
+        """"cases" profiles: build the test programs and run the named test cases."""
+        tests = [t.strip() for t in tests if t.strip()]
+        if not tests:
+            return {"passed": False, "error": "no test names given"}
+        b = self.build_tool(self.profile.test_target or "all")
+        if not b["ok"]:
+            return {"passed": False, "tests": tests, "stage": b.get("stage"), "build": b}
+        cdir = self.build / self.profile.ctest_subdir
+        rc, out, secs = self._run(["ctest", "-R", self.case_regex(tests), "--output-on-failure",
+                                   "--timeout", "600"], cdir, 3600)
+        summ = parse.ctest_summary(out)
+        if not summ or summ["total"] == 0:
+            return {"passed": False, "tests": tests, "stage": "ctest",
+                    "error": "no ctest test with that name; use list_tests"}
+        failed = re.findall(r"^\s*\d+ - (\S+) \(", out, re.M)
+        res = {"passed": rc == 0 and summ["failed"] == 0, "tests": tests, "seconds": round(secs, 1),
+               "summary": summ, "failed": failed[:50]}
+        if rc != 0:
+            res["log_tail"] = parse.tail(out)
+        return res
+
     def list_tests(self, pattern: str = "", limit: int = 50) -> dict:
-        """Regression tests (folders with a golden log), filtered by substring."""
+        """Regression tests (folders with a golden log, or test case names), filtered by substring."""
+        if self.profile.kind == "cases":
+            found = [n for n in self.case_names() if pattern in n]
+            return {"tests": found[:limit], "total": len(found)}
         root = self.repo / self.profile.test_root
         found = []
         for g in sorted(root.rglob("golden")):
@@ -133,6 +259,8 @@ class Workspace:
         """Build and run one regression test by its folder path; compare
         against its golden log; report UVM counts and the golden diff."""
         test = test.strip("/")
+        if self.profile.kind == "cases":
+            return {**self.run_cases([test]), "test": test}
         target = self.target_for(test)
         b = self.build_tool(target)
         if not b["ok"]:
@@ -164,7 +292,7 @@ class Workspace:
 
     def run_regression(self, pattern: str = "", jobs: int = 8) -> dict:
         """Build all tests and run those whose name contains `pattern`."""
-        b = self.build_tool("all-tests")
+        b = self.build_tool("all-tests" if self.profile.kind == "golden" else (self.profile.test_target or "all"))
         if not b["ok"]:
             return {"ok": False, "build": b}
         cdir = self.build / self.profile.ctest_subdir

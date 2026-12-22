@@ -1,0 +1,56 @@
+{
+  "task": "crave:randomize-callbacks",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 9,
+      "manage_task": 13,
+      "read_file": 12,
+      "run_command": 20
+    },
+    "tool_calls_total": 54,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 241150,
+      "output_tokens": 9944,
+      "thinking_tokens": 3245,
+      "cache_read_input_tokens": 2041856
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 372.2,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "pre_post_randomize",
+          "pre_post_randomize_with"
+        ],
+        "seconds": 0.3,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 2
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 47 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

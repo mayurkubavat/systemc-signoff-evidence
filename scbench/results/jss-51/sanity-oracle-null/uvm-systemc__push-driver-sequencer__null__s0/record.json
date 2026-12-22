@@ -1,0 +1,99 @@
+{
+  "task": "uvm-systemc:push-driver-sequencer",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "uvm-systemc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/03push",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-03push",
+          "seconds": 6.0,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 42,
+              "col": 23,
+              "message": "no template named 'uvm_push_driver'; did you mean 'uvm_driver'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 47,
+              "col": 39,
+              "message": "no template named 'uvm_push_driver'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 107,
+              "col": 3,
+              "message": "no template named 'uvm_push_sequencer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 116,
+              "col": 15,
+              "message": "cannot initialize object parameter of type 'uvm::uvm_component' with an expression of type 'test'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 117,
+              "col": 15,
+              "message": "no template named 'uvm_push_sequencer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 118,
+              "col": 42,
+              "message": "cannot initialize a parameter of type 'uvm_component *' with an rvalue of type 'test *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 123,
+              "col": 32,
+              "message": "no member named 'req_export' in 'driver'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 132,
+              "col": 27,
+              "message": "cannot initialize a parameter of type 'uvm_object *' with an rvalue of type 'test *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__null__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 150,
+              "col": 26,
+              "message": "cannot initialize a parameter of type 'uvm_object *' with an rvalue of type 'test *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__null__s0/src/uvmsc/factory/uvm_component_registry.h",
+              "line": 148,
+              "col": 10,
+              "message": "cannot initialize return object of type 'uvm_component *' with an lvalue of type 'test *'"
+            }
+          ],
+          "error_count": 10,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

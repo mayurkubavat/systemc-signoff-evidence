@@ -1,0 +1,131 @@
+{
+  "task": "uvm-systemc:reg-deterministic-order",
+  "arm": "tools-uvmref",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 3,
+    "events": 174,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 25,
+      "mcp__scbench__build": 4,
+      "read_file": 15,
+      "run_command": 9
+    },
+    "tool_calls_total": 53,
+    "num_turns": 57,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 248658,
+      "output_tokens": 18032,
+      "thinking_tokens": 4140,
+      "cache_read_input_tokens": 3780608
+    },
+    "duration_ms": 150939,
+    "terminal_reason": "error",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 154.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/30creation_order",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-02regs-30creation_order",
+          "seconds": 2.9,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 815,
+              "col": 8,
+              "message": "unknown type name 'm_mems_citt'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 822,
+              "col": 8,
+              "message": "unknown type name 'm_blks_citt'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 854,
+              "col": 8,
+              "message": "unknown type name 'm_vregs_citt'; did you mean 'm_roots_citt'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 854,
+              "col": 21,
+              "message": "no viable conversion from 'const_iterator' (aka '__wrap_iter<uvm::uvm_vreg *const *>') to 'm_roots_citt' (aka '__map_const_iterator<__tree_const_iterator<std::__value_type<uvm::uvm_reg_block *, bool>, __tree_node<std::__value_type<uvm::uvm_reg_block *, bool>, void *> *, long>>')"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 854,
+              "col": 46,
+              "message": "invalid operands to binary expression ('m_roots_citt' (aka '__map_const_iterator<__tree_const_iterator<std::__value_type<uvm::uvm_reg_block *, bool>, __tree_node<std::__value_type<uvm::uvm_reg_block *, bool>, void *> *, long>>') and 'const_iterator' (aka '__wrap_iter<uvm::uvm_vreg *const *>'))"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 856,
+              "col": 15,
+              "message": "cannot initialize a variable of type 'uvm_vreg *' with an lvalue of type 'uvm::uvm_reg_block *const'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 861,
+              "col": 8,
+              "message": "unknown type name 'm_blks_citt'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 894,
+              "col": 8,
+              "message": "unknown type name 'm_vregs_citt'; did you mean 'm_roots_citt'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 894,
+              "col": 21,
+              "message": "no viable conversion from 'const_iterator' (aka '__wrap_iter<uvm::uvm_vreg *const *>') to 'm_roots_citt' (aka '__map_const_iterator<__tree_const_iterator<std::__value_type<uvm::uvm_reg_block *, bool>, __tree_node<std::__value_type<uvm::uvm_reg_block *, bool>, void *> *, long>>')"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 894,
+              "col": 46,
+              "message": "invalid operands to binary expression ('m_roots_citt' (aka '__map_const_iterator<__tree_const_iterator<std::__value_type<uvm::uvm_reg_block *, bool>, __tree_node<std::__value_type<uvm::uvm_reg_block *, bool>, void *> *, long>>') and 'const_iterator' (aka '__wrap_iter<uvm::uvm_vreg *const *>'))"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 896,
+              "col": 15,
+              "message": "cannot initialize a variable of type 'uvm_vreg *' with an lvalue of type 'uvm::uvm_reg_block *const'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools-uvmref__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 906,
+              "col": 8,
+              "message": "unknown type name 'm_blks_citt'"
+            }
+          ],
+          "error_count": 12,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 89 insertions(+), 144 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

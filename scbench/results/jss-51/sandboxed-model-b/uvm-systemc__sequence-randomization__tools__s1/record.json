@@ -1,0 +1,78 @@
+{
+  "task": "uvm-systemc:sequence-randomization",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 18,
+      "mcp__scbench__run_regression": 6,
+      "mcp__scbench__run_test": 1,
+      "read_file": 17,
+      "run_command": 3,
+      "run_workflow": 4
+    },
+    "tool_calls_total": 49,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 196970,
+      "output_tokens": 17230,
+      "thinking_tokens": 5379,
+      "cache_read_input_tokens": 2842624
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 229.8,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/05randomize",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-05randomize",
+          "seconds": 3.5,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s1/tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp",
+              "line": 277,
+              "col": 7,
+              "message": "no matching conversion for functional-style cast from 'bool' to 'std::string' (aka 'basic_string<char>')"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s1/tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp",
+              "line": 277,
+              "col": 7,
+              "message": "no matching conversion for functional-style cast from 'bool' to 'std::string' (aka 'basic_string<char>')"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s1/tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp",
+              "line": 78,
+              "col": 3,
+              "message": "cannot initialize return object of type 'decltype(std::declval<void_item>().randomize() , bool())' (aka 'bool') with an rvalue of type 'void'"
+            }
+          ],
+          "error_count": 3,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 7 files changed, 37 insertions(+), 11 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

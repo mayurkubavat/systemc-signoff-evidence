@@ -1,0 +1,177 @@
+{
+  "task": "uvm-systemc:reg-transaction-order-policy",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 162,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "read_file": 4,
+      "run_command": 34
+    },
+    "tool_calls_total": 38,
+    "num_turns": 40,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 125646,
+      "output_tokens": 5487,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 796494
+    },
+    "duration_ms": 142475,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 145.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/40order_policy",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-02regs-40order_policy",
+          "seconds": 4.0,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 267,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 268,
+              "col": 3,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 330,
+              "col": 5,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/factory/uvm_object_registry.h",
+              "line": 149,
+              "col": 10,
+              "message": "cannot initialize return object of type 'uvm_object *' with an lvalue of type 'uvm::uvm_reg_map *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 267,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 268,
+              "col": 3,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 330,
+              "col": 5,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/factory/uvm_object_registry.h",
+              "line": 149,
+              "col": 10,
+              "message": "cannot initialize return object of type 'uvm_object *' with an lvalue of type 'uvm::uvm_reg_map *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 267,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 268,
+              "col": 3,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 330,
+              "col": 5,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/factory/uvm_object_registry.h",
+              "line": 149,
+              "col": 10,
+              "message": "cannot initialize return object of type 'uvm_object *' with an lvalue of type 'uvm::uvm_reg_map *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 267,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 268,
+              "col": 3,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 330,
+              "col": 5,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/factory/uvm_object_registry.h",
+              "line": 149,
+              "col": 10,
+              "message": "cannot initialize return object of type 'uvm_object *' with an lvalue of type 'uvm::uvm_reg_map *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 267,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 268,
+              "col": 3,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 330,
+              "col": 5,
+              "message": "unknown type name 'uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 701,
+              "col": 9,
+              "message": "cannot initialize object parameter of type 'const uvm::uvm_object' with an expression of type 'uvm::uvm_reg_map'"
+            }
+          ],
+          "error_count": 53,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 15 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

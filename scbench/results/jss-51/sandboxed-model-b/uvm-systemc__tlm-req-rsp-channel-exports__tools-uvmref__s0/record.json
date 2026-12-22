@@ -1,0 +1,156 @@
+{
+  "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+  "arm": "tools-uvmref",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 7,
+      "mcp__scbench__build": 4,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 3,
+      "read_file": 6,
+      "run_command": 30
+    },
+    "tool_calls_total": 51,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 192557,
+      "output_tokens": 17765,
+      "thinking_tokens": 5890,
+      "cache_read_input_tokens": 1419264
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 236.7,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-10tlm1-req_rsp_channel",
+          "seconds": 3.4,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 99,
+              "col": 32,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_put_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 100,
+              "col": 33,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_put_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 101,
+              "col": 32,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_get_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 102,
+              "col": 33,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_get_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 103,
+              "col": 37,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_get_peek_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 104,
+              "col": 38,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_get_peek_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 105,
+              "col": 27,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_master_if<int, int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 106,
+              "col": 26,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_slave_if<int, int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 75,
+              "col": 32,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_put_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 76,
+              "col": 33,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_put_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 77,
+              "col": 32,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_get_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 78,
+              "col": 33,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_get_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 79,
+              "col": 37,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_get_peek_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 80,
+              "col": 38,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_get_peek_if<int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 81,
+              "col": 27,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_master_if<int, int> *', which are not related by inheritance, is not allowed"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 82,
+              "col": 26,
+              "message": "static_cast from 'uvm::uvm_tlm_req_rsp_channel<int> *' to 'tlm::tlm_slave_if<int, int> *', which are not related by inheritance, is not allowed"
+            }
+          ],
+          "error_count": 16,
+          "warning_count": 2,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 54 insertions(+), 6 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

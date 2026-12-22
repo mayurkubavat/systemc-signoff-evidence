@@ -1,0 +1,106 @@
+{
+  "task": "uvm-systemc:cmdline-processor",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "uvm-systemc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      },
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      },
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      },
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      }
+    ],
+    "seconds": 29.6,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 29.7,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/05cmdline/01processor",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__cmdline-processor__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/05cmdline/01processor/test.log"
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/05cmdline/02testname",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 2,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__cmdline-processor__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/05cmdline/02testname/test.log"
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/05cmdline/03settings",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 34,
+          "UVM_WARNING": 2,
+          "UVM_ERROR": 6,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR @ 0 s: reporter [UVM_CMDLINE_PROC] Invalid setting for +uvm_set_inst_override=comp_base,comp_inst_ovr, setting must specify <requested_type>,<override_type>,<instance_path>",
+        "sim_log": "<worktree>/uvm-systemc__cmdline-processor__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/05cmdline/03settings/test.log"
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/05cmdline/04report",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 25,
+          "UVM_WARNING": 24,
+          "UVM_ERROR": 4,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR <worktree>/uvm-systemc__cmdline-processor__oracle__s0/tests/tests/uvm-systemc/unit_tests/05cmdline/04report/test.cpp(46) @ 0 s: test.c2 [DEMOTE] build: error",
+        "sim_log": "<worktree>/uvm-systemc__cmdline-processor__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/05cmdline/04report/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 6 files changed, 35 insertions(+), 4 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

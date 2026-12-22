@@ -1,0 +1,129 @@
+{
+  "task": "crave:vector-randomization",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 182,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 1,
+      "manage_subagents": 1,
+      "manage_task": 3,
+      "read_file": 8,
+      "run_command": 41,
+      "schedule": 1,
+      "send_message": 1,
+      "write_file": 1
+    },
+    "tool_calls_total": 57,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 195632,
+      "output_tokens": 5245,
+      "thinking_tokens": 836,
+      "cache_read_input_tokens": 1865728
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 222.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "vector_element_spread",
+          "vector_element_spread_64_bits",
+          "vector_index_constraint",
+          "vector_shared_sampler",
+          "vector_size_only",
+          "vector_sorted"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 46.6,
+          "errors": [
+            {
+              "file": "<worktree>/crave__vector-randomization__shell__s1/crave/tests/core/test_vector_randomization_issue.cpp",
+              "line": 7,
+              "col": 27,
+              "message": "expected class name"
+            },
+            {
+              "file": "<worktree>/crave__vector-randomization__shell__s1/crave/tests/core/test_vector_randomization_issue.cpp",
+              "line": 8,
+              "col": 19,
+              "message": "no matching constructor for initialization of 'rand_vec<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__vector-randomization__shell__s1/crave/tests/core/test_vector_randomization_issue.cpp",
+              "line": 9,
+              "col": 9,
+              "message": "use of undeclared identifier 'constraint'; did you mean 'Constant'?"
+            },
+            {
+              "file": "<worktree>/crave__vector-randomization__shell__s1/crave/tests/core/test_vector_randomization_issue.cpp",
+              "line": 17,
+              "col": 22,
+              "message": "no member named 'next' in 'TestItem1'"
+            },
+            {
+              "file": "<worktree>/crave__vector-randomization__shell__s1/crave/tests/core/test_vector_randomization_issue.cpp",
+              "line": 23,
+              "col": 27,
+              "message": "expected class name"
+            },
+            {
+              "file": "<worktree>/crave__vector-randomization__shell__s1/crave/tests/core/test_vector_randomization_issue.cpp",
+              "line": 24,
+              "col": 19,
+              "message": "no matching constructor for initialization of 'placeholder'"
+            },
+            {
+              "file": "<worktree>/crave__vector-randomization__shell__s1/crave/tests/core/test_vector_randomization_issue.cpp",
+              "line": 24,
+              "col": 29,
+              "message": "no matching constructor for initialization of 'rand_vec<int>'"
+            },
+            {
+              "file": "<worktree>/crave__vector-randomization__shell__s1/crave/tests/core/test_vector_randomization_issue.cpp",
+              "line": 25,
+              "col": 9,
+              "message": "use of undeclared identifier 'constraint'; did you mean 'Constant'?"
+            },
+            {
+              "file": "<worktree>/crave__vector-randomization__shell__s1/crave/tests/core/test_vector_randomization_issue.cpp",
+              "line": 26,
+              "col": 9,
+              "message": "use of undeclared identifier 'constraint'; did you mean 'Constant'?"
+            },
+            {
+              "file": "<worktree>/crave__vector-randomization__shell__s1/crave/tests/core/test_vector_randomization_issue.cpp",
+              "line": 38,
+              "col": 26,
+              "message": "no member named 'next' in 'TestItem2'"
+            }
+          ],
+          "error_count": 10,
+          "warning_count": 151,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 3 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

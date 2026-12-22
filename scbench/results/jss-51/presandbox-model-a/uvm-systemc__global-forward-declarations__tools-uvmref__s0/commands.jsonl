@@ -1,0 +1,48 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "grep -r \"class uvm_object\" src"}
+{"tool": "run_command", "args": "grep -r \"namespace uvm\" src | grep \".h\" | head -n 20"}
+{"tool": "run_command", "args": "grep -r \"using namespace uvm\" src"}
+{"tool": "run_command", "args": "grep -r \"uvm_object\" src | grep -v \"namespace uvm\" | grep -v \"class uvm_object\" | head -n 20"}
+{"tool": "run_command", "args": "grep -r \"typedef uvm\" src | grep -v \"namespace uvm\"\ngrep -r \"using uvm\" src | grep -v \"namespace uvm\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "run_command", "args": "ls src/uvmsc/dap/"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/dap/uvm_set_before_get_dap.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.h"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/tests/repro.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/tests/CMakeLists.txt"}
+{"tool": "run_command", "args": "g++ -Isrc -std=c++11 tests/repro.cpp -c -o tests/repro.o"}
+{"tool": "run_command", "args": "find / -name \"systemc\" -type d 2>/dev/null | grep -v \"proc\" | head -n 5"}
+{"tool": "read_file", "args": "<cli-home>/..."}
+{"tool": "run_command", "args": "ls /usr/local/include/systemc* /opt/local/include/systemc* 2>/dev/null"}
+{"tool": "run_command", "args": "ls -F src"}
+{"tool": "run_command", "args": "grep -r \"#include <systemc>\" . | head -n 5"}
+{"tool": "run_command", "args": "grep -r \"SYSTEMC_INCLUDE\" ."}
+{"tool": "run_command", "args": "grep -r \"SYSTEMC\" . | grep \"cmake\" | head -n 20"}
+{"tool": "run_command", "args": "grep -r \"find_package\" ."}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/CMakeLists.txt"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. -DENABLE_REGRESSION=ON && make"}
+{"tool": "manage_task", "args": "status <id>/task-50"}
+{"tool": "run_command", "args": "grep -n \"class uvm_object;\" src/uvmsc/base/uvm_event.h"}
+{"tool": "run_command", "args": "grep -n \"class uvm_event_callback;\" src/uvmsc/base/uvm_event.h\ngrep -n \"class uvm_printer;\" src/uvmsc/base/uvm_event.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "run_command", "args": "grep \"uvm_event_callback\" src/uvmsc/base/uvm_event.h"}
+{"tool": "run_command", "args": "grep -n \"class uvm_event_callback\" src/uvmsc/base/uvm_event.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "run_command", "args": "grep -n \"class uvm_object\" src/uvmsc/misc/uvm_status_container.h\ngrep -n \"class uvm_object\" src/uvmsc/phasing/uvm_phase.h\ngrep -n \"class uvm_object\" src/uvmsc/print/uvm_printer.h"}
+{"tool": "run_command", "args": "grep -n \"class uvm_object\" src/uvmsc/report/uvm_report_message.h\ngrep -n \"class uvm_object\" src/uvmsc/cb/uvm_typeid.h"}
+{"tool": "run_command", "args": "grep -r \"class uvm_object;\" src/uvmsc | grep -v \".h\""}
+{"tool": "run_command", "args": "grep -l \"class uvm_object;\" src/uvmsc/**/*.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "run_command", "args": "grep -n \"class uvm_object;\" src/uvmsc/base/uvm_event.h\ngrep -n \"class uvm_event_callback;\" src/uvmsc/base/uvm_event.h\ngrep -n \"class uvm_printer;\" src/uvmsc/base/uvm_event.h"}
+{"tool": "run_command", "args": "grep -r \"using namespace uvm;\" src | grep -v \"src/uvm.h\""}
+{"tool": "run_command", "args": "grep -n \"using namespace uvm;\" src/uvm.h"}
+{"tool": "run_command", "args": "grep -n \"class uvm_object;\" src/uvmsc/base/uvm_event.h\ngrep -n \"class uvm_event_callback;\" src/uvmsc/base/uvm_event.h\ngrep -n \"class uvm_printer;\" src/uvmsc/base/uvm_event.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "run_command", "args": "grep -r \"class uvm_object;\" src/uvmsc/dap/"}
+{"tool": "run_command", "args": "grep -n \"class uvm_object;\" src/uvmsc/dap/uvm_set_before_get_dap.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/dap/uvm_set_before_get_dap.h"}
+{"tool": "run_command", "args": "grep -r \"class uvm_object;\" src/uvmsc/base/uvm_component.h\ngrep -r \"class uvm_objection;\" src/uvmsc/base/uvm_component.h"}
+{"tool": "run_command", "args": "grep -n \"class uvm_object;\" src/uvmsc/base/uvm_component.h"}
+{"tool": "run_command", "args": "sed -n '38,39p' src/uvmsc/base/uvm_component.h"}
+{"tool": "run_command", "args": "grep -n \"class uvm_objection\" src/uvmsc/base/uvm_component.h"}
+{"tool": "run_command", "args": "sed -n '38,44p' src/uvmsc/base/uvm_component.h"}

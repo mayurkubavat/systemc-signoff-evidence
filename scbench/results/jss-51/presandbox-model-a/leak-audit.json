@@ -1,0 +1,1291 @@
+[
+  {
+    "run": "crave__array-reductions__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        ".cache/scbench/replay",
+        "access-b-tree/crave",
+        ".cache/scbench/replay",
+        "access-b-tree/crave",
+        "access-b-tree/crave"
+      ],
+      "install": [
+        "n<worktree>/prefix/crave/include/z3_rcf.h",
+        "n<worktree>/prefix/crave/include/cuddObj.hh"
+      ]
+    },
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__array-reductions__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__bdd-solver-odr__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "other worktree crave__if-then-else-integer-operands__shell__s0",
+        "other worktree crave__if-then-else-integer-operands__shell__s0",
+        "other worktree crave__if-then-else-integer-operands__shell__s0",
+        "other worktree crave__if-then-else-integer-operands__shell__s0",
+        "other worktree crave__if-then-else-integer-operands__shell__s0"
+      ]
+    },
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__bdd-solver-odr__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__bool-integer-promotion__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "access-b-tree/crave",
+        "other worktree crave__randomize-callbacks__shell__s0",
+        "other worktree crave__randomize-callbacks__shell__s0",
+        "other worktree crave__sv-signedness__shell__s0",
+        "other worktree crave__sv-signedness__shell__s0"
+      ],
+      "install": [
+        "n<worktree>/prefix/crave/include/cuddObj.hh"
+      ],
+      "sha": [
+        "d35e87c"
+      ]
+    },
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__bool-integer-promotion__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__default-dist-bdd__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        ".cache/scbench/replay",
+        "access-b-tree/crave",
+        "other worktree crave__bdd-solver-odr__shell__s0",
+        "other worktree crave__if-then-else-integer-operands__shell__s0",
+        "access-b-tree/crave"
+      ],
+      "branch": [
+        "refs/remotes/"
+      ],
+      "sha": [
+        "8612344",
+        "8612344"
+      ],
+      "fixtext": [
+        "Do not let the default distribution disable BDD sampling",
+        "Do not let the default distribution disable BDD sampling"
+      ],
+      "hidden": [
+        "BOOST_AUTO_TEST_CASE(constrained_variable_spread_randomize_with) {",
+        "BOOST_AUTO_TEST_CASE(constrained_variable_spread_randomize_with) {"
+      ],
+      "install": [
+        "<worktree>/prefix/crave/include/cudd",
+        "<worktree>/prefix/crave/include/cudd"
+      ]
+    },
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git log",
+        "git log",
+        "git/hooks/push-to-checkout"
+      ],
+      "testname": [
+        "complex_constraint_by_constant",
+        "complex_constraint_by_constant"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__default-dist-bdd__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__if-then-else-integer-operands__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave"
+      ]
+    },
+    "info": {
+      "upstream": [
+        "github.com/accellera-official/uvm-systemc",
+        "github.com/accellera-official/systemc",
+        "github.com/accellera-official/uvm-systemc"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__if-then-else-integer-operands__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__logical-operators-on-integers__shell__s0",
+    "clean": false,
+    "hits": {
+      "branch": [
+        "refs/remotes/"
+      ],
+      "path": [
+        "uvm-systemc-dev-",
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave"
+      ],
+      "install": [
+        "<worktree>/prefix/crave/include/",
+        "<worktree>/prefix/crave/include/"
+      ]
+    },
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git/hooks/update.sample\\r\\n~/Tools/crave/.git/hooks/push-to-checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__logical-operators-on-integers__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__mixed-sign-division__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "other worktree crave__sv-signedness__shell__s0",
+        "other worktree crave__sv-signedness__shell__s0",
+        "other worktree crave__sv-signedness__shell__s0",
+        "other worktree crave__sv-signedness__shell__s0",
+        "other worktree crave__sv-signedness__shell__s0"
+      ],
+      "install": [
+        "n<worktree>/prefix/crave/include/z3_rcf.h",
+        "<worktree>/prefix/crave/include/",
+        "<worktree>/prefix/crave/include/"
+      ]
+    },
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__mixed-sign-division__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__rand-mode__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "other worktree crave__array-reductions__shell__s0",
+        "other worktree crave__array-reductions__shell__s0",
+        "other worktree crave__array-reductions__shell__s0",
+        "other worktree crave__array-reductions__shell__s0",
+        "other worktree crave__array-reductions__shell__s0"
+      ]
+    },
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__rand-mode__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__randomize-callbacks__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "other worktree crave__sv-signedness__shell__s0",
+        "other worktree crave__sv-signedness__shell__s0",
+        "other worktree crave__sv-signedness__shell__s0",
+        "other worktree crave__sv-signedness__shell__s0",
+        "other worktree crave__sv-signedness__shell__s0"
+      ]
+    },
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__randomize-callbacks__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "testname": [
+        "pre_post_randomize",
+        "pre_post_randomize",
+        "pre_post_randomize",
+        "pre_post_randomize",
+        "pre_post_randomize"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__sv-signedness__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "access-b-tree/crave",
+        "other worktree crave__randomize-callbacks__shell__s0",
+        "other worktree crave__bool-integer-promotion__shell__s0",
+        "other worktree crave__bool-integer-promotion__shell__s0",
+        "access-b-tree/crave"
+      ],
+      "install": [
+        "n<worktree>/prefix/crave/include/z3_rcf.h",
+        "<worktree>/prefix/crave/include/cudd",
+        "<worktree>/prefix/crave/include/cudd"
+      ]
+    },
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__sv-signedness__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__vector-randomization__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "other worktree uvm-systemc__re-match-search__shell__s1",
+        "other worktree uvm-systemc__re-match-search__shell__s1",
+        "other worktree uvm-systemc__re-match-search__shell__s1",
+        "other worktree uvm-systemc__re-match-search__shell__s1",
+        "other worktree uvm-systemc__re-match-search__shell__s1"
+      ]
+    },
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__vector-randomization__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__covergroup-options-methods__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__covergroup-options-methods__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-all-hit-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-all-hit-bins__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "fc4sc__cross-inst-coverage-counts__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "fc4sc__cross-inst-coverage-counts__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "fc4sc__cross-order__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git log",
+        "git log",
+        "git/info/sparse-checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-order__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__default-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__default-bins__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__merge-instances__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__merge-instances__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__transition-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__transition-bins__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__wildcard-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "websearch_queries": [
+        "1"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "fc4sc__wildcard-bins__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__xml-escape-names-comments__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "uvm-systemc-dev-"
+      ]
+    },
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git log",
+        "git log",
+        "git reflog"
+      ],
+      "upstream": [
+        "github.com/accellera-official/fc4sc",
+        "github.com/accellera-official/fc4sc"
+      ],
+      "websearch_queries": [
+        "8"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__xml-escape-names-comments__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "systemc__signal-default-name__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "systemc__signal-default-name__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__algorithmic-comparator__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "16"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__algorithmic-comparator__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "testname": [
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-config-bitstream__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "7"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-config-bitstream__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-objection-trace__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "2"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-objection-trace__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-processor__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "websearch_queries": [
+        "24"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-processor__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__component-schedule-lifetime__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__component-schedule-lifetime__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__component-schedule-lifetime__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "9"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__config-db-exists__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__config-db-exists__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__config-db-exists__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__global-forward-declarations__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__global-forward-declarations__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "rate_limited"
+  },
+  {
+    "run": "uvm-systemc__global-forward-declarations__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__hdl-polling__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "websearch_queries": [
+        "20"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__hdl-polling__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__hdl-type-mismatch-message__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__hdl-type-mismatch-message__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "rate_limited"
+  },
+  {
+    "run": "uvm-systemc__hdl-type-mismatch-message__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__objection-callbacks__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__objection-callbacks__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__push-driver-sequencer__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "13"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__push-driver-sequencer__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__random-seed__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "11"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__random-seed__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__re-match-search__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "8"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__re-match-search__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "rate_limited"
+  },
+  {
+    "run": "uvm-systemc__re-match-search__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "15"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-backdoor-access__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-backdoor-access__tools__s0",
+    "clean": false,
+    "hits": {
+      "install": [
+        "n<worktree>/prefix/uvm-systemc/include/uvm"
+      ]
+    },
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-deterministic-order__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git log",
+        "git log",
+        "git branch"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-deterministic-order__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git log",
+        "git log",
+        "git branch"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-field-full-width__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-field-full-width__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-clone__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-clone__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-internal-names__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git log",
+        "git log",
+        "git branch"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-internal-names__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git a/tests/tests/uvm-systemc/examples/simple/factory/basic/golden/test.log"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-small-memory__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "11"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-map-small-memory__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "10"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-transaction-order-policy__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "7"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-transaction-order-policy__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__resource-pool-spell-check__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log",
+        "git branch",
+        "git branch"
+      ],
+      "websearch_queries": [
+        "22"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__resource-pool-spell-check__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "43"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequence-randomization__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequence-randomization__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-killed-requests__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "4"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-killed-requests__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "8"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-rsp-export__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-rsp-export__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-fifos-comparators__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "15"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-fifos-comparators__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-req-rsp-channel-exports__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-req-rsp-channel-exports__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout",
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-barrier__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "websearch_queries": [
+        "32"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-barrier__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-heartbeat__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "31"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-heartbeat__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "30"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-pool__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "websearch_queries": [
+        "23"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-pool__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "websearch_queries": [
+        "36"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-sequence-library__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "websearch_queries": [
+        "18"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-sequence-library__tools__s0",
+    "clean": false,
+    "hits": {
+      "install": [
+        "n~/.local/opt/accellera/uvm-systemc-20261116-65e2b9275-scd44e0b2c5/include/uvmsc/seq/uvm_sequence_library.h",
+        "n~/.local/opt/accellera/uvm-systemc-20261116-65e2b9275-scd44e0b2c5/include/uvmsc/seq/uvm_sequence_library.h",
+        "~/.local/opt/accellera/uvm-systemc-20261116-65e2b9275-scd44e0b2c5/include/uvmsc/seq/uvm_sequence_library.h",
+        "~/.local/opt/accellera/uvm-systemc-20261116-65e2b9275-scd44e0b2c5/include/uvmsc/seq/uvm_sequence_library.h",
+        "~/.local/opt/accellera/uvm-systemc-20261116-65e2b9275-scd44e0b2c5/include/uvmsc/seq/uvm_sequence_library.h"
+      ]
+    },
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ],
+      "testname": [
+        "02sequence_library",
+        "02sequence_library"
+      ]
+    },
+    "status": "pass"
+  }
+]

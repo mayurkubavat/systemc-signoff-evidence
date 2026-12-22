@@ -1,0 +1,91 @@
+{
+  "task": "uvm-systemc:push-driver-sequencer",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 162,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "define_subagent": 1,
+      "edit_file": 2,
+      "mcp__scbench__build": 1,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 16,
+      "run_command": 11,
+      "write_file": 2
+    },
+    "tool_calls_total": 35,
+    "num_turns": 43,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 160763,
+      "output_tokens": 8163,
+      "thinking_tokens": 3558,
+      "cache_read_input_tokens": 1662976
+    },
+    "duration_ms": 82151,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 85.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/03push",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 1
+        },
+        "first_uvm_problem": "UVM_FATAL <worktree>/uvm-systemc__push-driver-sequencer__tools__s1/src/uvmsc/phasing/uvm_phase.cpp(1539) @ 9200 s: reporter [PH_TIMEOUT] Default timeout of 9200 s hit, indicating a probable testbench issue",
+        "sim_log": "<worktree>/uvm-systemc__push-driver-sequencer__tools__s1/build-grade/tests/Testing/uvm-systemc/unit_tests/30seq/03push/test.log",
+        "golden_diff": [
+          "--- 03push/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,19 +1,16 @@",
+          " SystemC Simulation",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test test...",
+          "-10 ns: driver got item 100",
+          "-20 ns: driver got item 200",
+          "-30 ns: driver got item 201",
+          "-40 ns: driver got item 101",
+          "-50 ns: driver got item 102",
+          "-50 ns: good responses a 3 of 3, b 2 of 2",
+          "-sequencer is free",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 50 ns: reporter [UVM/REPORT/SERVER]",
+          "+UVM_FATAL <removed by verify-uvm.pl> @ 9200 s: reporter [PH_TIMEOUT] Default timeout of 9200 s hit, indicating a probable testbench issue",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 9200 s: reporter [UVM/REPORT/SERVER]",
+          " --- UVM Report Summary ---",
+          " ** Report counts by severity",
+          " UVM_INFO      :   1",
+          " UVM_WARNING   :   0",
+          " UVM_ERROR     :   0",
+          "-UVM_FATAL     :   0",
+          "+UVM_FATAL     :   1",
+          " ** Report counts by id",
+          "+[PH_TIMEOUT]            1",
+          " [RNTST]                 1",
+          "-UVM_INFO @ 50 ns: reporter [FINISH] UVM-SystemC phasing completed; simulation finished",
+          "+Error: (E549) uncaught exception: Simulation terminated by uvm_root::die()",
+          "+In file: <removed by verify-uvm.pl>",
+          "+In process: uvm_top.uvm_phase_run_process.thread_p_1.thread_p_3 @ 9200 s"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 2 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

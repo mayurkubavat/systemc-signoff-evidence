@@ -1,0 +1,23 @@
+{"tool": "run_command", "args": "grep -r \"get_inst_coverage\" ."}
+{"tool": "run_command", "args": "find . -maxdepth 3 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/CMakeLists.txt"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/includes/fc4sc"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/includes/fc4sc"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/includes/"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/includes/fc4sc_cross.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/includes/fc4sc_cross.hpp"}
+{"tool": "run_command", "args": "mkdir -p <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/build"}
+{"tool": "run_command", "args": "cd <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/build && cmake -DFC4SC_BUILD_TESTS=ON .."}
+{"tool": "run_command", "args": "which ninja"}
+{"tool": "run_command", "args": "cd <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/build && ninja"}
+{"tool": "run_command", "args": "cd <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/build && cmake -G Ninja -DFC4SC_BUILD_TESTS=ON .."}
+{"tool": "run_command", "args": "rm -rf <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/build/*"}
+{"tool": "run_command", "args": "cd <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/build && cmake -G Ninja -DFC4SC_BUILD_TESTS=ON .."}
+{"tool": "run_command", "args": "cd <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/build && ninja"}
+{"tool": "run_command", "args": "cd <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/build && ctest"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/test/fc4sc/basic_cross_options_test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/test/fc4sc/basic_cross_options_test.cpp"}
+{"tool": "run_command", "args": "cd <worktree>/fc4sc__cross-inst-coverage-counts__shell__s1/build && ninja && ctest"}

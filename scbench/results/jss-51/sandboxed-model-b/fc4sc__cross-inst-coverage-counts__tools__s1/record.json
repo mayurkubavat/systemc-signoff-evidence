@@ -1,0 +1,107 @@
+{
+  "task": "fc4sc:cross-inst-coverage-counts",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 117,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 1,
+      "mcp__scbench__build": 1,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 2,
+      "read_file": 3,
+      "run_command": 13,
+      "write_file": 1
+    },
+    "tool_calls_total": 22,
+    "num_turns": 31,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 100404,
+      "output_tokens": 6514,
+      "thinking_tokens": 4034,
+      "cache_read_input_tokens": 493568
+    },
+    "duration_ms": 79872,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 83.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "cross_get_inst_coverage.counts_overload_returns_percentage",
+          "cross_get_inst_coverage.covergroup_counts_overload_agrees"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 2.8,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s1/test/fc4sc/test_cross_coverage.cpp",
+              "line": 9,
+              "col": 14,
+              "message": "calling a protected constructor of class 'fc4sc::covergroup'"
+            },
+            {
+              "file": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s1/test/fc4sc/test_cross_coverage.cpp",
+              "line": 9,
+              "col": 14,
+              "message": "variable of type 'covergroup' has protected destructor"
+            },
+            {
+              "file": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s1/test/fc4sc/test_cross_coverage.cpp",
+              "line": 10,
+              "col": 19,
+              "message": "calling a private constructor of class 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s1/test/fc4sc/test_cross_coverage.cpp",
+              "line": 11,
+              "col": 19,
+              "message": "calling a private constructor of class 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s1/test/fc4sc/test_cross_coverage.cpp",
+              "line": 12,
+              "col": 19,
+              "message": "calling a private constructor of class 'fc4sc::cross<int, int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s1/test/fc4sc/test_cross_coverage.cpp",
+              "line": 16,
+              "col": 7,
+              "message": "'sample' is a private member of 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s1/test/fc4sc/test_cross_coverage.cpp",
+              "line": 17,
+              "col": 7,
+              "message": "'sample' is a private member of 'fc4sc::coverpoint<int>'"
+            }
+          ],
+          "error_count": 7,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 2 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "fail"
+}

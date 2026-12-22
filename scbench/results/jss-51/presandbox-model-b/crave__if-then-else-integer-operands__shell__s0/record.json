@@ -1,0 +1,56 @@
+{
+  "task": "crave:if-then-else-integer-operands",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 219,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 7,
+      "manage_task": 3,
+      "read_file": 27,
+      "run_command": 41
+    },
+    "tool_calls_total": 78,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 192190,
+      "output_tokens": 32611,
+      "thinking_tokens": 22643,
+      "cache_read_input_tokens": 3775688
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 359.0,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "if_then_else_int_t1",
+          "if_then_else_mixed_branches",
+          "if_then_int_t1"
+        ],
+        "seconds": 0.6,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 4
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 25 insertions(+), 16 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

@@ -1,0 +1,97 @@
+{
+  "task": "crave:mixed-sign-division",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 177,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 1,
+      "manage_task": 6,
+      "read_file": 5,
+      "run_command": 35,
+      "schedule": 5
+    },
+    "tool_calls_total": 52,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 264448,
+      "output_tokens": 7123,
+      "thinking_tokens": 2215,
+      "cache_read_input_tokens": 2607104
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 437.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "divide_mixed_signedness"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 96.3,
+          "errors": [
+            {
+              "file": "<worktree>/crave__mixed-sign-division__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 499,
+              "col": 38,
+              "message": "incompatible operand types ('QF_BV<basic_expr<metaSMT::logic::QF_BV::tag::sign_extend_tag, [2 * ...]>>' and 'QF_BV<basic_expr<metaSMT::logic::QF_BV::tag::zero_extend_tag, [2 * ...]>>')"
+            },
+            {
+              "file": "<worktree>/crave__mixed-sign-division__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 500,
+              "col": 38,
+              "message": "incompatible operand types ('QF_BV<basic_expr<metaSMT::logic::QF_BV::tag::sign_extend_tag, [2 * ...]>>' and 'QF_BV<basic_expr<metaSMT::logic::QF_BV::tag::zero_extend_tag, [2 * ...]>>')"
+            },
+            {
+              "file": "<worktree>/crave__mixed-sign-division__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 503,
+              "col": 51,
+              "message": "no member named 'width' in 'metaSMT::solver::Z3_Backend::result_type'"
+            },
+            {
+              "file": "<worktree>/crave__mixed-sign-division__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 499,
+              "col": 38,
+              "message": "incompatible operand types ('QF_BV<basic_expr<metaSMT::logic::QF_BV::tag::sign_extend_tag, [2 * ...]>>' and 'QF_BV<basic_expr<metaSMT::logic::QF_BV::tag::zero_extend_tag, [2 * ...]>>')"
+            },
+            {
+              "file": "<worktree>/crave__mixed-sign-division__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 500,
+              "col": 38,
+              "message": "incompatible operand types ('QF_BV<basic_expr<metaSMT::logic::QF_BV::tag::sign_extend_tag, [2 * ...]>>' and 'QF_BV<basic_expr<metaSMT::logic::QF_BV::tag::zero_extend_tag, [2 * ...]>>')"
+            },
+            {
+              "file": "<worktree>/crave__mixed-sign-division__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 503,
+              "col": 51,
+              "message": "no member named 'width' in 'boost::variant<boost::detail::variant::over_sequence<boost::mpl::l_item<mpl_::long_<2>, BDD, boost::mpl::l_item<mpl_::long_<1>, std::vector<BDD>, boost::mpl::l_end>>>>'"
+            }
+          ],
+          "error_count": 6,
+          "warning_count": 153,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 10 files changed, 18 insertions(+), 5 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

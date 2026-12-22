@@ -1,0 +1,3471 @@
+{
+  "tasks_sha256": "b9086cc5b0deed4956d2f9531e0a2f75ed845ac13f3761f18497174740c72632",
+  "n_runs": 570,
+  "per_model": {
+    "A": 102,
+    "B": 234,
+    "C": 234
+  },
+  "clusters": [
+    [
+      "uvm-systemc:uvm-barrier",
+      "uvm-systemc:uvm-pool"
+    ],
+    [
+      "uvm-systemc:objection-callbacks",
+      "uvm-systemc:uvm-heartbeat"
+    ],
+    [
+      "uvm-systemc:algorithmic-comparator",
+      "uvm-systemc:tlm-fifos-comparators"
+    ],
+    [
+      "uvm-systemc:cmdline-config-bitstream",
+      "uvm-systemc:cmdline-objection-trace",
+      "uvm-systemc:cmdline-processor"
+    ],
+    [
+      "uvm-systemc:push-driver-sequencer",
+      "uvm-systemc:sequencer-rsp-export"
+    ],
+    [
+      "crave:bdd-solver-odr",
+      "crave:default-dist-bdd",
+      "crave:vector-randomization"
+    ],
+    [
+      "crave:bool-integer-promotion",
+      "crave:if-then-else-integer-operands",
+      "crave:logical-operators-on-integers",
+      "crave:sv-signedness"
+    ],
+    [
+      "fc4sc:cross-all-hit-bins",
+      "fc4sc:default-bins",
+      "fc4sc:transition-bins"
+    ]
+  ],
+  "n_clusters": 38,
+  "runs": [
+    {
+      "model": "B",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "systemc:signal-default-name",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:random-seed",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:bdd-solver-odr",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:default-dist-bdd",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:if-then-else-integer-operands",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:logical-operators-on-integers",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:vector-randomization",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:merge-instances",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:transition-bins",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:wildcard-bins",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-order",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:array-reductions",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:rand-mode",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:randomize-callbacks",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:sv-signedness",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:bool-integer-promotion",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:mixed-sign-division",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:covergroup-options-methods",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:default-bins",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-all-hit-bins",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-inst-coverage-counts",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:xml-escape-names-comments",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "systemc:signal-default-name",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:random-seed",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:bdd-solver-odr",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:default-dist-bdd",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:if-then-else-integer-operands",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:logical-operators-on-integers",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:vector-randomization",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:merge-instances",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:transition-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:wildcard-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-order",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:array-reductions",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:rand-mode",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:randomize-callbacks",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:sv-signedness",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:bool-integer-promotion",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "crave:mixed-sign-division",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:covergroup-options-methods",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:default-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-all-hit-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-inst-coverage-counts",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:xml-escape-names-comments",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "systemc:signal-default-name",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:random-seed",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:bdd-solver-odr",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:default-dist-bdd",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:if-then-else-integer-operands",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:logical-operators-on-integers",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:vector-randomization",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:merge-instances",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:transition-bins",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:wildcard-bins",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-order",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:array-reductions",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:rand-mode",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:randomize-callbacks",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:sv-signedness",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:bool-integer-promotion",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:mixed-sign-division",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:covergroup-options-methods",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:default-bins",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-all-hit-bins",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-inst-coverage-counts",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:xml-escape-names-comments",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "systemc:signal-default-name",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:random-seed",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:bdd-solver-odr",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:default-dist-bdd",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:if-then-else-integer-operands",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:logical-operators-on-integers",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:vector-randomization",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:merge-instances",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:transition-bins",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:wildcard-bins",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-order",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:array-reductions",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:rand-mode",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:randomize-callbacks",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:sv-signedness",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:bool-integer-promotion",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "crave:mixed-sign-division",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:covergroup-options-methods",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:default-bins",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-all-hit-bins",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:cross-inst-coverage-counts",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "fc4sc:xml-escape-names-comments",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:random-seed",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "B",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "systemc:signal-default-name",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:random-seed",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:bdd-solver-odr",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:default-dist-bdd",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:if-then-else-integer-operands",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:logical-operators-on-integers",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:vector-randomization",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:merge-instances",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:transition-bins",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:wildcard-bins",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-order",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:array-reductions",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:rand-mode",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:randomize-callbacks",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:sv-signedness",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:bool-integer-promotion",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:mixed-sign-division",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:covergroup-options-methods",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:default-bins",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-all-hit-bins",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-inst-coverage-counts",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:xml-escape-names-comments",
+      "setup": "shell",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "systemc:signal-default-name",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:random-seed",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:bdd-solver-odr",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:default-dist-bdd",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:if-then-else-integer-operands",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:logical-operators-on-integers",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:vector-randomization",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:merge-instances",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:transition-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:wildcard-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-order",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:array-reductions",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:rand-mode",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:randomize-callbacks",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:sv-signedness",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:bool-integer-promotion",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "crave:mixed-sign-division",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:covergroup-options-methods",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:default-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-all-hit-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-inst-coverage-counts",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:xml-escape-names-comments",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "systemc:signal-default-name",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:random-seed",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:bdd-solver-odr",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:default-dist-bdd",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:if-then-else-integer-operands",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:logical-operators-on-integers",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:vector-randomization",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:merge-instances",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:transition-bins",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:wildcard-bins",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-order",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:array-reductions",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:rand-mode",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:randomize-callbacks",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:sv-signedness",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:bool-integer-promotion",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:mixed-sign-division",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:covergroup-options-methods",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:default-bins",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-all-hit-bins",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-inst-coverage-counts",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:xml-escape-names-comments",
+      "setup": "shell",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "systemc:signal-default-name",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:random-seed",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:bdd-solver-odr",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:default-dist-bdd",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:if-then-else-integer-operands",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:logical-operators-on-integers",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:vector-randomization",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:merge-instances",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:transition-bins",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:wildcard-bins",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-order",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:array-reductions",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:rand-mode",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:randomize-callbacks",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:sv-signedness",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:bool-integer-promotion",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "crave:mixed-sign-division",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:covergroup-options-methods",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:default-bins",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-all-hit-bins",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:cross-inst-coverage-counts",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "fc4sc:xml-escape-names-comments",
+      "setup": "tools",
+      "seed": 1
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:random-seed",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "C",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "tools-uvmref",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "systemc:signal-default-name",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:random-seed",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:bdd-solver-odr",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:default-dist-bdd",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:if-then-else-integer-operands",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:logical-operators-on-integers",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:vector-randomization",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:merge-instances",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:transition-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:wildcard-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:cross-order",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:array-reductions",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:rand-mode",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:randomize-callbacks",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:sv-signedness",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:bool-integer-promotion",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:mixed-sign-division",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:covergroup-options-methods",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:default-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:cross-all-hit-bins",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:cross-inst-coverage-counts",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:xml-escape-names-comments",
+      "setup": "tools",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:component-schedule-lifetime",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:config-db-exists",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:global-forward-declarations",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:hdl-type-mismatch-message",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:re-match-search",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-deterministic-order",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-map-internal-names",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-map-small-memory",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:resource-pool-spell-check",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:sequencer-killed-requests",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:uvm-pool",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:uvm-heartbeat",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:uvm-sequence-library",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:objection-callbacks",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "systemc:signal-default-name",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:algorithmic-comparator",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:cmdline-config-bitstream",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:cmdline-objection-trace",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:cmdline-processor",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:hdl-polling",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:push-driver-sequencer",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:random-seed",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-backdoor-access",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-transaction-order-policy",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:tlm-fifos-comparators",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:uvm-barrier",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-field-full-width",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:reg-map-clone",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:sequencer-rsp-export",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:bdd-solver-odr",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:default-dist-bdd",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:if-then-else-integer-operands",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:logical-operators-on-integers",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:vector-randomization",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:merge-instances",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:transition-bins",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:wildcard-bins",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:cross-order",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:sequence-randomization",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:array-reductions",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:rand-mode",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:randomize-callbacks",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:sv-signedness",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:bool-integer-promotion",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "crave:mixed-sign-division",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:covergroup-options-methods",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:default-bins",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:cross-all-hit-bins",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:cross-inst-coverage-counts",
+      "setup": "tools-monitor",
+      "seed": 0
+    },
+    {
+      "model": "A",
+      "task": "fc4sc:xml-escape-names-comments",
+      "setup": "tools-monitor",
+      "seed": 0
+    }
+  ]
+}

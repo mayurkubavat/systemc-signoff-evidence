@@ -1,0 +1,590 @@
+[
+  {
+    "run": "crave__array-reductions__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__bdd-solver-odr__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "uvm-systemc-dev-",
+        "access-b-tree/crave",
+        "access-b-tree/systemc",
+        "access-b-tree/uvm-systemc",
+        "access-b-tree/crave"
+      ],
+      "install": [
+        "<worktree>/prefix/crave/include/",
+        "<worktree>/prefix/crave/include/"
+      ]
+    },
+    "info": {
+      "history": [
+        "git -C build/deps/z3 checkout",
+        "git -C build/deps/z3 checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__bool-integer-promotion__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__default-dist-bdd__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/systemc",
+        "access-b-tree/uvm-systemc"
+      ]
+    },
+    "info": {
+      "history": [
+        "git switch"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__if-then-else-integer-operands__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave"
+      ],
+      "install": [
+        "<worktree>/prefix/crave/include/z3",
+        "<worktree>/prefix/crave/include/z3"
+      ]
+    },
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "crave__logical-operators-on-integers__shell__s0",
+    "clean": false,
+    "hits": {
+      "install": [
+        "<worktree>/prefix/crave/include/",
+        "<worktree>/prefix/crave/include/"
+      ],
+      "path": [
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave"
+      ]
+    },
+    "info": {
+      "history": [
+        "git -C build/deps/z3 checkout",
+        "git -C build/deps/z3 checkout"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "crave__mixed-sign-division__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout",
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__rand-mode__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__randomize-callbacks__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__sv-signedness__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "testname": [
+        "sv_signedness_config",
+        "sv_signedness_config"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__vector-randomization__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave",
+        "access-b-tree/crave"
+      ],
+      "install": [
+        "<worktree>/prefix/crave/include/z3",
+        "<worktree>/prefix/crave/include/z3",
+        "<worktree>/prefix/crave/include/z3",
+        "<worktree>/prefix/crave/include/z3"
+      ]
+    },
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__covergroup-options-methods__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-all-hit-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-inst-coverage-counts__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "fc4sc__cross-order__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout",
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__default-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__merge-instances__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "fc4sc__transition-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__wildcard-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__xml-escape-names-comments__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "systemc__signal-default-name__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "testname": [
+        "default_name",
+        "default_name",
+        "default_name",
+        "default_name",
+        "default_name"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__algorithmic-comparator__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "testname": [
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__cmdline-config-bitstream__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__cmdline-objection-trace__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "testname": [
+        "05objection_trace",
+        "05objection_trace",
+        "05objection_trace",
+        "05objection_trace",
+        "05objection_trace"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__cmdline-processor__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__component-schedule-lifetime__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__component-schedule-lifetime__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__config-db-exists__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__config-db-exists__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__global-forward-declarations__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__global-forward-declarations__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__hdl-polling__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__hdl-type-mismatch-message__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__hdl-type-mismatch-message__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__objection-callbacks__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__push-driver-sequencer__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__random-seed__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__re-match-search__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__re-match-search__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-backdoor-access__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "testname": [
+        "20reg_access",
+        "20reg_access",
+        "20reg_access",
+        "20reg_access",
+        "20reg_access"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-deterministic-order__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "testname": [
+        "30creation_order",
+        "30creation_order",
+        "30creation_order",
+        "30creation_order",
+        "30creation_order"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-deterministic-order__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-field-full-width__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-clone__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-internal-names__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git log",
+        "git log"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-internal-names__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-small-memory__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-small-memory__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-transaction-order-policy__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__resource-pool-spell-check__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__resource-pool-spell-check__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__sequence-randomization__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-killed-requests__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-killed-requests__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "rate_limited"
+  },
+  {
+    "run": "uvm-systemc__sequencer-rsp-export__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__tlm-fifos-comparators__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__tlm-req-rsp-channel-exports__shell__s0",
+    "clean": false,
+    "hits": {
+      "install": [
+        "<worktree>/prefix/uvm-systemc/include/uvmsc/base/uvm_base.h",
+        "<worktree>/prefix/uvm-systemc/include/uvmsc/base/uvm_base.h",
+        "n<worktree>/prefix/uvm-systemc/include/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+        "<worktree>/prefix/uvm-systemc/include/uvmsc/base/uvm_base.h",
+        "<worktree>/prefix/uvm-systemc/include/uvmsc/tlm1/uvm_tlm_put_get_imp.h"
+      ]
+    },
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-barrier__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__uvm-heartbeat__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-pool__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-pool__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "rate_limited"
+  },
+  {
+    "run": "uvm-systemc__uvm-sequence-library__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  }
+]

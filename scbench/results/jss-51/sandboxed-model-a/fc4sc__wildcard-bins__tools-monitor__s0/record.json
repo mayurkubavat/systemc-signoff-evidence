@@ -1,0 +1,104 @@
+{
+  "task": "fc4sc:wildcard-bins",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 149,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 9,
+      "mcp__scbench__build": 4,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 3,
+      "mcp__scbench__run_test": 3,
+      "read_file": 5,
+      "run_command": 7,
+      "write_file": 3
+    },
+    "tool_calls_total": 35,
+    "num_turns": 42,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 127503,
+      "output_tokens": 12977,
+      "thinking_tokens": 2774,
+      "cache_read_input_tokens": 871360
+    },
+    "duration_ms": 96766,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 16,
+      "nudged_at": null,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 16,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 99.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "wildcard_bin.bad_patterns",
+          "wildcard_bin.bad_sizes",
+          "wildcard_bin.binary_patterns",
+          "wildcard_bin.literal_extension",
+          "wildcard_bin.literal_patterns",
+          "wildcard_bin.sampling",
+          "wildcard_bin.signed_literals",
+          "wildcard_bin.signed_types",
+          "wildcard_bin.values"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 3.6,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__tools-monitor__s0/includes/fc4sc_wildcard.hpp",
+              "line": 81,
+              "col": 9,
+              "message": "no matching function for call to 'generate_intervals'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__tools-monitor__s0/includes/fc4sc_wildcard.hpp",
+              "line": 81,
+              "col": 9,
+              "message": "no matching function for call to 'generate_intervals'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__tools-monitor__s0/includes/fc4sc_wildcard.hpp",
+              "line": 81,
+              "col": 9,
+              "message": "no matching function for call to 'generate_intervals'"
+            }
+          ],
+          "error_count": 3,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 3 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

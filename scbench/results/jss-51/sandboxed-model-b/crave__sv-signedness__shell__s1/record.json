@@ -1,0 +1,181 @@
+{
+  "task": "crave:sv-signedness",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 177,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 9,
+      "read_file": 11,
+      "run_command": 6,
+      "run_workflow": 7
+    },
+    "tool_calls_total": 33,
+    "num_turns": 36,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 123949,
+      "output_tokens": 9372,
+      "thinking_tokens": 3104,
+      "cache_read_input_tokens": 872448
+    },
+    "duration_ms": 78600,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 81.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "default_signedness",
+          "sv_signedness_at_definition",
+          "sv_signedness_config",
+          "sv_signedness_evaluator_values",
+          "sv_signedness_rules",
+          "sv_signedness_solutions",
+          "sv_signedness_solver_evaluator_agree"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 42.8,
+          "errors": [
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 85,
+              "col": 22,
+              "message": "no member named 'first' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 85,
+              "col": 47,
+              "message": "no member named 'first' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 89,
+              "col": 11,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 89,
+              "col": 24,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 90,
+              "col": 29,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 90,
+              "col": 42,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 91,
+              "col": 9,
+              "message": "no member named 'first' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 91,
+              "col": 54,
+              "message": "no member named 'first' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 92,
+              "col": 9,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 92,
+              "col": 22,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 93,
+              "col": 18,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 93,
+              "col": 31,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 94,
+              "col": 29,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 94,
+              "col": 42,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 95,
+              "col": 9,
+              "message": "no member named 'first' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 95,
+              "col": 54,
+              "message": "no member named 'first' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 96,
+              "col": 9,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 96,
+              "col": 22,
+              "message": "no member named 'second' in 'crave::FixWidthVisitor::stack_entry'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 134,
+              "col": 44,
+              "message": "no member named 'first' in 'crave::FixWidthVisitor::stack_entry'"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 146,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 6 files changed, 42 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

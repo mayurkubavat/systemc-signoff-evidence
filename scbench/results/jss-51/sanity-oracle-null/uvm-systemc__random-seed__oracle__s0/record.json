@@ -1,0 +1,106 @@
+{
+  "task": "uvm-systemc:random-seed",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "uvm-systemc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      },
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      },
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      },
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      }
+    ],
+    "seconds": 23.8,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 23.9,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/examples_uvmsc/sequence/arbitration",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 18,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__oracle__s0/build-grade/tests/Testing/uvm-systemc/examples_uvmsc/sequence/arbitration/sc_main.log"
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/00basic/01random_seed",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/00basic/01random_seed/test.log"
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/20sequences/01random_arbitration/test.log"
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/20sequences/02weighted_arbitration",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/20sequences/02weighted_arbitration/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 163 insertions(+), 12 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

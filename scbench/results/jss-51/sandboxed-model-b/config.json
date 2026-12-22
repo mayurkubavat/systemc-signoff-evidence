@@ -1,0 +1,25 @@
+{
+  "first_start": "2026-11-17T18:20:15-08:00",
+  "sandbox": true,
+  "uvm_ref": true,
+  "monitor": null,
+  "model": "model-b",
+  "max_turns": 60,
+  "timeout_s": 3600,
+  "arms": [
+    "tools-uvmref"
+  ],
+  "seeds": 1,
+  "only": "uvm-systemc:component-schedule-lifetime,uvm-systemc:config-db-exists,uvm-systemc:global-forward-declarations,uvm-systemc:hdl-type-mismatch-message,uvm-systemc:re-match-search,uvm-systemc:reg-deterministic-order,uvm-systemc:reg-map-internal-names,uvm-systemc:reg-map-small-memory,uvm-systemc:resource-pool-spell-check,uvm-systemc:sequencer-killed-requests,uvm-systemc:uvm-pool,uvm-systemc:uvm-heartbeat,uvm-systemc:uvm-sequence-library,uvm-systemc:objection-callbacks,uvm-systemc:algorithmic-comparator,uvm-systemc:cmdline-config-bitstream,uvm-systemc:cmdline-objection-trace,uvm-systemc:cmdline-processor,uvm-systemc:hdl-polling,uvm-systemc:push-driver-sequencer,uvm-systemc:random-seed,uvm-systemc:reg-backdoor-access,uvm-systemc:reg-transaction-order-policy,uvm-systemc:tlm-fifos-comparators,uvm-systemc:uvm-barrier,uvm-systemc:reg-field-full-width,uvm-systemc:reg-map-clone,uvm-systemc:sequencer-rsp-export,uvm-systemc:sequence-randomization,uvm-systemc:tlm-req-rsp-channel-exports",
+  "tasks_sha256": "b9086cc5b0deed49",
+  "runs_planned": 30,
+  "order": "seed-major",
+  "jobs": 2,
+  "guided_sha256": null,
+  "harness_commit": "39ebf69",
+  "last_start": "2026-11-18T02:24:51-08:00",
+  "starts": [
+    "2026-11-17T18:20:15-08:00",
+    "2026-11-18T02:24:51-08:00"
+  ]
+}

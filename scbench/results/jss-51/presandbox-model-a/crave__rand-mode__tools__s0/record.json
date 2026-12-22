@@ -1,0 +1,77 @@
+{
+  "task": "crave:rand-mode",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 5,
+      "read_file": 10,
+      "run_command": 42
+    },
+    "tool_calls_total": 57,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 185640,
+      "output_tokens": 7539,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 1911451
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 96.1,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "rand_mode_object",
+          "rand_mode_variable"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 140.8,
+          "errors": [
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/Object.cpp",
+              "line": 112,
+              "col": 12,
+              "message": "no type named 'crv_variable_base_' in namespace 'crave'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/Object.cpp",
+              "line": 112,
+              "col": 58,
+              "message": "no type named 'crv_variable_base_' in namespace 'crave'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/Object.cpp",
+              "line": 120,
+              "col": 20,
+              "message": "redefinition of 'rand_mode'"
+            }
+          ],
+          "error_count": 3,
+          "warning_count": 158,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 29 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

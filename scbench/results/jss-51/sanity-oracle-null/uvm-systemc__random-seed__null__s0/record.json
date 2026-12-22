@@ -1,0 +1,227 @@
+{
+  "task": "uvm-systemc:random-seed",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "uvm-systemc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/examples_uvmsc/sequence/arbitration",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 18,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__null__s0/build-grade/tests/Testing/uvm-systemc/examples_uvmsc/sequence/arbitration/sc_main.log",
+        "golden_diff": [
+          "--- arbitration/golden/sc_main.log",
+          "+++ sc_main.log.stripped",
+          "@@ -3,11 +3,11 @@",
+          " UVM_INFO @ 0 s: arb_test [arb_test:] Sequencer Arbitration selected: SEQ_ARB_STRICT_RANDOM",
+          " UVM_INFO @ 1 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:1 SEQ_2:0 SEQ_3:0 SEQ_4:0",
+          " UVM_INFO @ 11 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:2 SEQ_2:0 SEQ_3:0 SEQ_4:0",
+          "-UVM_INFO @ 21 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:2 SEQ_2:1 SEQ_3:0 SEQ_4:0",
+          "-UVM_INFO @ 31 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:2 SEQ_2:2 SEQ_3:0 SEQ_4:0",
+          "-UVM_INFO @ 41 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:3 SEQ_2:2 SEQ_3:0 SEQ_4:0",
+          "-UVM_INFO @ 51 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:3 SEQ_2:3 SEQ_3:0 SEQ_4:0",
+          "-UVM_INFO @ 61 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:3 SEQ_2:4 SEQ_3:0 SEQ_4:0",
+          "+UVM_INFO @ 21 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:3 SEQ_2:0 SEQ_3:0 SEQ_4:0",
+          "+UVM_INFO @ 31 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:4 SEQ_2:0 SEQ_3:0 SEQ_4:0",
+          "+UVM_INFO @ 41 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:4 SEQ_2:1 SEQ_3:0 SEQ_4:0",
+          "+UVM_INFO @ 51 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:4 SEQ_2:2 SEQ_3:0 SEQ_4:0",
+          "+UVM_INFO @ 61 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:4 SEQ_2:3 SEQ_3:0 SEQ_4:0",
+          " UVM_INFO @ 71 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:4 SEQ_2:4 SEQ_3:0 SEQ_4:0",
+          " UVM_INFO @ 81 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:4 SEQ_2:4 SEQ_3:1 SEQ_4:0",
+          " UVM_INFO @ 91 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:4 SEQ_2:4 SEQ_3:2 SEQ_4:0"
+        ]
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/01random_seed",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-01random_seed",
+          "seconds": 2.0,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 48,
+              "col": 5,
+              "message": "use of undeclared identifier 'uvm_set_random_seed'; did you mean 'sc_core::sc_set_random_seed'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 49,
+              "col": 11,
+              "message": "use of undeclared identifier 'uvm_get_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 52,
+              "col": 23,
+              "message": "use of undeclared identifier 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 53,
+              "col": 23,
+              "message": "use of undeclared identifier 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 54,
+              "col": 23,
+              "message": "use of undeclared identifier 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 59,
+              "col": 23,
+              "message": "use of undeclared identifier 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 64,
+              "col": 5,
+              "message": "use of undeclared identifier 'uvm_set_random_seed'; did you mean 'sc_core::sc_set_random_seed'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 65,
+              "col": 11,
+              "message": "use of undeclared identifier 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 66,
+              "col": 11,
+              "message": "use of undeclared identifier 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 67,
+              "col": 11,
+              "message": "use of undeclared identifier 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 68,
+              "col": 11,
+              "message": "use of undeclared identifier 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 71,
+              "col": 5,
+              "message": "use of undeclared identifier 'uvm_set_random_seed'; did you mean 'sc_core::sc_set_random_seed'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 72,
+              "col": 11,
+              "message": "use of undeclared identifier 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 75,
+              "col": 23,
+              "message": "use of undeclared identifier 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 76,
+              "col": 11,
+              "message": "use of undeclared identifier 'uvm_create_random_seed'"
+            }
+          ],
+          "error_count": 15,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__null__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/20sequences/01random_arbitration/test.log",
+        "golden_diff": [
+          "--- 01random_arbitration/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,10 +1,10 @@",
+          " SystemC Simulation",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test test...",
+          "-sequence 0: 9 of the first 40 grants",
+          "-sequence 1: 13 of the first 40 grants",
+          "-sequence 2: 12 of the first 40 grants",
+          "-sequence 3: 6 of the first 40 grants",
+          "-** UVM TEST PASSED **",
+          "+sequence 0: 0 of the first 40 grants",
+          "+sequence 1: 12 of the first 40 grants",
+          "+sequence 2: 14 of the first 40 grants",
+          "+sequence 3: 14 of the first 40 grants",
+          "+** UVM TEST FAILED **",
+          " UVM_INFO <removed by verify-uvm.pl> @ 1 us: reporter [UVM/REPORT/SERVER]",
+          " --- UVM Report Summary ---",
+          " ** Report counts by severity"
+        ]
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/20sequences/02weighted_arbitration",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__null__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/20sequences/02weighted_arbitration/test.log",
+        "golden_diff": [
+          "--- 02weighted_arbitration/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,9 +1,9 @@",
+          " SystemC Simulation",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test test...",
+          "-sequence 0: 15 of the first 100 grants",
+          "-sequence 1: 17 of the first 100 grants",
+          "-sequence 2: 11 of the first 100 grants",
+          "-sequence 3: 57 of the first 100 grants",
+          "+sequence 0: 6 of the first 100 grants",
+          "+sequence 1: 13 of the first 100 grants",
+          "+sequence 2: 13 of the first 100 grants",
+          "+sequence 3: 68 of the first 100 grants",
+          " ** UVM TEST PASSED **",
+          " UVM_INFO <removed by verify-uvm.pl> @ 4 us: reporter [UVM/REPORT/SERVER]",
+          " --- UVM Report Summary ---"
+        ]
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

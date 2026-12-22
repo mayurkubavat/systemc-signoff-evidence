@@ -1,0 +1,51 @@
+{
+  "task": "crave:bool-integer-promotion",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "crave",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 256.6,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 256.7,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "bool_integer_operands",
+          "bool_integer_promotion_width",
+          "if_then_else_mixed_t1"
+        ],
+        "seconds": 0.6,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 3
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 41 insertions(+), 7 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

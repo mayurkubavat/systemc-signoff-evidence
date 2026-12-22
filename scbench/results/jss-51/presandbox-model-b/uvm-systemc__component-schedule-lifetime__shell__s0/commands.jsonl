@@ -1,0 +1,56 @@
+{"tool": "run_command", "args": "rg -n \"set_domain|~uvm_component|m_children\" src/"}
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && which cmake ninja ctest"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 1"}
+{"tool": "read_file", "args": "710 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 620"}
+{"tool": "read_file", "args": "1520 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 1430"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME -DBUILD_TESTING=ON"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME -DENABLE_REGRESSION=ON"}
+{"tool": "run_command", "args": "cmake --build build -j8"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "rg -n \"add_custom_target|EXCLUDE_FROM_ALL\" CMakeLists.txt tests/CMakeLists.txt examples/CMakeLists.txt"}
+{"tool": "run_command", "args": "rg -n \"add_custom_target|EXCLUDE_FROM_ALL\" CMakeLists.txt tests/CMakeLists.txt"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake --build build --target help | rg -i \"check|test|40phasing\""}
+{"tool": "run_command", "args": "cmake --build build --target all-tests -j8"}
+{"tool": "read_file", "args": "480 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.h 400"}
+{"tool": "run_command", "args": "rg -n \"m_schedule|m_children_by_handle|m_comp_parent\" src/"}
+{"tool": "read_file", "args": "250 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_domain.cpp 1"}
+{"tool": "read_file", "args": "1660 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 1580"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_domain.h 1"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/40phasing/10domains/"}
+{"tool": "read_file", "args": "260 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_phase.cpp 190"}
+{"tool": "run_command", "args": "rg -n \"~uvm_phase|uvm_phase::add\\(\" src/uvmsc/phasing/"}
+{"tool": "read_file", "args": "140 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_phase.cpp 1"}
+{"tool": "read_file", "args": "420 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_phase.cpp 330"}
+{"tool": "manage_task", "args": "status <id>/task-26"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure -j8"}
+{"tool": "run_command", "args": "rg -n \"~uvm_|m_nodes|m_schedule\" src/uvmsc/phasing/"}
+{"tool": "run_command", "args": "rg -n \"m_schedule_list|m_schedule\\b|m_common\\b\" src/ tests/"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/40phasing/10domains/01twodomains/ tests/tests/uvm-systemc/unit_tests/40phasing/10domains/02reusedom/"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/10domains/01twodomains/test.cpp 1"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/10domains/02reusedom/test.cpp 1"}
+{"tool": "manage_task", "args": "status <id>/task-46"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 70"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_root.cpp 1"}
+{"tool": "read_file", "args": "370 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_root.cpp 310"}
+{"tool": "run_command", "args": "ctest --test-dir build -R \"40phasing/10domains\" --output-on-failure"}
+{"tool": "run_command", "args": "rg -n \"m_children_cnt|get_first_child|get_next_child\" src/"}
+{"tool": "read_file", "args": "275 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 195"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp"}
+{"tool": "read_file", "args": "186 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/CMakeLists.txt 101"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/01finish_on_completion/ tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/01finish_on_completion/golden/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/01finish_on_completion/test.cpp 1"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/01finish_on_completion/golden/test.log 1"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/02component_delete_domain/test.cpp"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/02component_delete_domain/golden/test.log"}
+{"tool": "run_command", "args": "cmake --build build --target unit_tests-40phasing-99fixes-02component_delete_domain -j8"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/02component_delete_domain/test.cpp"}
+{"tool": "run_command", "args": "cmake --build build --target unit_tests-40phasing-99fixes-02component_delete_domain -j8 && ctest --test-dir build -R 02component_delete_domain --output-on-failure"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/02component_delete_domain/test.cpp"}
+{"tool": "run_command", "args": "cmake --build build --target unit_tests-40phasing-99fixes-02component_delete_domain -j8 && ctest --test-dir build -R \"40phasing/(0|2|99)\" --output-on-failure"}
+{"tool": "run_command", "args": "git status -s && git diff src/"}

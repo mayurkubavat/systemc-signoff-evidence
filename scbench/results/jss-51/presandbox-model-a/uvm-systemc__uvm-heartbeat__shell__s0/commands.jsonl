@@ -1,0 +1,57 @@
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && ls -la"}
+{"tool": "run_command", "args": "find src -maxdepth 4"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__uvm-heartbeat__shell__s0/src/uvmsc/base/uvm_base.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__uvm-heartbeat__shell__s0/src/uvm.h 1"}
+{"tool": "read_file", "args": "245 <worktree>/uvm-systemc__uvm-heartbeat__shell__s0/src/uvm.h 101"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__uvm-heartbeat__shell__s0/src/uvm 1"}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME .. && ninja"}
+{"tool": "manage_task", "args": "status <id>/task-14"}
+{"tool": "schedule", "args": "5 check build status"}
+{"tool": "manage_task", "args": "status <id>/task-14"}
+{"tool": "schedule", "args": "5 check build status again"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__uvm-heartbeat__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "grep -i -n \"regression\" CMakeLists.txt"}
+{"tool": "read_file", "args": "545 <worktree>/uvm-systemc__uvm-heartbeat__shell__s0/CMakeLists.txt 520"}
+{"tool": "run_command", "args": "ls -la tests/"}
+{"tool": "run_command", "args": "ls -la tests/tests"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests"}
+{"tool": "run_command", "args": "cd build && cmake -DENABLE_REGRESSION=ON .. && ninja && ctest -N"}
+{"tool": "schedule", "args": "5 check regression build"}
+{"tool": "run_command", "args": "cd build && ctest -j4"}
+{"tool": "run_command", "args": "cd build && ctest -I 37,37 --output-on-failure"}
+{"tool": "run_command", "args": "cd build && ninja unit_tests-00basic-00hello"}
+{"tool": "run_command", "args": "cd build && ctest -I 37,37 --output-on-failure"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__uvm-heartbeat__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "git log -S \"uvm_heartbeat\""}
+{"tool": "search_web", "args": "\"uvm_heartbeat\" \"HBFAIL\" \"NOEVNT\" \"ILHBVNT\" github"}
+{"tool": "search_web", "args": "\"class uvm_heartbeat\" filetype:svh OR \"uvm_heartbeat.svh\" github"}
+{"tool": "search_web", "args": "\"uvm_heartbeat.svh\" \"ILHBVNT\" OR \"NOEVNT\" github"}
+{"tool": "search_web", "args": "\"ILHBVNT\" \"NOEVNT\" \"uvm_heartbeat\" site:github.com"}
+{"tool": "search_web", "args": "\"HBFAIL\" \"Did not receive an update\" \"Participating components are\""}
+{"tool": "search_web", "args": "\"uvm_heartbeat.svh\" \"task run\" OR \"task start\" OR \"fork\" site:github.com"}
+{"tool": "search_web", "args": "\"uvm_heartbeat.svh\" \"ILHBVNT\""}
+{"tool": "search_web", "args": "\"uvm_heartbeat.svh\" \"NOEVNT\""}
+{"tool": "search_web", "args": "site:github.com \"ILHBVNT\""}
+{"tool": "search_web", "args": "\"uvm_heartbeat\" \"HBFAIL\" \"NOEVNT\""}
+{"tool": "search_web", "args": "\"NOEVNT\" \"uvm_heartbeat\""}
+{"tool": "search_web", "args": "\"ILHBVNT\" uvm"}
+{"tool": "search_web", "args": "\"NOEVNT\" asicpoint"}
+{"tool": "search_web", "args": "\"uvm_heartbeat.svh\" \"NOEVNT\" OR \"ILHBVNT\" OR \"HBFAIL\""}
+{"tool": "search_web", "args": "\"Did not receive an update of\" \"since last event trigger at time\""}
+{"tool": "search_web", "args": "\"Did not receive an update of\" \"since last event trigger at time\" \"uvm_heartbeat\""}
+{"tool": "search_web", "args": "\"Did not\" \"an update of\" \"since last event trigger at time\""}
+{"tool": "search_web", "args": "\"Did not recieve an update of\""}
+{"tool": "search_web", "args": "\"Did not recieve an update of\" \"HBFAIL\""}
+{"tool": "search_web", "args": "\"Did not recieve an update of\" \"uvm_heartbeat\""}
+{"tool": "search_web", "args": "\"The list of registered components is:\""}
+{"tool": "search_web", "args": "\"The list of registered components is:\" \"uvm_heartbeat\" OR \"HBFAIL\" OR \"ILHBVNT\" OR \"NOEVNT\""}
+{"tool": "search_web", "args": "\"class uvm_heartbeat\" \"NOEVNT\""}
+{"tool": "search_web", "args": "site:accellera.org \"uvm_heartbeat\""}
+{"tool": "search_web", "args": "\"A heartbeat event has already been set\" OR \"ILHBVNT\" OR \"NOEVNT\""}
+{"tool": "search_web", "args": "\"A heartbeat event has already been set\""}
+{"tool": "search_web", "args": "\"A heartbeat event has already been set\" uvm"}
+{"tool": "search_web", "args": "\"results in an error. To change trigger events, you must first stop the monitor\""}
+{"tool": "search_web", "args": "site:verificationacademy.com/verification-methodology-reference/uvm/docs_1.2/html/files/base/uvm_heartbeat-svh.html"}
+{"tool": "search_web", "args": "site:verificationacademy.com \"uvm_heartbeat-svh\" \"NOEVNT\" OR \"ILHBVNT\" OR \"HBFAIL\""}
+{"tool": "search_web", "args": "\"NOEVNT\" \"uvm_error\" OR \"uvm_warning\" OR \"uvm_fatal\""}

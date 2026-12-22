@@ -1,0 +1,188 @@
+{
+  "task": "crave:bdd-solver-odr",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "read_file": 6,
+      "run_command": 53
+    },
+    "tool_calls_total": 59,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 188032,
+      "output_tokens": 5789,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 1749738
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 178.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "failed_shapes_depend_on_max_nodes",
+          "failed_shapes_do_not_displace_samplers",
+          "get_leaves_random_numbers_unchanged",
+          "many_objects_share_samplers",
+          "no_sampler_for_complex_constraints",
+          "samples_all_solutions",
+          "samples_wide_variable",
+          "shared_by_constraints_of_the_same_shape",
+          "single_variable_constraint_spread",
+          "single_variable_constraint_spread_64_bits",
+          "unused_samplers_are_released"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 955.1,
+          "errors": [
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 74,
+              "col": 15,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 84,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 92,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 103,
+              "col": 1,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 103,
+              "col": 20,
+              "message": "unknown type name 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 107,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 118,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 126,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 131,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 136,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 136,
+              "col": 30,
+              "message": "unknown type name 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 141,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 147,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 153,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 155,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 165,
+              "col": 6,
+              "message": "use of undeclared identifier 'rand_obj'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandom.cpp",
+              "line": 165,
+              "col": 35,
+              "message": "use of undeclared identifier 'Generator'; did you mean 'operator'?"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandomInit.cpp",
+              "line": 53,
+              "col": 15,
+              "message": "no matching function for call to 'init'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandomInit.cpp",
+              "line": 59,
+              "col": 3,
+              "message": "use of undeclared identifier 'set_global_seed'"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/ConstrainedRandomInit.cpp",
+              "line": 60,
+              "col": 3,
+              "message": "use of undeclared identifier 'set_solver_backend'"
+            }
+          ],
+          "error_count": 23,
+          "warning_count": 149,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 5 insertions(+), 202 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

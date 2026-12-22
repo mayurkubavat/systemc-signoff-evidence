@@ -1,0 +1,196 @@
+{
+  "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 207,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 5,
+      "mcp__scbench__build": 1,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_board": 1,
+      "read_file": 3,
+      "run_command": 32,
+      "swarm": 2
+    },
+    "tool_calls_total": 46,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 197337,
+      "output_tokens": 13729,
+      "thinking_tokens": 2202,
+      "cache_read_input_tokens": 1241487
+    },
+    "duration_ms": 39757,
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 23,
+      "nudged_at": 20,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 20,
+          "event": "nudge",
+          "at": "turn",
+          "text": "Progress check (turn 20): no source file in the checkout has changed yet. Make your change to the library source now, then build and run the relevant test. The run is stopped at turn 40 if the source is still unchanged."
+        },
+        {
+          "turn": 23,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 127.7,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-10tlm1-req_rsp_channel",
+          "seconds": 14.3,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 64,
+              "col": 3,
+              "message": "no template named 'tlm_put_export' in namespace 'tlm'; did you mean 'uvm_put_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 65,
+              "col": 3,
+              "message": "no template named 'tlm_put_export' in namespace 'tlm'; did you mean 'uvm_put_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 66,
+              "col": 3,
+              "message": "no template named 'tlm_get_export' in namespace 'tlm'; did you mean 'uvm_get_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 67,
+              "col": 3,
+              "message": "no template named 'tlm_get_export' in namespace 'tlm'; did you mean 'uvm_get_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 68,
+              "col": 3,
+              "message": "no template named 'tlm_get_peek_export' in namespace 'tlm'; did you mean 'uvm_get_peek_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 69,
+              "col": 3,
+              "message": "no template named 'tlm_get_peek_export' in namespace 'tlm'; did you mean 'uvm_get_peek_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 70,
+              "col": 8,
+              "message": "no template named 'tlm_master_export' in namespace 'tlm'; did you mean 'tlm_master_imp'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 71,
+              "col": 8,
+              "message": "no template named 'tlm_slave_export' in namespace 'tlm'; did you mean 'tlm_slave_imp'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 74,
+              "col": 3,
+              "message": "constructor cannot be redeclared"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 98,
+              "col": 3,
+              "message": "constructor cannot be redeclared"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 124,
+              "col": 16,
+              "message": "'put' marked 'override' but does not override any member functions"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 128,
+              "col": 16,
+              "message": "multiple overloads of 'put' instantiate to the same signature 'void (const int &)'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 132,
+              "col": 16,
+              "message": "'nb_put' marked 'override' but does not override any member functions"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 139,
+              "col": 16,
+              "message": "multiple overloads of 'nb_put' instantiate to the same signature 'bool (const int &)'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 193,
+              "col": 19,
+              "message": "cannot initialize object parameter of type 'uvm::uvm_component' with an expression of type 'env'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 218,
+              "col": 40,
+              "message": "cannot use incomplete type 'const sc_core::sc_object *[]' as a range"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 219,
+              "col": 7,
+              "message": "cannot initialize object parameter of type 'const uvm::uvm_report_object' with an expression of type 'env'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 219,
+              "col": 7,
+              "message": "cannot initialize object parameter of type 'const uvm::uvm_report_object' with an expression of type 'env'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__tools-monitor__s0/src/uvmsc/factory/uvm_component_registry.h",
+              "line": 148,
+              "col": 10,
+              "message": "cannot initialize return object of type 'uvm_component *' with an lvalue of type 'env *'"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 2,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 86 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

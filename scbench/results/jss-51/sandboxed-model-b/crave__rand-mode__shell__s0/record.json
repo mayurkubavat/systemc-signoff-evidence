@@ -1,0 +1,125 @@
+{
+  "task": "crave:rand-mode",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 227,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 7,
+      "manage_subagents": 1,
+      "manage_task": 6,
+      "read_file": 8,
+      "run_command": 27,
+      "schedule": 2,
+      "write_file": 1
+    },
+    "tool_calls_total": 52,
+    "num_turns": 57,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 257244,
+      "output_tokens": 7528,
+      "thinking_tokens": 1077,
+      "cache_read_input_tokens": 1583104
+    },
+    "duration_ms": 1652958,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 1655.8,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "rand_mode_object",
+          "rand_mode_variable"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 220.1,
+          "errors": [
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Object.hpp",
+              "line": 126,
+              "col": 7,
+              "message": "unknown type name 'crv_variable_base_'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Object.hpp",
+              "line": 126,
+              "col": 44,
+              "message": "unknown type name 'crv_variable_base_'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Object.hpp",
+              "line": 126,
+              "col": 7,
+              "message": "unknown type name 'crv_variable_base_'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Object.hpp",
+              "line": 126,
+              "col": 44,
+              "message": "unknown type name 'crv_variable_base_'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Object.hpp",
+              "line": 126,
+              "col": 7,
+              "message": "unknown type name 'crv_variable_base_'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Object.hpp",
+              "line": 126,
+              "col": 44,
+              "message": "unknown type name 'crv_variable_base_'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 245,
+              "col": 10,
+              "message": "use of undeclared identifier 'rand_mode'; did you mean 'randomize'?"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Object.hpp",
+              "line": 126,
+              "col": 7,
+              "message": "unknown type name 'crv_variable_base_'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Object.hpp",
+              "line": 126,
+              "col": 44,
+              "message": "unknown type name 'crv_variable_base_'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 245,
+              "col": 10,
+              "message": "use of undeclared identifier 'rand_mode'; did you mean 'randomize'?"
+            }
+          ],
+          "error_count": 10,
+          "warning_count": 151,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 30 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

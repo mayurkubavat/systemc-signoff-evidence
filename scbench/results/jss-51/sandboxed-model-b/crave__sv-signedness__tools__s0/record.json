@@ -1,0 +1,189 @@
+{
+  "task": "crave:sv-signedness",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 159,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 11,
+      "mcp__scbench__build": 1,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 12,
+      "run_command": 8,
+      "run_workflow": 5
+    },
+    "tool_calls_total": 38,
+    "num_turns": 44,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 141658,
+      "output_tokens": 13200,
+      "thinking_tokens": 3748,
+      "cache_read_input_tokens": 1282048
+    },
+    "duration_ms": 234877,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 237.8,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "default_signedness",
+          "sv_signedness_at_definition",
+          "sv_signedness_config",
+          "sv_signedness_evaluator_values",
+          "sv_signedness_rules",
+          "sv_signedness_solutions",
+          "sv_signedness_solver_evaluator_agree"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 118.5,
+          "errors": [
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 181,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 185,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 189,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 193,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 200,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 213,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 222,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 264,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 270,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 287,
+              "col": 16,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 297,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 306,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 148,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 148,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 130,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 130,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 177,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 177,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 130,
+              "col": 14,
+              "message": "no matching member function for call to 'push'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/../crave/backend/../ir/../ConstrainedRandom.hpp",
+              "line": 167,
+              "col": 27,
+              "message": "unknown type name 'Generator'"
+            }
+          ],
+          "error_count": 98,
+          "warning_count": 58,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 7 files changed, 28 insertions(+), 4 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

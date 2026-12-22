@@ -1,0 +1,83 @@
+{
+  "task": "uvm-systemc:sequencer-killed-requests",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 11,
+      "manage_task": 3,
+      "read_file": 14,
+      "run_command": 27,
+      "write_file": 1
+    },
+    "tool_calls_total": 56,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 196529,
+      "output_tokens": 12383,
+      "thinking_tokens": 4388,
+      "cache_read_input_tokens": 2035712
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 174.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/01lock_zombie",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-01lock_zombie",
+          "seconds": 3.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__sequencer-killed-requests__tools__s0/src/uvmsc/seq/uvm_sequencer_base.cpp",
+              "line": 845,
+              "col": 45,
+              "message": "no member named 'status' in 'sc_core::sc_process_handle'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequencer-killed-requests__tools__s0/src/uvmsc/seq/uvm_sequencer_base.cpp",
+              "line": 846,
+              "col": 45,
+              "message": "no member named 'status' in 'sc_core::sc_process_handle'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequencer-killed-requests__tools__s0/src/uvmsc/seq/uvm_sequencer_base.cpp",
+              "line": 948,
+              "col": 41,
+              "message": "no member named 'status' in 'sc_core::sc_process_handle'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequencer-killed-requests__tools__s0/src/uvmsc/seq/uvm_sequencer_base.cpp",
+              "line": 949,
+              "col": 41,
+              "message": "no member named 'status' in 'sc_core::sc_process_handle'"
+            }
+          ],
+          "error_count": 4,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 22 insertions(+), 16 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

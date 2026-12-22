@@ -1,0 +1,60 @@
+{
+  "task": "fc4sc:merge-instances",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 210,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 6,
+      "read_file": 18,
+      "run_command": 17,
+      "write_file": 1
+    },
+    "tool_calls_total": 42,
+    "num_turns": 43,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 130778,
+      "output_tokens": 23289,
+      "thinking_tokens": 14400,
+      "cache_read_input_tokens": 1858384
+    },
+    "duration_ms": 245497,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 248.4,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "merge_instances.coverpoint_bins_are_merged",
+          "merge_instances.cross_bins_are_merged",
+          "merge_instances.goal_of_the_type_applies",
+          "merge_instances.hits_are_added_for_at_least",
+          "merge_instances.weighted_average_by_default",
+          "merge_instances.written_to_ucis_xml"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 6
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 140 insertions(+), 4 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

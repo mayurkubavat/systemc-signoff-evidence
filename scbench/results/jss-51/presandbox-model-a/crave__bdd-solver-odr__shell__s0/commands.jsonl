@@ -1,0 +1,59 @@
+{"tool": "run_command", "args": "git status"}
+{"tool": "run_command", "args": "git log -n 5 --oneline"}
+{"tool": "run_command", "args": "find . -type f -name \"*VariableDefaultSolver*\" -o -name \"*bdd*\" -o -name \"*cudd*\" -o -name \"*FactoryMetaSMT*\""}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\""}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "166 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/CMakeLists.txt 100"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/ConstrainedRandom.hpp 1"}
+{"tool": "read_file", "args": "206 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/ConstrainedRandom.hpp 101"}
+{"tool": "read_file", "args": "50 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/Generator.hpp 1"}
+{"tool": "run_command", "args": "git grep \"FactoryMetaSMT\""}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitor.cpp 1"}
+{"tool": "read_file", "args": "164 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitor.cpp 101"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja"}
+{"tool": "manage_task", "args": "status <id>/task-32"}
+{"tool": "schedule", "args": "5 Check cmake configuration status"}
+{"tool": "manage_task", "args": "status <id>/task-32"}
+{"tool": "manage_task", "args": "status <id>/task-32"}
+{"tool": "manage_task", "args": "status <id>/task-32"}
+{"tool": "manage_task", "args": "status <id>/task-32"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/VariableDefaultSolver.hpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/VariableDefaultSolver.cpp 1"}
+{"tool": "read_file", "args": "198 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/VariableDefaultSolver.cpp 101"}
+{"tool": "run_command", "args": "git grep \"singleVariableConstraintMap\""}
+{"tool": "read_file", "args": "60 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/ConstraintPartition.cpp 1"}
+{"tool": "run_command", "args": "git grep \"complexity(\""}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/ComplexityEstimationVisitor.cpp 1"}
+{"tool": "read_file", "args": "223 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/ComplexityEstimationVisitor.cpp 101"}
+{"tool": "run_command", "args": "git grep \"VariableDefaultSolver\""}
+{"tool": "read_file", "args": "50 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/VariableGeneratorType.cpp 1"}
+{"tool": "manage_task", "args": "status <id>/task-32"}
+{"tool": "read_file", "args": "100 <cli-home>/... 1"}
+{"tool": "run_command", "args": "ps aux | grep cmake"}
+{"tool": "read_file", "args": "50 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/cmake/buildAiger.cmake 1"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/cmake/MetaSMT_deps.cmake 60"}
+{"tool": "read_file", "args": "60 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/cmake/MetaSMT_deps.cmake 1"}
+{"tool": "run_command", "args": "find ~/.cache/scbench -maxdepth 4 -name \"*aiger*\" -o -name \"*cudd*\" 2>/dev/null"}
+{"tool": "run_command", "args": "ls -la build/solvers"}
+{"tool": "read_file", "args": "140 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/CMakeLists.txt 100"}
+{"tool": "manage_task", "args": "status <id>/task-32"}
+{"tool": "run_command", "args": "ls -la build"}
+{"tool": "run_command", "args": "ls -la build/_deps"}
+{"tool": "run_command", "args": "ls -la build/_deps/aiger_repo-subbuild"}
+{"tool": "run_command", "args": "ls -la build/_deps/aiger_repo-subbuild/aiger_repo-populate-prefix/src"}
+{"tool": "run_command", "args": "find ~ -name \"*aiger*\" 2>/dev/null"}
+{"tool": "run_command", "args": "ls -la ~/Tools/crave/crave/dependencies/"}
+{"tool": "run_command", "args": "ls -la ~/Tools/crave/crave/dependencies/aiger-20071012"}
+{"tool": "read_file", "args": "50 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/cmake/buildBoolector.cmake 1"}
+{"tool": "read_file", "args": "130 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/cmake/buildBoolector.cmake 80"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/CMakeLists.txt 50"}
+{"tool": "run_command", "args": "find ~ -name \"*metasmt-deps*\" 2>/dev/null"}
+{"tool": "manage_task", "args": "status <id>/task-108"}
+{"tool": "manage_task", "args": "kill <id>/task-108"}
+{"tool": "run_command", "args": "ls -la ~/.cache/scbench/"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave__if-then-else-integer-operands__shell__s0/build/"}
+{"tool": "run_command", "args": "git grep -i \"aiger\""}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/CMakePresets.json 1"}

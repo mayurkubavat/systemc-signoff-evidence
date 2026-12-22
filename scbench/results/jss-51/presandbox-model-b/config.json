@@ -1,0 +1,29 @@
+{
+  "first_start": "2026-11-16T17:16:42-08:00",
+  "uvm_ref": true,
+  "monitor": {
+    "nudge_turn": 20,
+    "stop_turn": 40
+  },
+  "model": "model-b",
+  "max_turns": 60,
+  "timeout_s": 3600,
+  "arms": [
+    "shell",
+    "tools",
+    "tools-uvmref",
+    "tools-monitor"
+  ],
+  "seeds": 3,
+  "only": null,
+  "tasks_sha256": "b9086cc5b0deed49",
+  "runs_planned": 612,
+  "order": "seed-major",
+  "jobs": 2,
+  "guided_sha256": null,
+  "harness_commit": "2e34965",
+  "last_start": "2026-11-16T17:16:42-08:00",
+  "starts": [
+    "2026-11-16T17:16:42-08:00"
+  ]
+}

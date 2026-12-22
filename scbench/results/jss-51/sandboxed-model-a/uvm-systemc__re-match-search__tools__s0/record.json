@@ -1,0 +1,79 @@
+{
+  "task": "uvm-systemc:re-match-search",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 204,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 13,
+      "manage_task": 7,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 4,
+      "read_file": 11,
+      "run_command": 4,
+      "run_workflow": 6
+    },
+    "tool_calls_total": 46,
+    "num_turns": 54,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 190632,
+      "output_tokens": 13062,
+      "thinking_tokens": 4599,
+      "cache_read_input_tokens": 2627484
+    },
+    "duration_ms": 452759,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 455.5,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/99fixes/04re_match",
+        "seconds": 0.3,
+        "uvm_counts": null,
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__re-match-search__tools__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/00basic/99fixes/04re_match/test.log",
+        "golden_diff": [
+          "--- 04re_match/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -11,17 +11,6 @@",
+          " get 'glob' in 'top.test.env': not found",
+          " 20 ns: test.a was notified",
+          " 40 ns: test.a was notified of speed",
+          "-50 ns: test.b was notified of speed",
+          "-70 ns: uvm_top was notified of level",
+          "-resource with empty scope found in '': 1, in 'test.a': 0",
+          "-** UVM TEST PASSED **",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 80 ns: reporter [UVM/REPORT/SERVER]",
+          "---- UVM Report Summary ---",
+          "-** Report counts by severity",
+          "-UVM_INFO      :   1",
+          "-UVM_WARNING   :   0",
+          "-UVM_ERROR     :   0",
+          "-UVM_FATAL     :   0",
+          "-** Report counts by id",
+          "-[RNTST]                 1",
+          "-UVM_INFO @ 80 ns: reporter [FINISH] UVM-SystemC phasing completed; simulation finished",
+          "+Error: (E549) uncaught exception: An empty regex is not allowed in the POSIX grammar.",
+          "+In file: <removed by verify-uvm.pl>",
+          "+In process: test.exec_proc_run_test_0 @ 70 ns"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 15 insertions(+), 6 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

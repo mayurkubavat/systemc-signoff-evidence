@@ -1,0 +1,64 @@
+{
+  "task": "uvm-systemc:objection-callbacks",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 8,
+      "read_file": 14,
+      "run_command": 30,
+      "write_file": 2
+    },
+    "tool_calls_total": 54,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 238111,
+      "output_tokens": 14154,
+      "thinking_tokens": 6770,
+      "cache_read_input_tokens": 3278848
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 211.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/40phasing/30objection_callbacks",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-40phasing-30objection_callbacks",
+          "seconds": 3.1,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection.cpp",
+              "line": 54,
+              "col": 21,
+              "message": "out-of-line definition of 'm_register_cb' does not match any declaration in 'uvm::uvm_objection'"
+            }
+          ],
+          "error_count": 1,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 32 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

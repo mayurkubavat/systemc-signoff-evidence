@@ -1,0 +1,18 @@
+{"tool": "run_command", "args": "grep -r \"get_inst_coverage\" ."}
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -l"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "ls /"}
+{"tool": "run_command", "args": "ls <worktree>/fc4sc__cross-inst-coverage-counts__tools__s0"}
+{"tool": "run_command", "args": "ls -R <worktree>/fc4sc__cross-inst-coverage-counts__tools__s0"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/includes/fc4sc_cross.hpp"}
+{"tool": "read_file", "args": "323 <worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/includes/fc4sc_cross.hpp 302"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/test/fc4sc/basic_cross_options_test.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "write_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/test/fc4sc/test_coverage_overload.cpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/test/fc4sc/CMakeLists.txt"}
+{"tool": "call_mcp_tool", "args": "{'test': 'cross_coverage.overload'} scbench run_test"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/includes/fc4sc_cross.hpp"}
+{"tool": "call_mcp_tool", "args": "{'test': 'cross_coverage.overload'} scbench run_test"}
+{"tool": "call_mcp_tool", "args": "{} scbench run_regression"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools__s0/includes/fc4sc_base.hpp"}

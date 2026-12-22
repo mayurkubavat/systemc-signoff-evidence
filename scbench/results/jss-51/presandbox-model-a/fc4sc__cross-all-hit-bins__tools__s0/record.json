@@ -1,0 +1,59 @@
+{
+  "task": "fc4sc:cross-all-hit-bins",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 10,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 1,
+      "mcp__scbench__run_test": 11,
+      "read_file": 9,
+      "run_command": 6,
+      "write_file": 8
+    },
+    "tool_calls_total": 46,
+    "num_turns": 50,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 184821,
+      "output_tokens": 13629,
+      "thinking_tokens": 3759,
+      "cache_read_input_tokens": 2541624
+    },
+    "duration_ms": 100167,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 102.8,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "cross_all_hit_bins.overlapping_bins",
+          "cross_all_hit_bins.value_and_transition_bin"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 2
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 32 insertions(+), 8 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

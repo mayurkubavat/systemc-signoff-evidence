@@ -1,0 +1,67 @@
+{
+  "task": "uvm-systemc:push-driver-sequencer",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 6,
+      "mcp__scbench__build": 4,
+      "mcp__scbench__list_tests": 2,
+      "mcp__scbench__run_test": 4,
+      "read_file": 10,
+      "run_command": 25,
+      "write_file": 3
+    },
+    "tool_calls_total": 54,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 197533,
+      "output_tokens": 9372,
+      "thinking_tokens": 3254,
+      "cache_read_input_tokens": 1768485
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 134.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/03push",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-03push",
+          "seconds": 4.2,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools__s0/src/uvmsc/tlm1/uvm_imps.h",
+              "line": 112,
+              "col": 3,
+              "message": "binding reference of type 'item' to value of type 'const item' drops 'const' qualifier"
+            }
+          ],
+          "error_count": 1,
+          "warning_count": 2,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 2 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

@@ -1,0 +1,95 @@
+{
+  "task": "uvm-systemc:uvm-barrier",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "uvm-systemc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/examples/simple/factory/basic",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 8,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__uvm-barrier__null__s0/build-grade/tests/Testing/uvm-systemc/examples/simple/factory/basic/test.log",
+        "golden_diff": [
+          "--- basic/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -10,7 +10,7 @@",
+          "   Requested Type  Override Type",
+          "   --------------  -------------",
+          "   packet          mypacket",
+          "-All types registered with the factory: 23 total",
+          "+All types registered with the factory: 22 total",
+          "   Type Name",
+          "   ---------",
+          "   env"
+        ]
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/11barrier",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-11barrier",
+          "seconds": 1.4,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__uvm-barrier__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/11barrier/test.cpp",
+              "line": 38,
+              "col": 3,
+              "message": "unknown type name 'uvm_barrier'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-barrier__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/11barrier/test.cpp",
+              "line": 72,
+              "col": 27,
+              "message": "cannot initialize a parameter of type 'uvm_object *' with an rvalue of type 'test *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-barrier__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/11barrier/test.cpp",
+              "line": 74,
+              "col": 15,
+              "message": "use of undeclared identifier 'uvm_barrier_pool'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-barrier__null__s0/tests/tests/uvm-systemc/unit_tests/00basic/11barrier/test.cpp",
+              "line": 128,
+              "col": 26,
+              "message": "cannot initialize a parameter of type 'uvm_object *' with an rvalue of type 'test *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-barrier__null__s0/src/uvmsc/factory/uvm_component_registry.h",
+              "line": 148,
+              "col": 10,
+              "message": "cannot initialize return object of type 'uvm_component *' with an lvalue of type 'test *'"
+            }
+          ],
+          "error_count": 5,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

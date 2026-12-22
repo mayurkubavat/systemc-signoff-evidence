@@ -1,0 +1,53 @@
+{
+  "crave-examples": {
+    "total": 25,
+    "pass": 25,
+    "fail": 0,
+    "skip": 0,
+    "failed": []
+  },
+  "crave-tests": {
+    "total": 344,
+    "pass": 344,
+    "fail": 0,
+    "skip": 0,
+    "failed": []
+  },
+  "fc4sc-tests": {
+    "total": 133,
+    "pass": 133,
+    "fail": 0,
+    "skip": 0,
+    "failed": []
+  },
+  "systemc-examples": {
+    "total": 35,
+    "pass": 35,
+    "fail": 0,
+    "skip": 0,
+    "failed": []
+  },
+  "systemc-tests": {
+    "total": 917,
+    "pass": 917,
+    "fail": 0,
+    "skip": 0,
+    "failed": []
+  },
+  "uvm-systemc-integ-tests": {
+    "total": 122,
+    "pass": 121,
+    "fail": 1,
+    "skip": 0,
+    "failed": [
+      "crave/sequence_randomization/cxx17/Release"
+    ]
+  },
+  "uvm-systemc-tests": {
+    "total": 118,
+    "pass": 118,
+    "fail": 0,
+    "skip": 0,
+    "failed": []
+  }
+}

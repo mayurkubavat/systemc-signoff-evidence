@@ -1,0 +1,51 @@
+{
+  "task": "crave:if-then-else-integer-operands",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "crave",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 331.9,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 332.0,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "if_then_else_int_t1",
+          "if_then_else_mixed_branches",
+          "if_then_int_t1"
+        ],
+        "seconds": 0.5,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 4
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 18 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

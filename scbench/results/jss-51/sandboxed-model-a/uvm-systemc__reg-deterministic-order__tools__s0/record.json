@@ -1,0 +1,176 @@
+{
+  "task": "uvm-systemc:reg-deterministic-order",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "read_file": 4,
+      "run_command": 54
+    },
+    "tool_calls_total": 58,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 197836,
+      "output_tokens": 4667,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 2075151
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 170.7,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/30creation_order",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-02regs-30creation_order",
+          "seconds": 3.1,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 351,
+              "col": 11,
+              "message": "use of undeclared identifier 'm_vregsT'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 354,
+              "col": 11,
+              "message": "use of undeclared identifier 'm_vregsT'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 355,
+              "col": 3,
+              "message": "unknown type name 'm_vregsT'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 395,
+              "col": 33,
+              "message": "use of undeclared identifier 'uvm_reg'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 395,
+              "col": 41,
+              "message": "expected expression"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 396,
+              "col": 33,
+              "message": "use of undeclared identifier 'uvm_reg'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 396,
+              "col": 41,
+              "message": "expected expression"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 351,
+              "col": 11,
+              "message": "use of undeclared identifier 'm_vregsT'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 354,
+              "col": 11,
+              "message": "use of undeclared identifier 'm_vregsT'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 355,
+              "col": 3,
+              "message": "unknown type name 'm_vregsT'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 395,
+              "col": 33,
+              "message": "use of undeclared identifier 'uvm_reg'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 395,
+              "col": 41,
+              "message": "expected expression"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 396,
+              "col": 33,
+              "message": "use of undeclared identifier 'uvm_reg'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h",
+              "line": 396,
+              "col": 41,
+              "message": "expected expression"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 67,
+              "col": 3,
+              "message": "use of undeclared identifier 'm_regs'; did you mean 'm_vregs'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 246,
+              "col": 24,
+              "message": "use of undeclared identifier 'm_regs'; did you mean 'm_vregs'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 246,
+              "col": 46,
+              "message": "use of undeclared identifier 'm_regs'; did you mean 'm_vregs'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 297,
+              "col": 13,
+              "message": "cannot initialize object parameter of type 'const uvm::uvm_object' with an expression of type 'uvm_reg_block'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 297,
+              "col": 32,
+              "message": "cannot initialize object parameter of type 'const uvm::uvm_object' with an expression of type 'uvm::uvm_reg_block'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 309,
+              "col": 16,
+              "message": "cannot initialize object parameter of type 'const uvm::uvm_object' with an expression of type 'uvm::uvm_reg_block'"
+            }
+          ],
+          "error_count": 76,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 5 insertions(+), 6 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

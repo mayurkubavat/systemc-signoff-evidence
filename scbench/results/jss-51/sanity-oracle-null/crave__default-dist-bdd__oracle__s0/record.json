@@ -1,0 +1,56 @@
+{
+  "task": "crave:default-dist-bdd",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "crave",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 264.5,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 264.6,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "complex_constraint_by_constant",
+          "complex_constraint_spread",
+          "constrained_variable_spread",
+          "constrained_variable_spread_64_bits",
+          "constrained_variable_spread_randomize_with",
+          "constrained_variable_user_dist",
+          "constrained_variable_user_dist_randomize_with",
+          "many_items_share_samplers"
+        ],
+        "seconds": 2.0,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 8
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 8 files changed, 57 insertions(+), 7 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

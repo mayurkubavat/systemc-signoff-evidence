@@ -1,0 +1,58 @@
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\""}
+{"tool": "run_command", "args": "find src -name \"*reg_map*\""}
+{"tool": "run_command", "args": "find src -name \"uvm.h\" -o -name \"uvm_reg*\""}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake -GNinja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME .. && ninja"}
+{"tool": "manage_task", "args": "status <id>/task-10"}
+{"tool": "manage_task", "args": "status <id>/task-10"}
+{"tool": "manage_task", "args": "status <id>/task-10"}
+{"tool": "run_command", "args": "cd build && ctest"}
+{"tool": "run_command", "args": "grep -i test CMakeLists.txt"}
+{"tool": "run_command", "args": "grep -n -C 5 \"ENABLE_REGRESSION\" CMakeLists.txt"}
+{"tool": "run_command", "args": "cd build && cmake -DENABLE_REGRESSION=ON .. && ninja"}
+{"tool": "run_command", "args": "cd build && ctest"}
+{"tool": "run_command", "args": "cd build && ctest -I 1,1 -V"}
+{"tool": "run_command", "args": "cd build && ninja check"}
+{"tool": "schedule", "args": "10 Wait for ninja check to finish"}
+{"tool": "manage_task", "args": "status <id>/task-31"}
+{"tool": "manage_task", "args": "status <id>/task-31"}
+{"tool": "manage_task", "args": "kill <id>/task-33"}
+{"tool": "run_command", "args": "grep -n \"uvm_reg_bus_op\" src/uvmsc/reg/uvm_reg_map.h src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "read_file", "args": "1400 <worktree>/uvm-systemc__reg-transaction-order-policy__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp 1150"}
+{"tool": "read_file", "args": "1460 <worktree>/uvm-systemc__reg-transaction-order-policy__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp 1400"}
+{"tool": "read_file", "args": "1175 <worktree>/uvm-systemc__reg-transaction-order-policy__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp 1115"}
+{"tool": "run_command", "args": "grep -rn \"reg2bus\" src/"}
+{"tool": "run_command", "args": "grep -rn \"uvm_reg_transaction_order_policy\" src/ tests/ docs/"}
+{"tool": "run_command", "args": "head -n 40 src/uvmsc/reg/uvm_reg_adapter.h"}
+{"tool": "run_command", "args": "sed -n '41,75p' src/uvmsc/reg/uvm_reg_adapter.h"}
+{"tool": "run_command", "args": "cat src/uvmsc/reg/uvm_reg_adapter.cpp"}
+{"tool": "run_command", "args": "cat src/uvm.h"}
+{"tool": "run_command", "args": "find src -name \"uvm\""}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__reg-transaction-order-policy__shell__s0/src/uvm 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__reg-transaction-order-policy__shell__s0/src/uvmsc/reg/uvm_reg_layer.h 1"}
+{"tool": "run_command", "args": "cat src/CMakeLists.txt"}
+{"tool": "run_command", "args": "cat src/uvmsc/reg/CMakeLists.txt"}
+{"tool": "run_command", "args": "cat src/uvmsc/reg/Makefile.am"}
+{"tool": "run_command", "args": "find src -name \"Makefile.am\""}
+{"tool": "run_command", "args": "grep \"reg_\" src/uvmsc/Makefile.am"}
+{"tool": "run_command", "args": "cat src/uvmsc/Makefile.am"}
+{"tool": "run_command", "args": "cat src/uvmsc/reg/files.am"}
+{"tool": "run_command", "args": "grep -n \"~uvm_object\" src/uvmsc/base/uvm_object.h"}
+{"tool": "run_command", "args": "ls src/uvmsc/policy/"}
+{"tool": "run_command", "args": "grep -n \"policy\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "tail -n 60 src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "run_command", "args": "git log -S \"transaction_order_policy\""}
+{"tool": "search_web", "args": "\"uvm_reg_transaction_order_policy\""}
+{"tool": "search_web", "args": "\"transaction_order_policy\" \"order\" \"uvm_reg_map\" site:github.com"}
+{"tool": "search_web", "args": "\"get_transaction_order_policy\" filetype:svh OR site:github.com"}
+{"tool": "search_web", "args": "\"policy.order\" \"uvm_reg_map\" site:github.com"}
+{"tool": "search_web", "args": "\"policy.order\" site:raw.githubusercontent.com OR \"policy.order(accesses)\" OR \"policy.order(q)\""}
+{"tool": "search_web", "args": "\"policy.order\" path:uvm_reg_map.svh"}
+{"tool": "run_command", "args": "cat src/uvmsc/reg/uvm_reg_bus_op.h"}
+{"tool": "search_web", "args": "\"for( unsigned int z = 0; z < bus_width; z++ )\" OR \"rw_access.byte_en[z] = byte_en[curr_byte+z]\""}
+{"tool": "run_command", "args": "grep -rn \"byte_en\" tests/"}
+{"tool": "run_command", "args": "cat tests/tests/uvm-systemc/unit_tests/70regs/01fields/04write/sc_main.cpp"}
+{"tool": "run_command", "args": "find tests -name \"*04write*\""}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc/unit_tests/70regs/01fields/04write"}
+{"tool": "run_command", "args": "cat src/uvmsc/policy/uvm_comparer.h"}
+{"tool": "run_command", "args": "grep -rn \"uvm_reg_addr_t\" src/uvmsc/reg/"}

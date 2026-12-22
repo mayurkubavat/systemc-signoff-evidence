@@ -1,0 +1,59 @@
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "rg -n \"crv_variable|default_dist|bdd\" crave/ src/"}
+{"tool": "read_file", "args": "200 <worktree>/crave__default-dist-bdd__shell__s0/CMakePresets.json 1"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && cmake --version && ninja --version && ctest --version"}
+{"tool": "read_file", "args": "150 <worktree>/crave__default-dist-bdd__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake --preset Default"}
+{"tool": "run_command", "args": "cmake --build build/Default -j 8"}
+{"tool": "run_command", "args": "ls -la <worktree>/prefix/"}
+{"tool": "run_command", "args": "ls -la <worktree>/prefix/crave/lib /opt/homebrew/opt/ 2>&1 | head -n 40"}
+{"tool": "run_command", "args": "rg -n \"z3_ext|cudd_ext|Z3_DIR|CUDD_DIR|find_package\\(Z3|find_package\\(CUDD\" crave/metaSMT/"}
+{"tool": "run_command", "args": "rg -n \"buildZ3|buildCUDD|find_package\" crave/metaSMT/CMakeLists.txt"}
+{"tool": "read_file", "args": "135 <worktree>/crave__default-dist-bdd__shell__s0/crave/metaSMT/CMakeLists.txt 100"}
+{"tool": "read_file", "args": "60 <worktree>/crave__default-dist-bdd__shell__s0/crave/metaSMT/cmake/buildZ3.cmake 1"}
+{"tool": "run_command", "args": "rg -n \"metasmt_resolve_local_source\" crave/"}
+{"tool": "run_command", "args": "ls -la <worktree>/"}
+{"tool": "read_file", "args": "90 <worktree>/crave__default-dist-bdd__shell__s0/crave/metaSMT/cmake/MetaSMT_deps.cmake 1"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave/build/Default/crave/metaSMT/ 2>&1 || true"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave/ && head -n 60 <worktree>/commands.txt"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave/build/crave/metaSMT/"}
+{"tool": "run_command", "args": "git -C <worktree>/crave/build/crave/metaSMT/z3_ext-prefix/src/z3_ext status -s"}
+{"tool": "run_command", "args": "git -C <worktree>/crave/build/crave/metaSMT/cudd_ext-prefix/src/cudd_ext status -s"}
+{"tool": "run_command", "args": "mkdir -p build/metasmt-deps && git clone <worktree>/crave/build/crave/metaSMT/z3_ext-prefix/src/z3_ext build/metasmt-deps/z3 && git clone <worktree>/crave/build/crave/metaSMT/cudd_ext-prefix/src/cudd_ext build/metasmt-deps/cudd"}
+{"tool": "run_command", "args": "rm -rf build/Default && cmake --preset Default -DMETASMT_DEPS_DIR=<worktree>/crave__default-dist-bdd__shell__s0/build/metasmt-deps -DCRAVE_ENABLE_TESTS=ON"}
+{"tool": "run_command", "args": "cmake --build build/Default -j 16"}
+{"tool": "run_command", "args": "rg -n \"create_default_cstr|default_cstr|default_dist\" crave/src/"}
+{"tool": "read_file", "args": "100 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/Variable.hpp 45"}
+{"tool": "read_file", "args": "294 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/Variable.hpp 220"}
+{"tool": "read_file", "args": "115 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/SystemC.hpp 45"}
+{"tool": "read_file", "args": "200 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/lib/VariableDefaultSolver.cpp 1"}
+{"tool": "read_file", "args": "150 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/lib/BddSampler.hpp 1"}
+{"tool": "read_file", "args": "300 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/lib/BddSampler.cpp 1"}
+{"tool": "run_command", "args": "rg -n \"dist_references|dist_ref_to_var_map|c_var_uniform\" crave/src/"}
+{"tool": "read_file", "args": "120 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/lib/experimental/SequenceItem.cpp 1"}
+{"tool": "run_command", "args": "ls -la crave/src/crave/experimental/ crave/src/lib/experimental/"}
+{"tool": "read_file", "args": "200 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/experimental/Object.hpp 1"}
+{"tool": "read_file", "args": "200 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/lib/experimental/Object.cpp 1"}
+{"tool": "run_command", "args": "rg -n \"check_default_constraints|recursive_build\" crave/src/"}
+{"tool": "read_file", "args": "100 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/lib/experimental/Experimental.cpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/lib/experimental/ConstraintBase.cpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/ir/VariableContainer.hpp 1"}
+{"tool": "read_file", "args": "415 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/crave/ir/Context.hpp 295"}
+{"tool": "manage_task", "args": "status <id>/task-48"}
+{"tool": "run_command", "args": "ls -la crave/tests/ crave/tests/core/ crave/tests/experimental/"}
+{"tool": "read_file", "args": "300 <worktree>/crave__default-dist-bdd__shell__s0/crave/tests/core/test_BddSampler.cpp 1"}
+{"tool": "read_file", "args": "250 <worktree>/crave__default-dist-bdd__shell__s0/crave/tests/experimental/test_ExperimentalDistribution.cpp 1"}
+{"tool": "manage_task", "args": "status <id>/task-48"}
+{"tool": "run_command", "args": "rg -n \"singleVariableConstraintMap|ConstraintPartition\" crave/src/"}
+{"tool": "read_file", "args": "100 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/lib/ConstraintPartition.cpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/lib/VariableSolver.cpp 1"}
+{"tool": "manage_task", "args": "status <id>/task-48"}
+{"tool": "run_command", "args": "tail -n 20 <cli-home>/..."}
+{"tool": "run_command", "args": "rg -n \"class Variable\\b|struct Variable\\b\" crave/src/"}
+{"tool": "run_command", "args": "rg -n \"value_as_constant|random_write_refs_\" crave/src/"}
+{"tool": "run_command", "args": "rg -n \"next\\(|nextCov\\(\" crave/src/lib/"}
+{"tool": "read_file", "args": "150 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/lib/Generator.cpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/crave__default-dist-bdd__shell__s0/crave/src/lib/VariableGeneratorType.cpp 1"}
+{"tool": "run_command", "args": "rg -n \"randomize|next\\(\" crave/src/crave/experimental/ crave/src/lib/ConstrainedRandom.cpp"}
+{"tool": "manage_task", "args": "status <id>/task-48"}
+{"tool": "run_command", "args": "ps -eo pid,ppid,pcpu,etime,command | grep -E \"cmake|ninja|clang|c\\+\\+|make|cudd\" | grep -v grep | head -n 20"}

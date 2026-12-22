@@ -1,0 +1,183 @@
+{
+  "task": "fc4sc:covergroup-options-methods",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 13,
+      "mcp__scbench__build": 5,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 18,
+      "run_command": 19,
+      "write_file": 1
+    },
+    "tool_calls_total": 57,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 224643,
+      "output_tokens": 12498,
+      "thinking_tokens": 3760,
+      "cache_read_input_tokens": 3266601
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 122.1,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "cvp_get_coverage.across_instances",
+          "cvp_get_coverage.covergroup_type_coverage_agrees",
+          "cvp_get_coverage.single_instance_equals_inst_coverage",
+          "detect_overlap.silent_by_default",
+          "detect_overlap.warns_for_overlapping_bins",
+          "detect_overlap.warns_when_set_after_sampling",
+          "detect_overlap.warns_when_stopped",
+          "set_inst_name.renames_instance",
+          "set_inst_name.renames_instance_in_scope"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 2.2,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 85,
+              "col": 22,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 86,
+              "col": 22,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 92,
+              "col": 22,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 93,
+              "col": 22,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 97,
+              "col": 20,
+              "message": "no member named 'get_coverage' in 'fc4sc::cross<int, int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 98,
+              "col": 20,
+              "message": "no member named 'get_coverage' in 'fc4sc::cross<int, int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 118,
+              "col": 23,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 119,
+              "col": 23,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 124,
+              "col": 21,
+              "message": "no member named 'get_coverage' in 'fc4sc::cross<int, int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 130,
+              "col": 23,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 132,
+              "col": 23,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 134,
+              "col": 23,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 140,
+              "col": 23,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 144,
+              "col": 41,
+              "message": "no member named 'get_coverage' in 'fc4sc::cvp_base'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 145,
+              "col": 39,
+              "message": "no member named 'get_coverage' in 'fc4sc::cvp_base'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 150,
+              "col": 23,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 166,
+              "col": 27,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 166,
+              "col": 54,
+              "message": "no member named 'get_coverage' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__covergroup-options-methods__tools__s0/test/fc4sc/cvp_get_coverage_test.cpp",
+              "line": 166,
+              "col": 79,
+              "message": "no member named 'get_coverage' in 'fc4sc::cross<int, int>'"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 24 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

@@ -1,0 +1,54 @@
+{"tool": "run_command", "args": "find . -maxdepth 3 -not -path '*/.*'"}
+{"tool": "run_command", "args": "grep -r \"uvm_object\" . | grep \"class\" | head -n 20"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__global-forward-declarations__tools__s0"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "run_command", "args": "find uvm-systemc -name \"uvm_event.h\""}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "ls -R <worktree>/uvm-systemc__global-forward-declarations__tools__s0"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvm"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__global-forward-declarations__tools__s0/src"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvm"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc -name \"uvm_event.h\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "run_command", "args": "grep -l \"class uvm_object;\" src/uvmsc/*/*.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/base/uvm_object.h"}
+{"tool": "run_command", "args": "grep -r \"class uvm_object\" src/uvmsc | grep -v \"namespace uvm\" | grep -v \"class uvm_object;\" | head -n 20"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "run_command", "args": "grep -r \"class uvm_object;\" src/uvmsc"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "run_command", "args": "ls <worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_get_to_lock_dap.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_get_to_lock_dap.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_set_before_get_dap.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_set_before_get_dap.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_simple_lock_dap.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/dap/uvm_simple_lock_dap.h"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "call_mcp_tool", "args": "{} scbench run_regression"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__global-forward-declarations__tools__s0 -name \"test.cpp\" | grep \"02regs/20compare_mismatch\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/test.cpp"}
+{"tool": "read_file", "args": "<cli-home>/..."}
+{"tool": "call_mcp_tool", "args": "{'test': 'uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/cxx17/Debug'} scbench run_test"}
+{"tool": "call_mcp_tool", "args": "{'test': 'uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch'} scbench run_test"}
+{"tool": "run_command", "args": "grep -r \"class uvm_object;\" src/uvmsc | grep -v \"uvm_event.h\" | grep -v \"uvm_get_to_lock_dap.h\" | grep -v \"uvm_set_before_get_dap.h\" | grep -v \"uvm_simple_lock_dap.h\""}
+{"tool": "run_workflow", "args": "Replace global forward declarations with namespace-scoped declarations. import os\nimport re\n\nfiles = [\n    \"src/uvmsc/misc/uvm_status_container.h\",\n    \"src/uvmsc/phasing/uvm_phase.h\",\n    \"src/uvmsc/print/uvm_printer.h\",\n    \"src/uvmsc/report/uvm_report_message.h\",\n    \"src/uvmsc/cb/uvm_typeid.h\",\n    \"src/uvmsc/factory/uvm_object_wrapper.h\",\n    \"src/uvmsc/factory/uvm_factory.h\",\n    \"src/uvmsc/factory/uvm_default_factory.h\",\n    \"src/uvmsc/base/uvm_globals.h\",\n    \"src/uvmsc/base/uvm_component.h\",\n    \"src/uvmsc/policy/uvm_packer.h\"\n]\n\nfor file in files:\n    path = f\"<home>"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/misc/uvm_status_container.h"}
+{"tool": "run_workflow", "args": "Fix double-nested namespace forward declarations. import os\nimport re\n\nfiles = [\n    \"src/uvmsc/misc/uvm_status_container.h\",\n    \"src/uvmsc/phasing/uvm_phase.h\",\n    \"src/uvmsc/print/uvm_printer.h\",\n    \"src/uvmsc/report/uvm_report_message.h\",\n    \"src/uvmsc/cb/uvm_typeid.h\",\n    \"src/uvmsc/factory/uvm_object_wrapper.h\",\n    \"src/uvmsc/factory/uvm_factory.h\",\n    \"src/uvmsc/factory/uvm_default_factory.h\",\n    \"src/uvmsc/base/uvm_globals.h\",\n    \"src/uvmsc/base/uvm_component.h\",\n    \"src/uvmsc/policy/uvm_packer.h\"\n]\n\nfor file in files:\n    path = f\"<home>"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "call_mcp_tool", "args": "{} scbench run_regression"}
+{"tool": "call_mcp_tool", "args": "{'test': 'uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch'} scbench run_test"}
+{"tool": "call_mcp_tool", "args": "{'test': 'uvm-systemc/examples/simple/factory/basic'} scbench run_test"}
+{"tool": "run_command", "args": "git checkout src/"}
+{"tool": "call_mcp_tool", "args": "{'test': 'uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch'} scbench run_test"}
+{"tool": "run_workflow", "args": "Re-apply changes to global forward declarations. import os\nimport re\n\nfiles = [\n    \"src/uvmsc/base/uvm_event.h\",\n    \"src/uvmsc/dap/uvm_get_to_lock_dap.h\",\n    \"src/uvmsc/dap/uvm_set_before_get_dap.h\",\n    \"src/uvmsc/dap/uvm_simple_lock_dap.h\",\n    \"src/uvmsc/misc/uvm_status_container.h\",\n    \"src/uvmsc/phasing/uvm_phase.h\",\n    \"src/uvmsc/print/uvm_printer.h\",\n    \"src/uvmsc/report/uvm_report_message.h\",\n    \"src/uvmsc/cb/uvm_typeid.h\",\n    \"src/uvmsc/factory/uvm_object_wrapper.h\",\n    \"src/uvmsc/factory/uvm_factory.h\",\n    \"src/uvmsc/factory/uvm_defaul\u2026"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/print/uvm_printer.h"}
+{"tool": "run_workflow", "args": "Fix accidental removal of friend class uvm_object in uvm_printer.h and uvm_packer.h. import os\n\nfiles = [\n    \"src/uvmsc/print/uvm_printer.h\",\n    \"src/uvmsc/policy/uvm_packer.h\"\n]\n\nfor file in files:\n    path = f\"<worktree>/uvm-systemc__global-forward-declarations__tools__s0/{file}\"\n    with open(path, 'r') as f:\n        content = f.read()\n    \n    # Restore the friend class uvm_object;\n    new_content = content.replace('  friend \\n', '  friend class uvm_object;\\n')\n    \n    with open(path, 'w') as f:\n        f.write(new_content)\n"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__tools__s0/src/uvmsc/policy/uvm_packer.h"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "call_mcp_tool", "args": "{'test': 'uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch'} scbench run_test"}

@@ -1,0 +1,61 @@
+{
+  "task": "crave:logical-operators-on-integers",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_subagents": 2,
+      "manage_task": 1,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 8,
+      "run_command": 42,
+      "schedule": 1,
+      "send_message": 1
+    },
+    "tool_calls_total": 56,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 196751,
+      "output_tokens": 6256,
+      "thinking_tokens": 1114,
+      "cache_read_input_tokens": 1634304
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 157.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "logical_int_operands_t1",
+          "logical_not_t3"
+        ],
+        "seconds": 0.3,
+        "summary": {
+          "passed_pct": 0,
+          "failed": 2,
+          "total": 2
+        },
+        "failed": [
+          "experimental_tests/Ex_Operators_t/logical_not_t3",
+          "experimental_tests/Ex_Operators_t/logical_int_operands_t1"
+        ],
+        "log_tail": "New constraint item.var.hard_cstr#0 in set 2\nNew constraint item.var1.hard_cstr#0 in set 2\nNew constraint item.var2.hard_cstr#0 in set 2\nNew constraint item.var3.hard_cstr#0 in set 2\nNew constraint item.hard_cstr#0 in set 2\nNew constraint item.hard_cstr#1 in set 2\nMerge set 2 with set(s)\nPartition results of set(s)\n 2\n: \n  0 vector constraint(s):\n  2 constraint partition(s):\n    #1: [ item.hard_cstr#0 item.var1.hard_cstr#0 item.var.hard_cstr#0 ]\n    #2: [ item.hard_cstr#1 item.var3.hard_cstr#0 item.var2.hard_cstr#0 ]\nZ3 has been automatically selected\nCreate solver for partition [ item.hard_cstr#0 item.var1.hard_cstr#0 item.var.hard_cstr#0 ]unknown location:0: \u001b[4;31;49mfatal error: in \"Ex_Operators_t/logical_int_operands_t1\": z3::exception: operator is applied to arguments of the wrong sort\u001b[0;39;49m\n<worktree>/crave__logical-operators-on-integers__tools__s1/crave/tests/experimental/test_ExperimentalOperators.cpp:161: \u001b[1;36;49mlast checkpoint\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"experimental\"\n\u001b[0;39;49m\n\n\n0% tests passed, 2 tests failed out of 2\n\nTotal Test time (real) =   0.26 sec\n\nThe following tests FAILED:\n\t 50 - experimental_tests/Ex_Operators_t/logical_not_t3 (Failed)\n\t 53 - experimental_tests/Ex_Operators_t/logical_int_operands_t1 (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

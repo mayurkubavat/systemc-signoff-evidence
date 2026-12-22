@@ -1,0 +1,57 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "find src/include -name \"*vector*\"\nfind src/include -name \"*random*\""}
+{"tool": "run_command", "args": "find . -name \"*.cpp\" | xargs grep -l \"crv_vector\""}
+{"tool": "run_command", "args": "grep -r \"crv_vector\" src/include/"}
+{"tool": "manage_task", "args": "status <id>/task-8"}
+{"tool": "run_command", "args": "grep -r \"crv_vector\" src/include/ || grep -r \"crv_vector\" ."}
+{"tool": "run_command", "args": "ls -F $PWD/crave/src/crave/experimental/Vector.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__tools__s0/crave/src/crave/experimental/Vector.hpp"}
+{"tool": "run_command", "args": "grep -r \"__rand_vec\" <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__tools__s0/crave/src/crave/frontend/RandomBase.hpp"}
+{"tool": "run_command", "args": "<worktree>/crave__vector-randomization__tools__s0/crave/tests/experimental/test_ExperimentalVector_Constraint.cpp --help"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "call_mcp_tool", "args": "{'test': 'bool_rand_vec'} scbench run_test"}
+{"tool": "run_command", "args": "grep -l \"crv_vector\" crave/tests/experimental/test_ExperimentalVector_Constraint.cpp"}
+{"tool": "run_command", "args": "grep \"crv_vector\" crave/tests/experimental/test_ExperimentalVector_Constraint.cpp | head -n 5"}
+{"tool": "run_command", "args": "find . -name \"test_ExperimentalVector_Constraint\""}
+{"tool": "run_command", "args": "find . -name \"*ExperimentalVector*\""}
+{"tool": "run_command", "args": "grep -r \"test_ExperimentalVector_Constraint\" ."}
+{"tool": "run_command", "args": "ls build-scbench/crave/tests/experimental_tests"}
+{"tool": "run_command", "args": "./build-scbench/crave/tests/experimental_tests"}
+{"tool": "manage_task", "args": "status <id>/task-47"}
+{"tool": "manage_task", "args": "kill <id>/task-47"}
+{"tool": "run_command", "args": "grep -nC 5 \"crv_vector\" <worktree>/crave__vector-randomization__tools__s0/crave/tests/experimental/test_ExperimentalVector_Constraint.cpp | head -n 20"}
+{"tool": "run_command", "args": "grep -A 15 \"crv_vector<unsigned int> v;\" <worktree>/crave__vector-randomization__tools__s0/crave/tests/experimental/test_ExperimentalVector_Constraint.cpp"}
+{"tool": "run_command", "args": "grep -nC 5 \"Item1\" <worktree>/crave__vector-randomization__tools__s0/crave/tests/experimental/test_ExperimentalVector_Constraint.cpp"}
+{"tool": "run_command", "args": "grep \"default_rand_vec_size\" <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/frontend/RandomBase.hpp"}
+{"tool": "run_command", "args": "grep -r \"default_rand_vec_size\" <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/"}
+{"tool": "run_command", "args": "find <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/ -name \"*.cpp\" | xargs grep \"default_rand_vec_size\""}
+{"tool": "manage_task", "args": "status <id>/task-64"}
+{"tool": "run_command", "args": "grep -r \"default_rand_vec_size\" <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/ | grep \".cpp\""}
+{"tool": "manage_task", "args": "status <id>/task-69"}
+{"tool": "run_command", "args": "grep -lR \"default_rand_vec_size\" <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/ | xargs grep -l \".cpp\""}
+{"tool": "manage_task", "args": "status <id>/task-74"}
+{"tool": "run_command", "args": "grep -lR \"default_rand_vec_size\" <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/ | grep \".cpp\""}
+{"tool": "manage_task", "args": "status <id>/task-79"}
+{"tool": "run_command", "args": "find <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/ -name \"*.cpp\" | xargs grep \"rand_vec\""}
+{"tool": "manage_task", "args": "status <id>/task-84"}
+{"tool": "run_command", "args": "ls -R <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/ | grep \".cpp\""}
+{"tool": "manage_task", "args": "status <id>/task-89"}
+{"tool": "run_command", "args": "find <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/ -name \"*.cpp\""}
+{"tool": "run_command", "args": "find <worktree>/crave__vector-randomization__tools__s0/ -name \"*.cpp\" | grep -v \"tests\" | grep -v \"examples\""}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__tools__s0/crave/src/lib/VectorGenerator.cpp"}
+{"tool": "run_command", "args": "grep -r \"default_rand_vec_size\" ."}
+{"tool": "run_command", "args": "grep -lR \"default_rand_vec_size\" crave/src/crave/ | grep \".cpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__tools__s0/crave/src/lib/ConstrainedRandom.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__tools__s0/crave/src/crave/backend/VectorGenerator.hpp"}
+{"tool": "run_command", "args": "grep -r \"rand_obj::next\" <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/"}
+{"tool": "manage_task", "args": "status <id>/task-110"}
+{"tool": "run_command", "args": "grep -lR \"rand_obj::next\" <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/"}
+{"tool": "manage_task", "args": "status <id>/task-115"}
+{"tool": "run_command", "args": "grep -lR \"next()\" <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/ | grep \".cpp\""}
+{"tool": "manage_task", "args": "status <id>/task-120"}
+{"tool": "run_command", "args": "grep -R \"bool rand_obj::next\" <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/"}
+{"tool": "manage_task", "args": "status <id>/task-125"}
+{"tool": "run_command", "args": "grep -R \"next\" <worktree>/crave__vector-randomization__tools__s0/crave/src/lib/ConstrainedRandom.cpp"}
+{"tool": "run_command", "args": "grep -r \"class Generator\" <worktree>/crave__vector-randomization__tools__s0/crave/src/crave/"}
+{"tool": "manage_task", "args": "status <id>/task-132"}

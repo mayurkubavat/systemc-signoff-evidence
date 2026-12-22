@@ -1,0 +1,173 @@
+{
+  "task": "uvm-systemc:reg-field-full-width",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 186,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_subagents": 1,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 4,
+      "run_command": 45,
+      "send_message": 1
+    },
+    "tool_calls_total": 52,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 205055,
+      "output_tokens": 7310,
+      "thinking_tokens": 1490,
+      "cache_read_input_tokens": 1728007
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 167.2,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/01fields/20full_width",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-01fields-20full_width",
+          "seconds": 4.0,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 282,
+              "col": 29,
+              "message": "use of undeclared identifier 'str'; did you mean 'st'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 282,
+              "col": 32,
+              "message": "member reference base type 'uvm_status_e' is not a structure or union"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 287,
+              "col": 3,
+              "message": "a type specifier is required for all declarations"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 289,
+              "col": 31,
+              "message": "use of undeclared identifier 'map'; did you mean 'std::map'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 289,
+              "col": 13,
+              "message": "unknown type name 'idx'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 289,
+              "col": 18,
+              "message": "unknown type name 'value'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 289,
+              "col": 25,
+              "message": "unknown type name 'path'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 289,
+              "col": 31,
+              "message": "unknown type name 'map'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 289,
+              "col": 3,
+              "message": "a type specifier is required for all declarations"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 291,
+              "col": 3,
+              "message": "expected unqualified-id"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 299,
+              "col": 3,
+              "message": "a type specifier is required for all declarations"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 299,
+              "col": 12,
+              "message": "use of undeclared identifier 'mem'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 300,
+              "col": 3,
+              "message": "a type specifier is required for all declarations"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 300,
+              "col": 13,
+              "message": "use of undeclared identifier 'get_lsb_pos_in_register'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 301,
+              "col": 3,
+              "message": "a type specifier is required for all declarations"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 301,
+              "col": 13,
+              "message": "use of undeclared identifier 'm_parent'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 301,
+              "col": 44,
+              "message": "use of undeclared identifier 'idx'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 304,
+              "col": 3,
+              "message": "a type specifier is required for all declarations"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-field-full-width__tools__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 305,
+              "col": 3,
+              "message": "expected unqualified-id"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 37 insertions(+), 19 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

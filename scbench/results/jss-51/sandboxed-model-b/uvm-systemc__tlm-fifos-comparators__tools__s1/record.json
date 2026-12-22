@@ -1,0 +1,425 @@
+{
+  "task": "uvm-systemc:tlm-fifos-comparators",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "define_subagent": 1,
+      "edit_file": 5,
+      "mcp__scbench__build": 1,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 3,
+      "read_file": 10,
+      "run_command": 28,
+      "send_message": 1,
+      "write_file": 4
+    },
+    "tool_calls_total": 54,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 196637,
+      "output_tokens": 13247,
+      "thinking_tokens": 4051,
+      "cache_read_input_tokens": 1480704
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 150.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-20fifos-01tlm_fifo",
+          "seconds": 3.4,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 56,
+              "col": 32,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 56,
+              "col": 32,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 61,
+              "col": 31,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 61,
+              "col": 31,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 58,
+              "col": 11,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 58,
+              "col": 11,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 59,
+              "col": 38,
+              "message": "no member named 'get_parent' in 'uvm::uvm_in_order_comparator::before_imp_t'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 63,
+              "col": 11,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 63,
+              "col": 11,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 64,
+              "col": 38,
+              "message": "no member named 'get_parent' in 'uvm::uvm_in_order_comparator::after_imp_t'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+              "line": 134,
+              "col": 32,
+              "message": "no member named 'blocking_put_export' in 'uvm::uvm_tlm_fifo<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+              "line": 135,
+              "col": 32,
+              "message": "no member named 'get_peek_export' in 'uvm::uvm_tlm_fifo<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+              "line": 145,
+              "col": 11,
+              "message": "no member named 'is_unbounded' in 'uvm::uvm_tlm_fifo<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+              "line": 150,
+              "col": 37,
+              "message": "'is_empty' is a private member of 'tlm::tlm_fifo<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+              "line": 150,
+              "col": 69,
+              "message": "'is_full' is a private member of 'tlm::tlm_fifo<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+              "line": 161,
+              "col": 43,
+              "message": "no member named 'can_get' in 'uvm::uvm_tlm_fifo<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+              "line": 171,
+              "col": 43,
+              "message": "no member named 'can_put' in 'uvm::uvm_tlm_fifo<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+              "line": 173,
+              "col": 16,
+              "message": "no member named 'try_peek' in 'uvm::uvm_tlm_fifo<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+              "line": 178,
+              "col": 21,
+              "message": "cannot initialize a parameter of type 'tlm_tag<int> *' with an lvalue of type 'int'"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 2,
+          "linker_errors": []
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-20fifos-02analysis_fifo",
+          "seconds": 0.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 56,
+              "col": 32,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 56,
+              "col": 32,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 61,
+              "col": 31,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 61,
+              "col": 31,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 58,
+              "col": 11,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 58,
+              "col": 11,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 59,
+              "col": 38,
+              "message": "no member named 'get_parent' in 'uvm::uvm_in_order_comparator::before_imp_t'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 63,
+              "col": 11,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 63,
+              "col": 11,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 64,
+              "col": 38,
+              "message": "no member named 'get_parent' in 'uvm::uvm_in_order_comparator::after_imp_t'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo/test.cpp",
+              "line": 73,
+              "col": 48,
+              "message": "no member named 'is_unbounded' in 'uvm::uvm_tlm_analysis_fifo<std::string>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo/test.cpp",
+              "line": 74,
+              "col": 39,
+              "message": "'is_full' is a private member of 'tlm::tlm_fifo<std::string>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo/test.cpp",
+              "line": 76,
+              "col": 18,
+              "message": "'is_empty' is a private member of 'tlm::tlm_fifo<std::string>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo/test.cpp",
+              "line": 109,
+              "col": 18,
+              "message": "'is_empty' is a private member of 'tlm::tlm_fifo<std::string>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 42,
+              "col": 27,
+              "message": "no viable conversion from 'std::string' to 'tlm_tag<std::string> *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 34,
+              "col": 27,
+              "message": "no member named 'try_put' in 'tlm::tlm_fifo<std::string>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 47,
+              "col": 27,
+              "message": "no member named 'try_get' in 'tlm::tlm_fifo<std::string>'"
+            }
+          ],
+          "error_count": 17,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-20fifos-03in_order_comparator",
+          "seconds": 0.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 56,
+              "col": 32,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 56,
+              "col": 32,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 61,
+              "col": 31,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 61,
+              "col": 31,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 58,
+              "col": 11,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 58,
+              "col": 11,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 59,
+              "col": 38,
+              "message": "no member named 'get_parent' in 'uvm::uvm_in_order_comparator::before_imp_t'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 63,
+              "col": 11,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 63,
+              "col": 11,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 64,
+              "col": 38,
+              "message": "no member named 'get_parent' in 'uvm::uvm_in_order_comparator::after_imp_t'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp",
+              "line": 92,
+              "col": 3,
+              "message": "no template named 'uvm_in_order_built_in_comparator'; did you mean 'uvm_in_order_comparator'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp",
+              "line": 92,
+              "col": 3,
+              "message": "too few template arguments for class template 'uvm_in_order_comparator'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp",
+              "line": 93,
+              "col": 3,
+              "message": "no template named 'uvm_in_order_class_comparator'; did you mean 'uvm_in_order_comparator'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp",
+              "line": 93,
+              "col": 3,
+              "message": "too few template arguments for class template 'uvm_in_order_comparator'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp",
+              "line": 95,
+              "col": 17,
+              "message": "too few template arguments for class template 'uvm_built_in_pair'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp",
+              "line": 125,
+              "col": 27,
+              "message": "cannot initialize a parameter of type 'uvm_object *' with an rvalue of type 'test *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp",
+              "line": 162,
+              "col": 26,
+              "message": "cannot initialize a parameter of type 'uvm_object *' with an rvalue of type 'test *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp",
+              "line": 167,
+              "col": 5,
+              "message": "too few template arguments for class template 'uvm_class_pair'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s1/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp",
+              "line": 168,
+              "col": 5,
+              "message": "too few template arguments for class template 'uvm_class_pair'"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 47 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

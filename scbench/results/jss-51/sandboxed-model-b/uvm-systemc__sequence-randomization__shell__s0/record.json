@@ -1,0 +1,83 @@
+{
+  "task": "uvm-systemc:sequence-randomization",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 8,
+      "manage_task": 2,
+      "read_file": 12,
+      "run_command": 30,
+      "schedule": 2
+    },
+    "tool_calls_total": 54,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 248840,
+      "output_tokens": 10387,
+      "thinking_tokens": 2684,
+      "cache_read_input_tokens": 2732032
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 203.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/05randomize",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-05randomize",
+          "seconds": 1.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "'m_uvm_randomize' marked 'override' but does not override any member functions"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'randomize' in 'uvm::uvm_recorder'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/report/uvm_report_handler.h",
+              "line": 73,
+              "col": 3,
+              "message": "'m_uvm_randomize' marked 'override' but does not override any member functions"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/report/uvm_report_handler.h",
+              "line": 73,
+              "col": 3,
+              "message": "no member named 'randomize' in 'uvm::uvm_report_handler'"
+            }
+          ],
+          "error_count": 4,
+          "warning_count": 4,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 7 files changed, 51 insertions(+), 10 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

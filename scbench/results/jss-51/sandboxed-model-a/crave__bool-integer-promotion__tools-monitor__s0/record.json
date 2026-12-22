@@ -1,0 +1,199 @@
+{
+  "task": "crave:bool-integer-promotion",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 8,
+      "mcp__scbench__build": 4,
+      "mcp__scbench__list_tests": 2,
+      "mcp__scbench__run_test": 3,
+      "read_file": 17,
+      "run_command": 5,
+      "run_workflow": 12,
+      "write_file": 1
+    },
+    "tool_calls_total": 52,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 236287,
+      "output_tokens": 13881,
+      "thinking_tokens": 5262,
+      "cache_read_input_tokens": 2904523
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 6,
+      "nudged_at": null,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 6,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 401.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "bool_integer_operands",
+          "bool_integer_promotion_width",
+          "if_then_else_mixed_t1"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 54.5,
+          "errors": [
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 84,
+              "col": 35,
+              "message": "expected class name"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 86,
+              "col": 31,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 87,
+              "col": 39,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 88,
+              "col": 47,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 89,
+              "col": 44,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 90,
+              "col": 49,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 91,
+              "col": 46,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 92,
+              "col": 51,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 93,
+              "col": 45,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 94,
+              "col": 47,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 95,
+              "col": 39,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 96,
+              "col": 43,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 97,
+              "col": 35,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 98,
+              "col": 35,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 99,
+              "col": 49,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 100,
+              "col": 35,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 101,
+              "col": 49,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 102,
+              "col": 35,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 103,
+              "col": 33,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__tools-monitor__s0/crave/src/lib/../crave/ir/visitor/../visitor/NodeVisitor.hpp",
+              "line": 84,
+              "col": 35,
+              "message": "expected class name"
+            }
+          ],
+          "error_count": 342,
+          "warning_count": 25,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 79 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "fail"
+}

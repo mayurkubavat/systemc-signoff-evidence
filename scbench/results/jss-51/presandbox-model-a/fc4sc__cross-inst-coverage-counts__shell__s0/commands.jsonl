@@ -1,0 +1,55 @@
+{"tool": "run_command", "args": "git status"}
+{"tool": "run_command", "args": "git ls-files"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && cmake --version && ninja --version"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/examples/fir/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "50 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fetch-googletest.sh 1"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DFC4SC_BUILD_TESTS=ON -DFC4SC_BUILD_EXAMPLES=ON -DCMAKE_PREFIX_PATH=\"$SYSTEMC_HOME\""}
+{"tool": "run_command", "args": "ninja -C build"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "grep -rn \"get_inst_coverage\" includes/"}
+{"tool": "read_file", "args": "340 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/includes/fc4sc_cross.hpp 265"}
+{"tool": "read_file", "args": "625 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/includes/fc4sc_coverpoint.hpp 570"}
+{"tool": "read_file", "args": "290 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/includes/fc4sc_covergroup.hpp 215"}
+{"tool": "run_command", "args": "grep -rn \"cvps\" includes/"}
+{"tool": "run_command", "args": "grep -rn \"get_inst_coverage\" test/"}
+{"tool": "read_file", "args": "110 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/basic_cross_options_test.cpp 60"}
+{"tool": "read_file", "args": "265 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/includes/fc4sc_cross.hpp 225"}
+{"tool": "run_command", "args": "grep -rn \"size(\" includes/fc4sc_cross.hpp"}
+{"tool": "read_file", "args": "425 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/includes/fc4sc_cross.hpp 400"}
+{"tool": "read_file", "args": "440 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/includes/fc4sc_master.hpp 370"}
+{"tool": "read_file", "args": "455 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/includes/fc4sc_master.hpp 435"}
+{"tool": "run_command", "args": "grep -rn \"get_inst_coverage\" includes/xml_printer.hpp"}
+{"tool": "read_file", "args": "145 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/cvg_get_inst_coverage_edge_cases.cpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/cvp_get_inst_coverage_edge_cases.cpp 1"}
+{"tool": "read_file", "args": "60 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/basic_cross_options_test.cpp 1"}
+{"tool": "run_command", "args": "grep -n \"class cross\" includes/fc4sc_cross.hpp"}
+{"tool": "run_command", "args": "grep -n \"class cross_base\" includes/fc4sc_base.hpp"}
+{"tool": "read_file", "args": "585 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/includes/fc4sc_base.hpp 555"}
+{"tool": "read_file", "args": "390 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/includes/fc4sc_base.hpp 360"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/basic_cross_bins_filtering.cpp 1"}
+{"tool": "read_file", "args": "149 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/basic_cross_bins_filtering.cpp 100"}
+{"tool": "run_command", "args": "grep -rn \"get_inst_coverage\" includes/ test/ examples/"}
+{"tool": "run_command", "args": "grep -rn \"cross\" test/fc4sc/dynamic_bin_test.cpp"}
+{"tool": "read_file", "args": "165 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/dynamic_bin_test.cpp 124"}
+{"tool": "read_file", "args": "160 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/basic_cross_options_test.cpp 100"}
+{"tool": "run_command", "args": "grep -rn \"total_coverpoints\" includes/"}
+{"tool": "run_command", "args": "grep -rn \"get_inst_coverage(\" test/"}
+{"tool": "run_command", "args": "grep -rn \"get_coverage\" includes/"}
+{"tool": "run_command", "args": "grep -n \"class cross\" includes/fc4sc_cross.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/includes/fc4sc_cross.hpp"}
+{"tool": "run_command", "args": "ninja -C build && ctest --test-dir build --output-on-failure"}
+{"tool": "read_file", "args": "155 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/basic_cross_options_test.cpp 100"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/basic_cross_options_test.cpp"}
+{"tool": "run_command", "args": "ninja -C build && ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "git diff"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/basic_cross_options_test.cpp"}
+{"tool": "run_command", "args": "ninja -C build && ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "grep -rn \"coverpoint<\" test/"}
+{"tool": "read_file", "args": "290 <worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/dynamic_bin_test.cpp 265"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__shell__s0/test/fc4sc/basic_cross_options_test.cpp"}
+{"tool": "run_command", "args": "ninja -C build && ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "git status"}
+{"tool": "run_command", "args": "git diff"}
+{"tool": "run_command", "args": "git status -uall"}

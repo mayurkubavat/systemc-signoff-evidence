@@ -1,0 +1,111 @@
+{
+  "task": "uvm-systemc:random-seed",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 175,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 16,
+      "mcp__scbench__build": 3,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 13,
+      "run_command": 9
+    },
+    "tool_calls_total": 43,
+    "num_turns": 46,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 175776,
+      "output_tokens": 10529,
+      "thinking_tokens": 4609,
+      "cache_read_input_tokens": 1991177
+    },
+    "duration_ms": 93165,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 95.9,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/examples_uvmsc/sequence/arbitration",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 18,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__tools__s0/build-grade/tests/Testing/uvm-systemc/examples_uvmsc/sequence/arbitration/sc_main.log"
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/01random_seed",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__tools__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/00basic/01random_seed/test.log",
+        "golden_diff": [
+          "--- 01random_seed/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,6 +1,8 @@",
+          " SystemC Simulation",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test test...",
+          "-** UVM TEST PASSED **",
+          "+FAILED: a2 != a1",
+          "+FAILED: uvm_create_random_seed(\"type_a\") != g1",
+          "+** UVM TEST FAILED **",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [UVM/REPORT/SERVER]",
+          " --- UVM Report Summary ---",
+          " ** Report counts by severity"
+        ]
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__tools__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/20sequences/01random_arbitration/test.log"
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/20sequences/02weighted_arbitration",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__tools__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/20sequences/02weighted_arbitration/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 64 insertions(+), 4 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

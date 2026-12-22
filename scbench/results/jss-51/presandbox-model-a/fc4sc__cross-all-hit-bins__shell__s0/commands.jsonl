@@ -1,0 +1,59 @@
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\""}
+{"tool": "run_command", "args": "ls -la includes test"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/test/fc4sc/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DFC4SC_BUILD_TESTS=ON"}
+{"tool": "run_command", "args": "ninja -C build && ctest --test-dir build"}
+{"tool": "read_file", "args": "200 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_cross.hpp 1"}
+{"tool": "read_file", "args": "446 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_cross.hpp 201"}
+{"tool": "run_command", "args": "grep -rn \"last_bin_index_hit\" includes/ test/"}
+{"tool": "run_command", "args": "grep -rn \"last_sample_success\" includes/ test/"}
+{"tool": "read_file", "args": "500 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_coverpoint.hpp 395"}
+{"tool": "read_file", "args": "680 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_coverpoint.hpp 650"}
+{"tool": "run_command", "args": "grep -rn \"last_\" includes/ test/"}
+{"tool": "read_file", "args": "470 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_base.hpp 440"}
+{"tool": "run_command", "args": "grep -n -A 50 \"TEST(transition_bin, cross)\" test/fc4sc/transition_bin_test.cpp"}
+{"tool": "run_command", "args": "grep -n -C 20 \"class transition_cvg\" test/fc4sc/transition_bin_test.cpp"}
+{"tool": "read_file", "args": "140 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/test/fc4sc/transition_bin_test.cpp 80"}
+{"tool": "run_command", "args": "grep -rn \"sample()\" includes/"}
+{"tool": "read_file", "args": "210 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_covergroup.hpp 170"}
+{"tool": "run_command", "args": "grep -rn \"cvps\\.push_back\" includes/"}
+{"tool": "read_file", "args": "700 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_base.hpp 675"}
+{"tool": "run_command", "args": "grep -rn \"\\.sample(\" test/fc4sc/"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/test/fc4sc/basic_cross_options_test.cpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/test/fc4sc/basic_cross_bins_filtering.cpp 1"}
+{"tool": "read_file", "args": "149 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/test/fc4sc/basic_cross_bins_filtering.cpp 100"}
+{"tool": "run_command", "args": "grep -rn \"get_cross_bins\" includes/ test/"}
+{"tool": "read_file", "args": "430 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/xml_printer.hpp 380"}
+{"tool": "read_file", "args": "450 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_master.hpp 425"}
+{"tool": "run_command", "args": "grep -rn \"regular_interval_map\" includes/"}
+{"tool": "read_file", "args": "320 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_bin.hpp 290"}
+{"tool": "run_command", "args": "grep -rn -C 10 \"insert_intervals\" includes/"}
+{"tool": "run_command", "args": "grep -rn -C 15 \"transition_bin\" includes/"}
+{"tool": "run_command", "args": "grep -rn -A 25 \"transition_bin::add_to_cvp\" includes/"}
+{"tool": "run_command", "args": "grep -rn -A 25 \"add_to_cvp\" includes/fc4sc_bin.hpp"}
+{"tool": "run_command", "args": "grep -rn -A 25 \"add_single_to_cvp\" includes/fc4sc_bin.hpp"}
+{"tool": "run_command", "args": "grep -rn \"stop_sample_on_first_bin_hit\" includes/ test/"}
+{"tool": "run_command", "args": "grep -rn \"check(\" includes/ test/"}
+{"tool": "run_command", "args": "grep -rn \"get_bin_index\" includes/ test/"}
+{"tool": "run_command", "args": "grep -rn \"get_bin_index\" includes/fc4sc_coverpoint.hpp"}
+{"tool": "run_command", "args": "grep -rn \"get_misses\" test/"}
+{"tool": "read_file", "args": "340 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_coverpoint.hpp 200"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/test/fc4sc/bin_range_overlap.cpp 1"}
+{"tool": "run_command", "args": "grep -n \"void sample\" includes/fc4sc_coverpoint.hpp"}
+{"tool": "read_file", "args": "675 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_coverpoint.hpp 630"}
+{"tool": "run_command", "args": "grep -rn -A 20 \"create_instance\" includes/fc4sc_coverpoint.hpp"}
+{"tool": "read_file", "args": "595 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_coverpoint.hpp 565"}
+{"tool": "read_file", "args": "290 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_bin.hpp 270"}
+{"tool": "run_command", "args": "grep -rn -A 20 \"bool sample\" includes/fc4sc_bin.hpp"}
+{"tool": "run_command", "args": "grep -n \"sample(\" includes/fc4sc_bin.hpp"}
+{"tool": "read_file", "args": "370 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_bin.hpp 345"}
+{"tool": "run_command", "args": "grep -rn \"binsof\" includes/ test/"}
+{"tool": "run_command", "args": "grep -n -A 30 \"TEST(transition_bin, hit_once_per_sample)\" test/fc4sc/transition_bin_test.cpp"}
+{"tool": "run_command", "args": "grep -rn \"merge\" includes/"}
+{"tool": "read_file", "args": "475 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_base.hpp 440"}
+{"tool": "read_file", "args": "50 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_base.hpp 25"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_base.hpp"}
+{"tool": "read_file", "args": "425 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_coverpoint.hpp 408"}
+{"tool": "read_file", "args": "488 <worktree>/fc4sc__cross-all-hit-bins__shell__s0/includes/fc4sc_coverpoint.hpp 426"}

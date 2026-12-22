@@ -1,0 +1,39 @@
+{"tool": "run_command", "args": "grep -rn \"uvm_set_config_int\" ."}
+{"tool": "run_command", "args": "rg \"uvm_set_config_int\" ."}
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls -F src/"}
+{"tool": "run_command", "args": "grep -rn \"uvm_set_config_int\" src/"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/src/uvmsc/base/uvm_cmdline_processor.h"}
+{"tool": "read_file", "args": "800 <worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp 762"}
+{"tool": "read_file", "args": "835 <worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp 770"}
+{"tool": "read_file", "args": "850 <worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp 773"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp"}
+{"tool": "run_command", "args": "ls -F tests/"}
+{"tool": "run_command", "args": "ls -F tests/tests/"}
+{"tool": "run_command", "args": "ls -F tests/tests/uvm-systemc/"}
+{"tool": "run_command", "args": "find tests/tests/uvm-systemc/unit_tests -name \"*cmdline*\""}
+{"tool": "run_command", "args": "ls -F tests/tests/uvm-systemc/unit_tests/05cmdline/"}
+{"tool": "run_command", "args": "ls -F tests/tests/uvm-systemc/unit_tests/05cmdline/03settings/"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/tests/tests/uvm-systemc/unit_tests/05cmdline/03settings/test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/tests/tests/uvm-systemc/unit_tests/05cmdline/03settings/test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/tests/tests/uvm-systemc/unit_tests/05cmdline/03settings/test.cpp"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. && ninja"}
+{"tool": "run_command", "args": "cd build && ls -F"}
+{"tool": "run_command", "args": "cd build && make -j10"}
+{"tool": "manage_task", "args": "status <id>/task-70"}
+{"tool": "schedule", "args": "20 Check build task status"}
+{"tool": "run_command", "args": "cd build && ctest -V -R 05cmdline/03settings"}
+{"tool": "run_command", "args": "cd build && ctest -N"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-config-bitstream__shell__s1/CMakeLists.txt"}
+{"tool": "run_command", "args": "cd build && cmake -DENABLE_REGRESSION=ON .. && make -j10"}
+{"tool": "run_command", "args": "cd build && ls -F tests/"}
+{"tool": "run_command", "args": "find build/tests -name \"05cmdline*\""}
+{"tool": "run_command", "args": "cd build && make unit_tests-05cmdline-03settings"}
+{"tool": "run_command", "args": "./build/tests/unit_tests-05cmdline-03settings"}

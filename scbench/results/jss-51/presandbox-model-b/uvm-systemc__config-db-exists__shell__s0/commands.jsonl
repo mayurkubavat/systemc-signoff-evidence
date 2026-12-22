@@ -1,0 +1,40 @@
+{"tool": "run_command", "args": "rg -n \"uvm_config_db\" src/ tests/"}
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "ls -la src/uvmsc/conf/"}
+{"tool": "run_command", "args": "rg -n \"exists\" src/uvmsc/conf/ tests/"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/"}
+{"tool": "read_file", "args": "500 <worktree>/uvm-systemc__config-db-exists__shell__s0/src/uvmsc/conf/uvm_config_db.h 1"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && which cmake ninja ctest"}
+{"tool": "read_file", "args": "150 <worktree>/uvm-systemc__config-db-exists__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "rg -n \"ENABLE_TESTS|BUILD_TESTING|ctest|enable_testing|add_subdirectory.*test\" CMakeLists.txt tests/"}
+{"tool": "read_file", "args": "559 <worktree>/uvm-systemc__config-db-exists__shell__s0/CMakeLists.txt 515"}
+{"tool": "run_command", "args": "cmake -S . -B build -G Ninja -DENABLE_REGRESSION=ON"}
+{"tool": "run_command", "args": "rg -n \"get_by_name\" src/uvmsc/conf/"}
+{"tool": "read_file", "args": "310 <worktree>/uvm-systemc__config-db-exists__shell__s0/src/uvmsc/conf/uvm_resource_db.h 230"}
+{"tool": "read_file", "args": "445 <worktree>/uvm-systemc__config-db-exists__shell__s0/src/uvmsc/conf/uvm_resource_pool.cpp 410"}
+{"tool": "run_command", "args": "rg -n \"lookup_regex_names\" src/uvmsc/conf/uvm_resource_pool.cpp"}
+{"tool": "run_command", "args": "cmake --build build -j 8"}
+{"tool": "run_command", "args": "ctest --test-dir build -N | head -n 40"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure -j 8"}
+{"tool": "run_command", "args": "rg -n \"add_custom_target|EXCLUDE_FROM_ALL\" tests/CMakeLists.txt"}
+{"tool": "read_file", "args": "80 <worktree>/uvm-systemc__config-db-exists__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake --build build --target all-tests -j 8"}
+{"tool": "read_file", "args": "186 <worktree>/uvm-systemc__config-db-exists__shell__s0/tests/CMakeLists.txt 81"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/00basic/99fixes/01global_comparer/ tests/tests/uvm-systemc/unit_tests/00basic/99fixes/01global_comparer/golden/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__config-db-exists__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/01global_comparer/test.cpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__config-db-exists__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/01global_comparer/golden/test.log 1"}
+{"tool": "manage_task", "args": "status <id>/task-34"}
+{"tool": "run_command", "args": "rg -n \"lookup_name\\(\" src/uvmsc/conf/uvm_resource_pool.cpp"}
+{"tool": "read_file", "args": "535 <worktree>/uvm-systemc__config-db-exists__shell__s0/src/uvmsc/conf/uvm_resource_pool.cpp 508"}
+{"tool": "manage_task", "args": "status <id>/task-34"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__config-db-exists__shell__s0/src/uvmsc/conf/uvm_config_db.h"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/00basic/ tests/tests/uvm-systemc/unit_tests/00basic/99fixes/"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__config-db-exists__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/00hello/test.cpp 1"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__config-db-exists__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/00hello/golden/test.log 1"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__config-db-exists__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02config_db_exists/test.cpp"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__config-db-exists__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02config_db_exists/golden/test.log"}
+{"tool": "run_command", "args": "cmake -S . -B build -G Ninja -DENABLE_REGRESSION=ON && cmake --build build --target all-tests -j 8"}
+{"tool": "run_command", "args": "ctest --test-dir build -R 02config_db_exists --output-on-failure"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure -j 8"}
+{"tool": "run_command", "args": "git status && git diff src/"}
+{"tool": "manage_task", "args": "status <id>/task-67"}

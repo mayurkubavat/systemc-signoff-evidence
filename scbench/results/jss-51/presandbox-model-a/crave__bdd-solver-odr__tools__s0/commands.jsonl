@@ -1,0 +1,44 @@
+{"tool": "run_command", "args": "find . -maxdepth 4 -not -path '*/.*'"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/ConstrainedRandom.hpp"}
+{"tool": "run_command", "args": "grep -r \"FactoryMetaSMT\" <worktree>/crave__bdd-solver-odr__tools__s0/crave"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "grep -r \"isDefined\" <worktree>/crave__bdd-solver-odr__tools__s0/crave"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/ConstrainedRandom.hpp"}
+{"tool": "run_command", "args": "grep -r \"FactoryMetaSMT\" <worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/ConstrainedRandom.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/ConstrainedRandom.hpp"}
+{"tool": "run_command", "args": "ls -l <worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "run_command", "args": "grep -r \"class VariableDefaultSolver\" <worktree>/crave__bdd-solver-odr__tools__s0/crave/src"}
+{"tool": "run_command", "args": "grep -l \"VariableDefaultSolver\" <worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/*.hpp"}
+{"tool": "run_command", "args": "find <worktree>/crave__bdd-solver-odr__tools__s0/crave/src -name \"*.hpp\" | xargs grep -l \"VariableDefaultSolver\""}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/backend/VariableDefaultSolver.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/tests/CMakeLists.txt"}
+{"tool": "write_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/BddSampler.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/BddSampler.cpp"}
+{"tool": "run_command", "args": "find <worktree>/crave__bdd-solver-odr__tools__s0/crave/src -name \"CMakeLists.txt\""}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/CMakeLists.txt"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/CMakeLists.txt"}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake .. && make"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/metaSMT/cmake/MetaSMT_deps.cmake"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/metaSMT/CMakeLists.txt"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/metaSMT/CMakeLists.txt"}
+{"tool": "run_command", "args": "rm -rf build && mkdir -p build && cd build && cmake .. && make"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/metaSMT/CMakeLists.txt"}
+{"tool": "run_command", "args": "rm -rf build && mkdir -p build && cd build && cmake .. && make"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/metaSMT/CMakeLists.txt"}
+{"tool": "run_command", "args": "rm -rf build && mkdir -p build && cd build && cmake .. && make"}
+{"tool": "run_command", "args": "grep \"complexity_limit_for_bdd\" <worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/backend/VariableDefaultSolver.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/backend/VariableDefaultSolver.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "run_command", "args": "rm -rf build && mkdir -p build && cd build && cmake .. && make"}
+{"tool": "run_command", "args": "grep \"BddSampler\" <worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/backend/VariableDefaultSolver.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/backend/VariableDefaultSolver.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/crave/backend/VariableDefaultSolver.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "read_file", "args": "130 <worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/VariableDefaultSolver.cpp 110"}

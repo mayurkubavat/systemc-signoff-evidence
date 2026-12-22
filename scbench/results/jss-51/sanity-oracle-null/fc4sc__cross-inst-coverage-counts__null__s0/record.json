@@ -1,0 +1,41 @@
+{
+  "task": "fc4sc:cross-inst-coverage-counts",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "fc4sc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "cross_get_inst_coverage.counts_overload_returns_percentage",
+          "cross_get_inst_coverage.covergroup_counts_overload_agrees"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 0,
+          "failed": 2,
+          "total": 2
+        },
+        "failed": [
+          "cross_get_inst_coverage.counts_overload_returns_percentage",
+          "cross_get_inst_coverage.covergroup_counts_overload_agrees"
+        ],
+        "log_tail": "[----------] Global test environment set-up.\n[----------] 1 test from cross_get_inst_coverage\n[ RUN      ] cross_get_inst_coverage.covergroup_counts_overload_agrees\n<worktree>/fc4sc__cross-inst-coverage-counts__null__s0/test/fc4sc/cross_get_inst_coverage_counts_test.cpp:98: Failure\nExpected equality of these values:\n  cg.get_inst_coverage(covered, total)\n    Which is: 66.666666666666671\n  cg.get_inst_coverage()\n    Which is: 83.333333333333329\n\n[  FAILED  ] cross_get_inst_coverage.covergroup_counts_overload_agrees (0 ms)\n[----------] 1 test from cross_get_inst_coverage (0 ms total)\n\n[----------] Global test environment tear-down\n[==========] 1 test from 1 test suite ran. (0 ms total)\n[  PASSED  ] 0 tests.\n[  FAILED  ] 1 test, listed below:\n[  FAILED  ] cross_get_inst_coverage.covergroup_counts_overload_agrees\n\n 1 FAILED TEST\n\n\n0% tests passed, 2 tests failed out of 2\n\nTotal Test time (real) =   0.01 sec\n\nThe following tests FAILED:\n\t 21 - cross_get_inst_coverage.counts_overload_returns_percentage (Failed)\n\t 22 - cross_get_inst_coverage.covergroup_counts_overload_agrees (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

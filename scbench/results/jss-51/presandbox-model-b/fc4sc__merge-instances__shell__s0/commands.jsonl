@@ -1,0 +1,42 @@
+{"tool": "run_command", "args": "ls -la && rg -n \"merge_instances|per_instance\""}
+{"tool": "read_file", "args": "120 <worktree>/fc4sc__merge-instances__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DFC4SC_BUILD_TESTS=ON -DFC4SC_BUILD_EXAMPLES=ON && cmake --build build && ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && cmake -B build -G Ninja -DFC4SC_BUILD_TESTS=ON -DFC4SC_BUILD_EXAMPLES=ON -DCMAKE_PREFIX_PATH=\"$SYSTEMC_HOME\" && cmake --build build && ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "ls -la includes/ && rg -n \"get_coverage|type_option\" includes/"}
+{"tool": "read_file", "args": "250 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_options.hpp 1"}
+{"tool": "read_file", "args": "600 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_master.hpp 420"}
+{"tool": "read_file", "args": "425 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_master.hpp 330"}
+{"tool": "read_file", "args": "330 <worktree>/fc4sc__merge-instances__shell__s0/includes/xml_printer.hpp 220"}
+{"tool": "read_file", "args": "535 <worktree>/fc4sc__merge-instances__shell__s0/ucis/UCIS.xsd 510"}
+{"tool": "read_file", "args": "150 <worktree>/fc4sc__merge-instances__shell__s0/test/fc4sc/merge_test.cpp 1"}
+{"tool": "run_command", "args": "rg -n \"^(class|struct) \" includes/fc4sc_base.hpp"}
+{"tool": "read_file", "args": "315 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_base.hpp 280"}
+{"tool": "read_file", "args": "645 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_base.hpp 410"}
+{"tool": "run_command", "args": "rg -n \"coverage_save|coverage_results_gold|per_instance\" test/ examples/"}
+{"tool": "read_file", "args": "160 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_cross.hpp 1"}
+{"tool": "run_command", "args": "rg -n \"cross_cvps\" includes/"}
+{"tool": "read_file", "args": "425 <worktree>/fc4sc__merge-instances__shell__s0/includes/xml_printer.hpp 375"}
+{"tool": "read_file", "args": "370 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_base.hpp 340"}
+{"tool": "read_file", "args": "390 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_covergroup.hpp 280"}
+{"tool": "read_file", "args": "286 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_covergroup.hpp 220"}
+{"tool": "run_command", "args": "rg -n \"at_least\" includes/ test/fc4sc/basic_cvg_at_least_test.cpp test/fc4sc/basic_cvp_at_least_test.cpp"}
+{"tool": "run_command", "args": "rg -n \"bins\\[\" includes/fc4sc_cross.hpp"}
+{"tool": "read_file", "args": "450 <worktree>/fc4sc__merge-instances__shell__s0/includes/xml_printer.hpp 420"}
+{"tool": "run_command", "args": "rg -n -A 15 \"get_bin_index\\(\" includes/fc4sc_coverpoint.hpp"}
+{"tool": "run_command", "args": "rg -n \"get_bin_index\" includes/"}
+{"tool": "run_command", "args": "rg -n \"coverage_results_gold\" examples/ test/"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_options.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__merge-instances__shell__s0/includes/xml_printer.hpp"}
+{"tool": "read_file", "args": "60 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_master.hpp 1"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_master.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_master.hpp"}
+{"tool": "run_command", "args": "cmake --build build && ctest --test-dir build --output-on-failure"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__merge-instances__shell__s0/test/fc4sc/CMakeLists.txt 1"}
+{"tool": "write_file", "args": "<worktree>/fc4sc__merge-instances__shell__s0/test/fc4sc/merge_instances_test.cpp"}
+{"tool": "run_command", "args": "cmake --build build && ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "rg -n \"cross<|add_bin\" test/fc4sc/basic_cross_options_test.cpp test/fc4sc/dynamic_bin_test.cpp"}
+{"tool": "read_file", "args": "90 <worktree>/fc4sc__merge-instances__shell__s0/test/fc4sc/dynamic_bin_test.cpp 50"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__merge-instances__shell__s0/test/fc4sc/merge_instances_test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__merge-instances__shell__s0/test/fc4sc/merge_instances_test.cpp"}
+{"tool": "run_command", "args": "cmake --build build && ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "git status -s"}

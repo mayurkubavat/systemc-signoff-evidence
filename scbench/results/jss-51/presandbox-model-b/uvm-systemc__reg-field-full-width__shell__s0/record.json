@@ -1,0 +1,55 @@
+{
+  "task": "uvm-systemc:reg-field-full-width",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 295,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 10,
+      "read_file": 25,
+      "run_command": 29,
+      "write_file": 2
+    },
+    "tool_calls_total": 66,
+    "num_turns": 49,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 161317,
+      "output_tokens": 28431,
+      "thinking_tokens": 12972,
+      "cache_read_input_tokens": 3137386
+    },
+    "duration_ms": 299608,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 302.4,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/70regs/01fields/20full_width",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 0,
+          "UVM_WARNING": 1,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__reg-field-full-width__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/01fields/20full_width/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 12 insertions(+), 12 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

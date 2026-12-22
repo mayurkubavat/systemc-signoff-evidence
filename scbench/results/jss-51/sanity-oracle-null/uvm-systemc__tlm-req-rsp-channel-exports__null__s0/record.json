@@ -1,0 +1,87 @@
+{
+  "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "uvm-systemc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-10tlm1-req_rsp_channel",
+          "seconds": 5.7,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 197,
+              "col": 32,
+              "message": "no member named 'get_peek_response_export' in 'uvm::uvm_tlm_req_rsp_channel<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 201,
+              "col": 32,
+              "message": "no member named 'get_peek_request_export' in 'uvm::uvm_tlm_req_rsp_channel<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 205,
+              "col": 10,
+              "message": "no member named 'request_ap' in 'uvm::uvm_tlm_req_rsp_channel<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 206,
+              "col": 10,
+              "message": "no member named 'response_ap' in 'uvm::uvm_tlm_req_rsp_channel<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 212,
+              "col": 13,
+              "message": "no member named 'request_ap' in 'uvm::uvm_tlm_req_rsp_channel<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 212,
+              "col": 31,
+              "message": "no member named 'response_ap' in 'uvm::uvm_tlm_req_rsp_channel<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 215,
+              "col": 13,
+              "message": "no member named 'get_peek_request_export' in 'uvm::uvm_tlm_req_rsp_channel<int>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__null__s0/tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp",
+              "line": 215,
+              "col": 44,
+              "message": "no member named 'get_peek_response_export' in 'uvm::uvm_tlm_req_rsp_channel<int>'"
+            }
+          ],
+          "error_count": 8,
+          "warning_count": 2,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

@@ -1,0 +1,50 @@
+{
+  "task": "crave:rand-mode",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "crave",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 234.3,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 234.4,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "rand_mode_object",
+          "rand_mode_variable"
+        ],
+        "seconds": 0.4,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 2
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 6 files changed, 77 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "pass"
+}

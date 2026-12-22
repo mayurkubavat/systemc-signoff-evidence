@@ -1,0 +1,72 @@
+{
+  "task": "crave:default-dist-bdd",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 178,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 6,
+      "manage_task": 2,
+      "read_file": 12,
+      "run_command": 35,
+      "write_file": 1
+    },
+    "tool_calls_total": 56,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 247927,
+      "output_tokens": 8952,
+      "thinking_tokens": 3144,
+      "cache_read_input_tokens": 2377728
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 384.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "complex_constraint_by_constant",
+          "complex_constraint_spread",
+          "constrained_variable_spread",
+          "constrained_variable_spread_64_bits",
+          "constrained_variable_spread_randomize_with",
+          "constrained_variable_user_dist",
+          "constrained_variable_user_dist_randomize_with",
+          "many_items_share_samplers"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 122.4,
+          "errors": [],
+          "error_count": 0,
+          "warning_count": 156,
+          "linker_errors": [
+            "ld: 1 duplicate symbols",
+            "ld: warning: ignoring duplicate libraries: 'crave/src/libcrave.a'",
+            "ld: 1 duplicate symbols"
+          ],
+          "log_tail": "2.sdk/usr/include/_stdio.h:278:1: note: 'sprintf' has been explicitly marked deprecated here\n  278 | __deprecated_msg(\"This function is provided for compatibility reasons only.  Due to security concerns inherent in the design of sprintf(3), it is highly recommended that you use snprintf(3) instead.\")\n      | ^\n/Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk/usr/include/sys/cdefs.h:227:48: note: expanded from macro '__deprecated_msg'\n  227 |         #define __deprecated_msg(_msg) __attribute__((__deprecated__(_msg)))\n      |                                                       ^\n41 warnings generated.\n[65/72] Linking CXX static library crave/src/libcrave.a\n[66/72] Linking CXX executable crave/tests/solver_independent_tests\nFAILED: crave/tests/solver_independent_tests \n: && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -O3 -DNDEBUG -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  crave/tests/CMakeFiles/solver_independent_tests.dir/core/solver_independent_tests.cpp.o -o crave/tests/solver_independent_tests  -Wl,-rpath,<worktree>/prefix/systemc/lib  crave/CMakeFiles/crave_sc_main_stub.dir/./tests/sc_main_stub.cpp.o  crave/tests/libcrave_boost_test.a  crave/src/libcrave.a  /opt/homebrew/lib/libboost_filesystem.dylib  /opt/homebrew/lib/libboost_atomic.dylib  crave/metaSMT/src/libmetaSMT.a  solvers/z3/lib/libz3.a  solvers/cudd/lib/libcudd.a  <worktree>/prefix/systemc/lib/libsystemc.3.0.2.dylib && :\nduplicate symbol 'init_unit_test_suite(int, char**)' in:\n    <worktree>/crave__default-dist-bdd__shell__s1/build-grade/crave/tests/CMakeFiles/solver_independent_tests.dir/core/solver_independent_tests.cpp.o\n    <worktree>/crave__default-dist-bdd__shell__s1/build-grade/crave/tests/libcrave_boost_test.a[2](boost_test.cpp.o)\nld: 1 duplicate symbols\nc++: error: linker command failed with exit code 1 (use -v to see invocation)\n[67/72] Linking CXX executable crave/tests/SystemC_Data\nFAILED: crave/tests/SystemC_Data \n: && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -O3 -DNDEBUG -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  crave/tests/CMakeFiles/SystemC_Data.dir/core/test_SystemC_Data.cpp.o -o crave/tests/SystemC_Data  -Wl,-rpath,<worktree>/prefix/systemc/lib  crave/CMakeFiles/crave_sc_main_stub.dir/./tests/sc_main_stub.cpp.o  crave/tests/libcrave_boost_test.a  crave/src/libcrave.a  crave/src/libcrave.a  <worktree>/prefix/systemc/lib/libsystemc.3.0.2.dylib  /opt/homebrew/lib/libboost_filesystem.dylib  /opt/homebrew/lib/libboost_atomic.dylib  crave/metaSMT/src/libmetaSMT.a  solvers/z3/lib/libz3.a  solvers/cudd/lib/libcudd.a && :\nld: warning: ignoring duplicate libraries: 'crave/src/libcrave.a'\nduplicate symbol 'init_unit_test_suite(int, char**)' in:\n    <worktree>/crave__default-dist-bdd__shell__s1/build-grade/crave/tests/CMakeFiles/SystemC_Data.dir/core/test_SystemC_Data.cpp.o\n    <worktree>/crave__default-dist-bdd__shell__s1/build-grade/crave/tests/libcrave_boost_test.a[2](boost_test.cpp.o)\nld: 1 duplicate symbols\nc++: error: linker command failed with exit code 1 (use -v to see invocation)\n[68/72] Linking CXX executable crave/tests/sysc_process_stability\n[69/72] Building CXX object crave/tests/CMakeFiles/use_Z3.dir/core/use_Z3.cpp.o\n[70/72] Building CXX object crave/tests/CMakeFiles/experimental_tests.dir/experimental/experimental_tests.cpp.o\nninja: build stopped: subcommand failed."
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 4 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

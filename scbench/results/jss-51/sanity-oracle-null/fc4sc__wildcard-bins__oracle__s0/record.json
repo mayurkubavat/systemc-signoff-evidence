@@ -1,0 +1,57 @@
+{
+  "task": "fc4sc:wildcard-bins",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "fc4sc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 4.8,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 4.9,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "wildcard_bin.bad_patterns",
+          "wildcard_bin.bad_sizes",
+          "wildcard_bin.binary_patterns",
+          "wildcard_bin.literal_extension",
+          "wildcard_bin.literal_patterns",
+          "wildcard_bin.sampling",
+          "wildcard_bin.signed_literals",
+          "wildcard_bin.signed_types",
+          "wildcard_bin.values"
+        ],
+        "seconds": 0.1,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 9
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 240 insertions(+)"
+    ]
+  },
+  "status": "pass"
+}

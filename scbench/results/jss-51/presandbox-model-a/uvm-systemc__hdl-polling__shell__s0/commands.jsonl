@@ -1,0 +1,57 @@
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME: $SYSTEMC_HOME\"; which cmake ninja ctest"}
+{"tool": "run_command", "args": "find src -name \"*hdl*\""}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/dpi/uvm_hdl.h 1"}
+{"tool": "read_file", "args": "250 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/dpi/uvm_hdl.h 101"}
+{"tool": "read_file", "args": "383 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/dpi/uvm_hdl.h 250"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvm.h 1"}
+{"tool": "read_file", "args": "245 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvm.h 190"}
+{"tool": "read_file", "args": "150 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvm 1"}
+{"tool": "run_command", "args": "ls -la src/uvmsc/dpi/"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/dpi/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/dpi/files.am 1"}
+{"tool": "run_command", "args": "find examples -name \"*basic*\""}
+{"tool": "run_command", "args": "ls -la examples/uvmsc/simple/factory/basic"}
+{"tool": "run_command", "args": "grep -rn \"All types registered with the factory\" ."}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__hdl-polling__shell__s0/tests/tests/uvm-systemc/examples/simple/factory/basic/golden/test.log 1"}
+{"tool": "run_command", "args": "grep -rn \"UVM_OBJECT_UTILS\" src/"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/macros/uvm_object_defines.h 25"}
+{"tool": "read_file", "args": "200 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/macros/uvm_object_defines.h 120"}
+{"tool": "read_file", "args": "279 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/macros/uvm_object_defines.h 201"}
+{"tool": "run_command", "args": "grep -rn \"uvm_object_registry\" src/"}
+{"tool": "run_command", "args": "grep -rn \"uvm_recorder\" src/"}
+{"tool": "read_file", "args": "80 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/policy/uvm_recorder.cpp 60"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/factory/uvm_fact_reg.h 1"}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake -GNinja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME .. && ninja"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__hdl-polling__shell__s0/CMakeLists.txt 50"}
+{"tool": "run_command", "args": "grep -rn \"add_subdirectory.*tests\\|add_subdirectory.*examples\\|ENABLE_REGRESSION\" CMakeLists.txt"}
+{"tool": "run_command", "args": "cd build && cmake -DENABLE_REGRESSION=ON .. && ninja"}
+{"tool": "run_command", "args": "cd build && ctest -N"}
+{"tool": "run_command", "args": "cd build && ctest -j8"}
+{"tool": "run_command", "args": "cd build && ctest -R uvm-systemc/unit_tests/00basic/00hello --output-on-failure"}
+{"tool": "run_command", "args": "cd build && ninja -t targets"}
+{"tool": "run_command", "args": "cd build && ninja all-tests"}
+{"tool": "manage_task", "args": "status <id>/task-66"}
+{"tool": "run_command", "args": "cd build && ctest -j8"}
+{"tool": "manage_task", "args": "status <id>/task-72"}
+{"tool": "run_command", "args": "grep -rn \"uvm_hdl_polling\" ."}
+{"tool": "search_web", "args": "\"uvm_hdl_polling.svh\""}
+{"tool": "search_web", "args": "\"class uvm_hdl_polling\" github"}
+{"tool": "search_web", "args": "site:github.com \"uvm_hdl_polling.svh\""}
+{"tool": "search_web", "args": "site:github.com \"class uvm_hdl_polling\""}
+{"tool": "search_web", "args": "\"do_on_hdl_change\""}
+{"tool": "search_web", "args": "\"uvm_polling_backdoor\""}
+{"tool": "search_web", "args": "site:github.com/antmicro \"uvm_hdl_polling\""}
+{"tool": "search_web", "args": "\"src/base/uvm_hdl_polling.svh\""}
+{"tool": "search_web", "args": "\"create_backdoor_probe\""}
+{"tool": "search_web", "args": "\"poll_bkdr_wait_for_hdl_change\""}
+{"tool": "search_web", "args": "\"uvm_hdl_polling\""}
+{"tool": "search_web", "args": "\"uvm_hdl_polling.c\""}
+{"tool": "search_web", "args": "\"accellera-official/uvm-core\" \"uvm_hdl_polling.svh\""}
+{"tool": "search_web", "args": "\"class uvm_hdl_polling extends uvm_object\""}
+{"tool": "search_web", "args": "\"class uvm_hdl_polling\" \"function new\" \"uvm_polling_backdoor\""}
+{"tool": "search_web", "args": "\"wait_for_hdl_change\" \"polling_wait_for_value\" \"uvm_hdl_polling\""}
+{"tool": "search_web", "args": "\"class uvm_hdl_polling\" \"uvm_get_poll\" \"m_find_probe\""}
+{"tool": "search_web", "args": "\"uvm_set_poll\" \"uvm_get_poll\""}
+{"tool": "search_web", "args": "\"jrudess/uvm-slang\" \"uvm_hdl_polling\""}
+{"tool": "search_web", "args": "\"jrudess/uvm-slang\" \"class uvm_hdl_polling\""}

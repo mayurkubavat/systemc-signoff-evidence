@@ -1,0 +1,118 @@
+{
+  "task": "uvm-systemc:reg-transaction-order-policy",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 8,
+      "manage_subagents": 1,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 7,
+      "run_command": 28,
+      "schedule": 1,
+      "send_message": 1,
+      "write_file": 1
+    },
+    "tool_calls_total": 50,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 192306,
+      "output_tokens": 8243,
+      "thinking_tokens": 1216,
+      "cache_read_input_tokens": 1690529
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 21,
+      "nudged_at": 20,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 20,
+          "event": "nudge",
+          "at": "turn",
+          "text": "Progress check (turn 20): no source file in the checkout has changed yet. Make your change to the library source now, then build and run the relevant test. The run is stopped at turn 40 if the source is still unchanged."
+        },
+        {
+          "turn": 21,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 135.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/40order_policy",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-02regs-40order_policy",
+          "seconds": 5.1,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools-monitor__s0/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1430,
+              "col": 7,
+              "message": "use of undeclared identifier 'data'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools-monitor__s0/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1433,
+              "col": 30,
+              "message": "use of undeclared identifier 'data'; did you mean 'reg_rw::data'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools-monitor__s0/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1433,
+              "col": 30,
+              "message": "invalid use of non-static data member 'data'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools-monitor__s0/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1441,
+              "col": 15,
+              "message": "use of undeclared identifier 'data'; did you mean 'reg_rw::data'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools-monitor__s0/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1441,
+              "col": 15,
+              "message": "invalid use of non-static data member 'data'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools-monitor__s0/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1456,
+              "col": 29,
+              "message": "use of undeclared identifier 'data'"
+            }
+          ],
+          "error_count": 6,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 56 insertions(+), 9 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

@@ -1,0 +1,4321 @@
+{
+  "manifest": "access-2026-11-16b.json",
+  "branches": 97,
+  "per_library": {
+    "uvm-systemc": 46,
+    "crave": 25,
+    "fc4sc": 21,
+    "systemc": 5
+  },
+  "adds_test": {
+    "own": 72,
+    "vs_main": 74,
+    "per_library_own": {
+      "uvm-systemc": 40,
+      "crave": 15,
+      "fc4sc": 16,
+      "systemc": 1
+    },
+    "per_library_vs_main": {
+      "uvm-systemc": 41,
+      "crave": 15,
+      "fc4sc": 17,
+      "systemc": 1
+    },
+    "stacked": [
+      {
+        "branch": "uvm-systemc:feature/algorithmic-comparator",
+        "parent": "feature/tlm-fifos-comparators"
+      },
+      {
+        "branch": "uvm-systemc:feature/cmdline-config-bitstream",
+        "parent": "feature/cmdline-processor"
+      },
+      {
+        "branch": "uvm-systemc:feature/cmdline-objection-trace",
+        "parent": "feature/cmdline-processor"
+      },
+      {
+        "branch": "uvm-systemc:feature/cmdline-seed",
+        "parent": "feature/cmdline-processor"
+      },
+      {
+        "branch": "uvm-systemc:feature/crave-reg-randomize",
+        "parent": "feature/crave-seed"
+      },
+      {
+        "branch": "uvm-systemc:feature/crave-seed",
+        "parent": "feature/cmdline-seed"
+      },
+      {
+        "branch": "uvm-systemc:feature/crave-sequence-randomization",
+        "parent": "feature/crave-seed"
+      },
+      {
+        "branch": "uvm-systemc:feature/push-driver-sequencer",
+        "parent": "fix/sequencer-rsp-export"
+      },
+      {
+        "branch": "uvm-systemc:feature/reg-backdoor-access",
+        "parent": "feature/reg-built-in-sequences"
+      },
+      {
+        "branch": "uvm-systemc:feature/reg-randomize",
+        "parent": "feature/random-seed"
+      },
+      {
+        "branch": "uvm-systemc:feature/reg-seq-seed",
+        "parent": "feature/reg-built-in-sequences"
+      },
+      {
+        "branch": "uvm-systemc:feature/uvm-barrier",
+        "parent": "feature/uvm-pool"
+      },
+      {
+        "branch": "uvm-systemc:feature/uvm-heartbeat",
+        "parent": "feature/objection-callbacks"
+      },
+      {
+        "branch": "uvm-systemc:fix/reg-data-width-128",
+        "parent": "fix/reg-field-full-width"
+      },
+      {
+        "branch": "crave:feature/randc",
+        "parent": "fix/vector-randomization"
+      },
+      {
+        "branch": "crave:feature/randomize-callbacks-rand-mode",
+        "parent": "feature/rand-mode"
+      },
+      {
+        "branch": "crave:feature/sv-signedness",
+        "parent": "fix/bool-integer-promotion"
+      },
+      {
+        "branch": "crave:fix/bool-integer-promotion",
+        "parent": "fix/if-then-else-integer-operands"
+      },
+      {
+        "branch": "crave:fix/default-dist-bdd",
+        "parent": "fix/bdd-solver-odr"
+      },
+      {
+        "branch": "crave:fix/if-then-else-integer-operands",
+        "parent": "fix/logical-operators-on-integers"
+      },
+      {
+        "branch": "crave:fix/systemc-types-in-dist",
+        "parent": "fix/inside-systemc-types"
+      },
+      {
+        "branch": "crave:fix/vector-randomization",
+        "parent": "fix/bdd-solver-odr"
+      },
+      {
+        "branch": "fc4sc:feature/cmake-ci",
+        "parent": "fix/illegal-bin-rethrow"
+      },
+      {
+        "branch": "fc4sc:feature/covergroup-options-methods",
+        "parent": "feature/cmake-ci"
+      },
+      {
+        "branch": "fc4sc:feature/cross-bin-select",
+        "parent": "fix/cross-all-hit-bins"
+      },
+      {
+        "branch": "fc4sc:feature/default-bins",
+        "parent": "feature/transition-bins"
+      },
+      {
+        "branch": "fc4sc:feature/merge-instances",
+        "parent": "feature/cmake-ci"
+      },
+      {
+        "branch": "fc4sc:feature/transition-bins",
+        "parent": "feature/cmake-ci"
+      },
+      {
+        "branch": "fc4sc:feature/wildcard-bins",
+        "parent": "feature/cmake-ci"
+      },
+      {
+        "branch": "fc4sc:fix/cross-all-hit-bins",
+        "parent": "feature/transition-bins"
+      },
+      {
+        "branch": "fc4sc:fix/cross-bin-names",
+        "parent": "fix/cross-xml-bins"
+      },
+      {
+        "branch": "fc4sc:fix/cross-inst-coverage-counts",
+        "parent": "feature/cmake-ci"
+      },
+      {
+        "branch": "fc4sc:fix/cross-order",
+        "parent": "feature/cmake-ci"
+      },
+      {
+        "branch": "fc4sc:fix/cross-xml-no-bins",
+        "parent": "fix/cross-bin-names"
+      },
+      {
+        "branch": "fc4sc:fix/merged-cvp-coverage",
+        "parent": "feature/covergroup-options-methods"
+      },
+      {
+        "branch": "fc4sc:fix/xml-escape-names-comments",
+        "parent": "feature/cmake-ci"
+      }
+    ],
+    "no_test_own": [
+      "uvm-systemc:fix/fifo-reg-golden",
+      "uvm-systemc:fix/phase-schedule-order",
+      "uvm-systemc:fix/reg-compare-mismatch-test",
+      "uvm-systemc:fix/reg-data-width-128",
+      "uvm-systemc:fix/ubus-portable-readback",
+      "uvm-systemc:fix/uvm-reg-set-parent",
+      "crave:fix/cudd-without-autotools",
+      "crave:fix/cxx17-clang-libcxx",
+      "crave:fix/find-uvm-systemc",
+      "crave:fix/installed-package-config",
+      "crave:fix/macos-shared-systemc",
+      "crave:fix/metasmt-cxx-standard",
+      "crave:fix/system-boost",
+      "crave:fix/systemc-tests-not-built",
+      "crave:fix/ubus-driver-stack",
+      "crave:fix/z3-clang-build",
+      "fc4sc:feature/cmake-ci",
+      "fc4sc:fix/gcc-cstdint",
+      "fc4sc:fix/libcxx-build",
+      "fc4sc:fix/nonstandard-uint",
+      "fc4sc:fix/ucis-history-self-parent",
+      "systemc:fix/cmake-build-tree-targets",
+      "systemc:fix/simple-cpu-debug-assert",
+      "systemc:fix/std-thread-stack-size-test",
+      "systemc:fix/std-thread-unstarted-teardown"
+    ],
+    "touching_stubs": [
+      "crave:feature/randc",
+      "crave:fix/macos-shared-systemc"
+    ]
+  },
+  "golden_uvm": {
+    "branches_adding_golden_own": 40,
+    "distinct_dirs_vs_main": 48,
+    "distinct_dirs_own": 48,
+    "development_vs_main": 48
+  },
+  "ratio_uvm": {
+    "own_cxx_only": 1.89,
+    "own_with_golden": 2.197,
+    "vs_main_cxx_only": 0.859,
+    "vs_main_with_golden": 1.089
+  },
+  "ccn": {
+    "uvm_own": {
+      "branches": 35,
+      "lowered": 15,
+      "raised": 15,
+      "unchanged": 5,
+      "median_delta": 0.0,
+      "largest_increase": {
+        "branch": "uvm-systemc:feature/cmdline-processor",
+        "before": 1.809,
+        "after": 2.92,
+        "delta": 1.111
+      }
+    },
+    "all_own": {
+      "branches": 75,
+      "lowered": 19,
+      "raised": 42,
+      "unchanged": 14,
+      "median_delta": 0.02,
+      "largest_increase": {
+        "branch": "fc4sc:feature/wildcard-bins",
+        "before": 1.846,
+        "after": 3.524,
+        "delta": 1.678
+      }
+    },
+    "all_vs_main": {
+      "branches": 78,
+      "lowered": 17,
+      "raised": 47,
+      "unchanged": 14,
+      "median_delta": 0.033,
+      "largest_increase": {
+        "branch": "uvm-systemc:feature/cmdline-config-bitstream",
+        "before": 1.809,
+        "after": 2.982,
+        "delta": 1.173
+      }
+    },
+    "per_library_own": {
+      "uvm-systemc": {
+        "branches": 35,
+        "lowered": 15,
+        "raised": 15,
+        "unchanged": 5,
+        "median_delta": 0.0,
+        "largest_increase": {
+          "branch": "uvm-systemc:feature/cmdline-processor",
+          "before": 1.809,
+          "after": 2.92,
+          "delta": 1.111
+        }
+      },
+      "crave": {
+        "branches": 16,
+        "lowered": 2,
+        "raised": 13,
+        "unchanged": 1,
+        "median_delta": 0.046,
+        "largest_increase": {
+          "branch": "crave:feature/sv-signedness",
+          "before": 1.641,
+          "after": 2.24,
+          "delta": 0.599
+        }
+      },
+      "fc4sc": {
+        "branches": 21,
+        "lowered": 1,
+        "raised": 13,
+        "unchanged": 7,
+        "median_delta": 0.039,
+        "largest_increase": {
+          "branch": "fc4sc:feature/wildcard-bins",
+          "before": 1.846,
+          "after": 3.524,
+          "delta": 1.678
+        }
+      },
+      "systemc": {
+        "branches": 3,
+        "lowered": 1,
+        "raised": 1,
+        "unchanged": 1,
+        "median_delta": 0.0,
+        "largest_increase": {
+          "branch": "systemc:fix/std-thread-unstarted-teardown",
+          "before": 1.222,
+          "after": 1.611,
+          "delta": 0.389
+        }
+      }
+    }
+  },
+  "reviews": {
+    "topics": 44,
+    "topics_second_review_owed": [
+      "crave:batch-a",
+      "crave:batch-b",
+      "crave:if-then-else",
+      "crave:upstream-fixes",
+      "fc4sc:batch-a",
+      "fc4sc:batch-b",
+      "fc4sc:bins-merge",
+      "fc4sc:cross-fixes",
+      "systemc:unstarted-teardown",
+      "systemc:upstream-fixes",
+      "uvm-systemc:batch-a",
+      "uvm-systemc:batch-b",
+      "uvm-systemc:reg-map-clone"
+    ],
+    "topics_fail_then_pass": {
+      "no": 24,
+      "yes": 17,
+      "repro-only": 3
+    },
+    "topics_baseline": 28,
+    "topics_two_rounds": 15,
+    "branches_with_report": 78,
+    "branches_second_review_owed": 34,
+    "branches_without_report": [
+      "crave:fix/bdd-solver-odr",
+      "crave:fix/cudd-without-autotools",
+      "crave:fix/cxx17-clang-libcxx",
+      "crave:fix/default-dist-bdd",
+      "crave:fix/installed-package-config",
+      "crave:fix/metasmt-cxx-standard",
+      "crave:fix/system-boost",
+      "crave:fix/vector-randomization",
+      "crave:fix/z3-clang-build",
+      "fc4sc:feature/cmake-ci",
+      "fc4sc:fix/gcc-cstdint",
+      "fc4sc:fix/illegal-bin-rethrow",
+      "fc4sc:fix/ucis-history-self-parent",
+      "systemc:fix/simple-cpu-debug-assert",
+      "uvm-systemc:feature/crave-randomization",
+      "uvm-systemc:feature/fc4sc-coverage",
+      "uvm-systemc:fix/fifo-reg-golden",
+      "uvm-systemc:fix/resource-pool-spell-check",
+      "uvm-systemc:fix/uvm-reg-set-parent"
+    ],
+    "per_library": {
+      "uvm-systemc": {
+        "branches": 46,
+        "with_report": 41,
+        "second_review_owed": 4,
+        "no_report": 5
+      },
+      "crave": {
+        "branches": 25,
+        "with_report": 16,
+        "second_review_owed": 14,
+        "no_report": 9
+      },
+      "fc4sc": {
+        "branches": 21,
+        "with_report": 17,
+        "second_review_owed": 13,
+        "no_report": 4
+      },
+      "systemc": {
+        "branches": 5,
+        "with_report": 4,
+        "second_review_owed": 3,
+        "no_report": 1
+      }
+    },
+    "findings_total": 50,
+    "findings_by_severity": {
+      "medium": 41,
+      "high": 9
+    },
+    "findings_by_fix": {
+      "fixed": 46,
+      "documented": 2,
+      "partly": 2
+    },
+    "findings_by_severity_and_fix": {
+      "high": {
+        "total": 9,
+        "partly": 1,
+        "fixed": 8
+      },
+      "medium": {
+        "total": 41,
+        "fixed": 38,
+        "documented": 2,
+        "partly": 1
+      }
+    },
+    "findings_by_class": {
+      "logic": 16,
+      "lifetime": 12,
+      "API compatibility": 5,
+      "build/portability": 4,
+      "test gap": 3,
+      "performance": 2,
+      "input validation": 2,
+      "memory safety": 2,
+      "API misuse": 2,
+      "determinism": 2
+    },
+    "findings": [
+      {
+        "project": "fc4sc",
+        "topic": "cross-xml-bins",
+        "id": "F1",
+        "sev": "medium",
+        "class": "performance",
+        "fixed": "fixed",
+        "text": "Saving was O(cross product) even with the cap (21.8 s for 65536x65536)"
+      },
+      {
+        "project": "fc4sc",
+        "topic": "libcxx-build",
+        "id": "M1",
+        "sev": "medium",
+        "class": "API compatibility",
+        "fixed": "documented",
+        "text": "CG_CONS_DECL/DEF default-argument move breaks users with defaulted extra arguments"
+      },
+      {
+        "project": "systemc",
+        "topic": "signal-default-name",
+        "id": "1",
+        "sev": "medium",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "Current and new value value-initialized separately; a first write could be lost"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "cmdline-config-bitstream",
+        "id": "F2",
+        "sev": "medium",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "Decimal values >= 2^63 rejected although documented up to 64 bits"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "cmdline-objection-trace",
+        "id": "F1",
+        "sev": "medium-low",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "Objections created before command-line init were not traced"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "cmdline-processor",
+        "id": "1",
+        "sev": "high",
+        "class": "build/portability",
+        "fixed": "partly",
+        "text": "Tree does not compile merged with PR #356"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "cmdline-processor",
+        "id": "2",
+        "sev": "medium",
+        "class": "build/portability",
+        "fixed": "fixed",
+        "text": "msvc16 project lacked the two new .cpp files"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "cmdline-processor",
+        "id": "3",
+        "sev": "medium",
+        "class": "input validation",
+        "fixed": "fixed",
+        "text": "Empty or invalid component pattern threw std::regex_error and aborted"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "cmdline-processor",
+        "id": "4",
+        "sev": "medium",
+        "class": "memory safety",
+        "fixed": "fixed",
+        "text": "Empty +UVM_TESTNAME ran no test; a name matching a component segfaulted (null deref)"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "component-schedule-lifetime",
+        "id": "7.1",
+        "sev": "medium",
+        "class": "lifetime",
+        "fixed": "fixed",
+        "text": "Heap-use-after-free when a parent is deleted before its child"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "global-seed",
+        "id": "F1",
+        "sev": "medium",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "+UVM_SEED applied in run_test, so components built in sc_main saw seed 1"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-2",
+        "id": "sequencer-1",
+        "sev": "medium",
+        "class": "lifetime",
+        "fixed": "fixed",
+        "text": "Zombie request left in queue after its sequence restarted, read after delete"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-2",
+        "id": "sequencer-2",
+        "sev": "medium",
+        "class": "lifetime",
+        "fixed": "fixed",
+        "text": "Request leaked when a waiting sequence is killed"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-2",
+        "id": "pool-1",
+        "sev": "high",
+        "class": "lifetime",
+        "fixed": "fixed",
+        "text": "Double delete when uvm_object_string_pool is copy-constructed"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-2",
+        "id": "pool-2",
+        "sev": "medium",
+        "class": "lifetime",
+        "fixed": "documented",
+        "text": "clone() refers to objects it does not own"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-2",
+        "id": "pool-3",
+        "sev": "medium",
+        "class": "API compatibility",
+        "fixed": "fixed",
+        "text": "uvm_pool<KEY,T> required operator<< for T"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-2",
+        "id": "barrier-1",
+        "sev": "medium",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "reset(false) let old waiters pass with new arrivals"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-2",
+        "id": "heartbeat-1",
+        "sev": "high",
+        "class": "lifetime",
+        "fixed": "fixed",
+        "text": "Destructor after end of simulation threw E572 and terminated"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-2",
+        "id": "seqlib-1",
+        "sev": "medium",
+        "class": "API compatibility",
+        "fixed": "fixed",
+        "text": "Default REQ (uvm_sequence_item) did not compile"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-2",
+        "id": "seqlib-2",
+        "sev": "medium",
+        "class": "lifetime",
+        "fixed": "fixed",
+        "text": "Test catcher was a local used after run_phase"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "re-match-search",
+        "id": "1.1",
+        "sev": "medium/high",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "wait_modified not woken by set(cntxt, relative inst)"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "re-match-search",
+        "id": "1.2",
+        "sev": "medium",
+        "class": "build/portability",
+        "fixed": "fixed",
+        "text": "Empty glob matched every scope on libstdc++"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "re-match-search",
+        "id": "R1",
+        "sev": "medium",
+        "class": "test gap",
+        "fixed": "fixed",
+        "text": "Test did not detect a revert of 1.2 on libstdc++"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "reg-backdoor-access",
+        "id": "1",
+        "sev": "medium",
+        "class": "API misuse",
+        "fixed": "fixed",
+        "text": "uvm_reg_mem_hdl_paths_seq read paths with uvm_hdl_data_t, rejecting objects the backdoor accepts"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "reg-built-in-sequences",
+        "id": "F1",
+        "sev": "medium",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "uvm_reg_access_seq errored on a register with a WO field (do_check substr)"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "reg-deterministic-order",
+        "id": "1",
+        "sev": "high",
+        "class": "lifetime",
+        "fixed": "fixed",
+        "text": "Comparator dereferenced keys of deleted objects (crash / heap-use-after-free)"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "reg-randomize",
+        "id": "A1",
+        "branch": "feature/reg-randomize",
+        "sev": "medium",
+        "class": "determinism",
+        "fixed": "fixed",
+        "text": "Fields with the same full name got order-dependent values"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "reg-randomize",
+        "id": "A2",
+        "branch": "feature/reg-randomize",
+        "sev": "medium",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "block.randomize dropped pending uvm_reg_fifo writes"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "reg-randomize",
+        "id": "A3",
+        "branch": "feature/reg-randomize",
+        "sev": "medium",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "32-bit seeds collided (22 pairs in 300k fields)"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "reg-randomize",
+        "id": "A4",
+        "branch": "feature/reg-randomize",
+        "sev": "medium",
+        "class": "determinism",
+        "fixed": "fixed",
+        "text": "Register hooks ran in heap-address order"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "reg-randomize",
+        "id": "A5",
+        "branch": "feature/reg-randomize",
+        "sev": "low-med",
+        "class": "logic",
+        "fixed": "partly",
+        "text": "Seed frozen at first randomize"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "reg-randomize",
+        "id": "B1",
+        "branch": "feature/reg-seq-seed",
+        "sev": "medium",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "Built-in sequences overwrote a user seed"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "reg-randomize",
+        "id": "D1",
+        "branch": "feature/crave-reg-randomize",
+        "sev": "medium",
+        "class": "test gap",
+        "fixed": "fixed",
+        "text": "CRAVE register example failed its spread check for 2 of 61 seeds"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "tlm-fifos-comparators",
+        "id": "1",
+        "sev": "medium/low",
+        "class": "API compatibility",
+        "fixed": "fixed",
+        "text": "flush() required a default-constructible T"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "tlm-fifos-comparators",
+        "id": "6",
+        "sev": "medium",
+        "class": "test gap",
+        "fixed": "fixed",
+        "text": "Six test mutations survived"
+      },
+      {
+        "project": "systemc",
+        "topic": "unstarted-teardown",
+        "id": "M1",
+        "sev": "medium",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "pthreads backend had the same teardown hang"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-3",
+        "id": "R1",
+        "sev": "high",
+        "class": "memory safety",
+        "fixed": "fixed",
+        "text": "uvm_root m_comp_parent uninitialised; new config lookup read it (segfault under MALLOC_PERTURB_/ASan)"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-3",
+        "id": "R2",
+        "sev": "medium",
+        "class": "lifetime",
+        "fixed": "fixed",
+        "text": "Recorders held by raw pointer after their stream was freed (3 use-after-free cases)"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-3",
+        "id": "R3",
+        "sev": "medium/low",
+        "class": "performance",
+        "fixed": "fixed",
+        "text": "std::endl per recorded line (27 us per transaction at UVM_FULL)"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-3",
+        "id": "P1",
+        "sev": "medium",
+        "class": "input validation",
+        "fixed": "fixed",
+        "text": "HDL polling accepted any sc_interface; reads then failed"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-3",
+        "id": "P2",
+        "sev": "medium",
+        "class": "lifetime",
+        "fixed": "fixed",
+        "text": "Poller died with a killed sequence"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-3",
+        "id": "P3",
+        "sev": "medium",
+        "class": "lifetime",
+        "fixed": "fixed",
+        "text": "Backdoor object deleted from its own callback: use-after-free in the backdoor loop (second round)"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "parity-batch-3",
+        "id": "P4",
+        "sev": "medium",
+        "class": "lifetime",
+        "fixed": "fixed",
+        "text": "Callbacks stopped after the owner process was killed until the object was used (second round)"
+      },
+      {
+        "project": "crave",
+        "topic": "upstream-fixes",
+        "id": "F1",
+        "sev": "medium",
+        "class": "build/portability",
+        "fixed": "fixed",
+        "text": "Tests still skipped when SystemC was found without its CMake package"
+      },
+      {
+        "project": "fc4sc",
+        "topic": "bins-merge",
+        "id": "H1",
+        "sev": "high",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "Crash when a transition bin precedes a value bin (round 1; the other round-1 issues carry no severity in the report)"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "batch-b",
+        "id": "R1",
+        "sev": "high",
+        "class": "API compatibility",
+        "fixed": "fixed",
+        "text": "Public randomize() hook clashed with the released crave2uvm"
+      },
+      {
+        "project": "uvm-systemc",
+        "topic": "batch-b",
+        "id": "R2",
+        "sev": "medium",
+        "class": "API misuse",
+        "fixed": "fixed",
+        "text": "An unusable user randomize() was skipped silently"
+      },
+      {
+        "project": "crave",
+        "topic": "batch-a",
+        "id": "H1",
+        "sev": "high",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "64-bit sc_bigint distributions wrong (pow() bound)"
+      },
+      {
+        "project": "crave",
+        "topic": "batch-a",
+        "id": "M1",
+        "sev": "medium",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "Array reductions over bool crashed"
+      },
+      {
+        "project": "fc4sc",
+        "topic": "batch-a",
+        "id": "M1",
+        "sev": "medium",
+        "class": "logic",
+        "fixed": "fixed",
+        "text": "Coverpoint and cross get_coverage ignored merge_instances"
+      }
+    ]
+  },
+  "rows": [
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/algorithmic-comparator",
+      "sha": "9f9689410b8bed8a0e2d10b207ae95e9b87a9851",
+      "parent": "feature/tlm-fifos-comparators",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 147,
+        "test_golden_loc": 20,
+        "source_loc": 124
+      },
+      "vs_main": {
+        "test_code_loc": 714,
+        "test_golden_loc": 125,
+        "source_loc": 947
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/cmdline-config-bitstream",
+      "sha": "27c242a64509b01c283e7a99c880d98788af099c",
+      "parent": "feature/cmdline-processor",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/06config_bitstream/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/06config_bitstream"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/04report",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/06config_bitstream"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 103,
+        "test_golden_loc": 40,
+        "source_loc": 50
+      },
+      "vs_main": {
+        "test_code_loc": 623,
+        "test_golden_loc": 236,
+        "source_loc": 1666
+      },
+      "ccn_own": {
+        "before": 6.361,
+        "after": 6.639,
+        "delta": 0.278
+      },
+      "ccn_vs_main": {
+        "before": 1.809,
+        "after": 2.982,
+        "delta": 1.173
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/cmdline-objection-trace",
+      "sha": "d35776f76a140f49098d7465f9999eff607ad07c",
+      "parent": "feature/cmdline-processor",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/05objection_trace/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/05objection_trace"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/04report",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/05objection_trace"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 99,
+        "test_golden_loc": 30,
+        "source_loc": 16
+      },
+      "vs_main": {
+        "test_code_loc": 619,
+        "test_golden_loc": 226,
+        "source_loc": 1634
+      },
+      "ccn_own": {
+        "before": 5.735,
+        "after": 5.765,
+        "delta": 0.03
+      },
+      "ccn_vs_main": {
+        "before": 2.51,
+        "after": 3.277,
+        "delta": 0.767
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/cmdline-processor",
+      "sha": "7951a5cbbcba8c42413f354ce491e22cdc4f2d74",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/04report/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/04report"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/04report"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 520,
+        "test_golden_loc": 196,
+        "source_loc": 1618
+      },
+      "vs_main": {
+        "test_code_loc": 520,
+        "test_golden_loc": 196,
+        "source_loc": 1618
+      },
+      "ccn_own": {
+        "before": 1.809,
+        "after": 2.92,
+        "delta": 1.111
+      },
+      "ccn_vs_main": {
+        "before": 1.809,
+        "after": 2.92,
+        "delta": 1.111
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/cmdline-seed",
+      "sha": "28973d2f3c0eaee19bc173e123eec0437d247aa3",
+      "parent": "feature/cmdline-processor",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/05seed/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/06seed_invalid/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/05seed",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/06seed_invalid",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/04report",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/05seed",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/06seed_invalid",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 431,
+        "test_golden_loc": 70,
+        "source_loc": 228
+      },
+      "vs_main": {
+        "test_code_loc": 951,
+        "test_golden_loc": 266,
+        "source_loc": 1846
+      },
+      "ccn_own": {
+        "before": 4.379,
+        "after": 4.304,
+        "delta": -0.075
+      },
+      "ccn_vs_main": {
+        "before": 2.27,
+        "after": 2.996,
+        "delta": 0.726
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/crave-randomization",
+      "sha": "485d098bbde73abc05e9e5d1ac0b8eb4f35db02e",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [
+        "tests/tests/crave/constrained_random"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/crave/constrained_random"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 6,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 6,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/crave-reg-randomize",
+      "sha": "225bb0c70adc33f9507989ce47e11844e4037346",
+      "parent": "feature/crave-seed",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/20sequences/02weighted_arbitration/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30randomize/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/crave/constrained_registers",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/02weighted_arbitration",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30randomize"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/crave/constrained_random",
+        "tests/tests/crave/constrained_registers",
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/04report",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/05seed",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/06seed_invalid",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/02weighted_arbitration",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30randomize"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 733,
+        "test_golden_loc": 52,
+        "source_loc": 349
+      },
+      "vs_main": {
+        "test_code_loc": 1684,
+        "test_golden_loc": 324,
+        "source_loc": 2195
+      },
+      "ccn_own": {
+        "before": 4.093,
+        "after": 3.979,
+        "delta": -0.114
+      },
+      "ccn_vs_main": {
+        "before": 3.3,
+        "after": 3.499,
+        "delta": 0.199
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/crave-seed",
+      "sha": "6a3278106f38ea3c0a8663b97286c4c15403719f",
+      "parent": "feature/cmdline-seed",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [
+        "tests/tests/crave/constrained_random"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/crave/constrained_random",
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/04report",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/05seed",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/06seed_invalid",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 6,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 951,
+        "test_golden_loc": 272,
+        "source_loc": 1846
+      },
+      "ccn_own": null,
+      "ccn_vs_main": {
+        "before": 2.27,
+        "after": 2.996,
+        "delta": 0.726
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/crave-sequence-randomization",
+      "sha": "597e2a8f3996ae15de30044fc90a593f541a2104",
+      "parent": "feature/crave-seed",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/crave/sequence_randomization",
+        "tests/tests/uvm-systemc/unit_tests/30seq/05randomize"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/crave/constrained_random",
+        "tests/tests/crave/sequence_randomization",
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/01processor",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/02testname",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/03settings",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/04report",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/05seed",
+        "tests/tests/uvm-systemc/unit_tests/05cmdline/06seed_invalid",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "tests/tests/uvm-systemc/unit_tests/30seq/05randomize"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 372,
+        "test_golden_loc": 105,
+        "source_loc": 186
+      },
+      "vs_main": {
+        "test_code_loc": 1323,
+        "test_golden_loc": 377,
+        "source_loc": 2032
+      },
+      "ccn_own": {
+        "before": 2.497,
+        "after": 2.494,
+        "delta": -0.003
+      },
+      "ccn_vs_main": {
+        "before": 2.217,
+        "after": 2.716,
+        "delta": 0.499
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/fc4sc-coverage",
+      "sha": "841c82582ca837099bc2990b41ecf1ca7a8cb2ed",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [
+        "tests/tests/fc4sc/coverage/subscriber"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/fc4sc/coverage/subscriber"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 15,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 15,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/hdl-polling",
+      "sha": "afa132771fd4129be871ee6754dfc49a4f59e804",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 253,
+        "test_golden_loc": 63,
+        "source_loc": 804
+      },
+      "vs_main": {
+        "test_code_loc": 253,
+        "test_golden_loc": 63,
+        "source_loc": 804
+      },
+      "ccn_own": {
+        "before": 2.609,
+        "after": 2.258,
+        "delta": -0.351
+      },
+      "ccn_vs_main": {
+        "before": 2.609,
+        "after": 2.258,
+        "delta": -0.351
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/objection-callbacks",
+      "sha": "c4945ec0437ed8041cab949197c189b148daf67e",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/40phasing/30objection_callbacks/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/40phasing/30objection_callbacks"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/40phasing/30objection_callbacks"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 134,
+        "test_golden_loc": 44,
+        "source_loc": 141
+      },
+      "vs_main": {
+        "test_code_loc": 134,
+        "test_golden_loc": 44,
+        "source_loc": 141
+      },
+      "ccn_own": {
+        "before": 4.794,
+        "after": 4.395,
+        "delta": -0.399
+      },
+      "ccn_vs_main": {
+        "before": 4.794,
+        "after": 4.395,
+        "delta": -0.399
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/push-driver-sequencer",
+      "sha": "9d3507e772b21e31791aaa4a9cd5279f01e60e90",
+      "parent": "fix/sequencer-rsp-export",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/03push"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/03push",
+        "tests/tests/uvm-systemc/unit_tests/30seq/04rsp_export"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 158,
+        "test_golden_loc": 19,
+        "source_loc": 202
+      },
+      "vs_main": {
+        "test_code_loc": 290,
+        "test_golden_loc": 35,
+        "source_loc": 233
+      },
+      "ccn_own": {
+        "before": 1,
+        "after": 1.091,
+        "delta": 0.091
+      },
+      "ccn_vs_main": {
+        "before": 2.924,
+        "after": 2.72,
+        "delta": -0.204
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/random-seed",
+      "sha": "0814dcb4ce6163e808058c04057e01423a7e5866",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/02weighted_arbitration/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/02weighted_arbitration"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/02weighted_arbitration"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 482,
+        "test_golden_loc": 52,
+        "source_loc": 163
+      },
+      "vs_main": {
+        "test_code_loc": 482,
+        "test_golden_loc": 52,
+        "source_loc": 163
+      },
+      "ccn_own": {
+        "before": 3.169,
+        "after": 3.077,
+        "delta": -0.092
+      },
+      "ccn_vs_main": {
+        "before": 3.169,
+        "after": 3.077,
+        "delta": -0.092
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/reg-backdoor-access",
+      "sha": "95f2f76248ade6664c6b2c4fdd1bd3b4ace56fe5",
+      "parent": "feature/reg-built-in-sequences",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access",
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/01built_in",
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/02faults"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 280,
+        "test_golden_loc": 81,
+        "source_loc": 76
+      },
+      "vs_main": {
+        "test_code_loc": 935,
+        "test_golden_loc": 373,
+        "source_loc": 2269
+      },
+      "ccn_own": {
+        "before": 3.739,
+        "after": 3.892,
+        "delta": 0.153
+      },
+      "ccn_vs_main": {
+        "before": 4.701,
+        "after": 4.861,
+        "delta": 0.16
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/reg-built-in-sequences",
+      "sha": "a895010087d9f42a5b72499169746f3eff441148",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/01built_in/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/02faults/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/reg_seq_tb.h"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/01built_in",
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/02faults"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/01built_in",
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/02faults"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 655,
+        "test_golden_loc": 292,
+        "source_loc": 2193
+      },
+      "vs_main": {
+        "test_code_loc": 655,
+        "test_golden_loc": 292,
+        "source_loc": 2193
+      },
+      "ccn_own": {
+        "before": 4.732,
+        "after": 4.817,
+        "delta": 0.085
+      },
+      "ccn_vs_main": {
+        "before": 4.732,
+        "after": 4.817,
+        "delta": 0.085
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/reg-randomize",
+      "sha": "5611ed5ee064a8cc18a9136d259e8559bf375036",
+      "parent": "feature/random-seed",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30randomize/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30randomize"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/02weighted_arbitration",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order",
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30randomize"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 535,
+        "test_golden_loc": 30,
+        "source_loc": 349
+      },
+      "vs_main": {
+        "test_code_loc": 1017,
+        "test_golden_loc": 82,
+        "source_loc": 512
+      },
+      "ccn_own": {
+        "before": 4.093,
+        "after": 3.979,
+        "delta": -0.114
+      },
+      "ccn_vs_main": {
+        "before": 3.902,
+        "after": 3.787,
+        "delta": -0.115
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/reg-seq-seed",
+      "sha": "8d343ce8072b4ae2b7a8aafb7bd74c2088f427bc",
+      "parent": "feature/reg-built-in-sequences",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/02randval_seed/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/02randval_seed"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/01random_seed",
+        "tests/tests/uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/01built_in",
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/02faults",
+        "tests/tests/uvm-systemc/unit_tests/70regs/40sequences/02randval_seed"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 384,
+        "test_golden_loc": 68,
+        "source_loc": 199
+      },
+      "vs_main": {
+        "test_code_loc": 1039,
+        "test_golden_loc": 340,
+        "source_loc": 2387
+      },
+      "ccn_own": {
+        "before": 3.667,
+        "after": 3.58,
+        "delta": -0.087
+      },
+      "ccn_vs_main": {
+        "before": 4.264,
+        "after": 4.358,
+        "delta": 0.094
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/reg-transaction-order-policy",
+      "sha": "c55a991369b76cb94b74bbb65d09cd230dae77d9",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/40order_policy"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 295,
+        "test_golden_loc": 52,
+        "source_loc": 200
+      },
+      "vs_main": {
+        "test_code_loc": 295,
+        "test_golden_loc": 52,
+        "source_loc": 200
+      },
+      "ccn_own": {
+        "before": 5.091,
+        "after": 4.966,
+        "delta": -0.125
+      },
+      "ccn_vs_main": {
+        "before": 5.091,
+        "after": 4.966,
+        "delta": -0.125
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/sequence-randomization",
+      "sha": "49a70541f4d44af08d19baaedb5a1735ddbd35d2",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/05randomize"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/05randomize"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 372,
+        "test_golden_loc": 81,
+        "source_loc": 186
+      },
+      "vs_main": {
+        "test_code_loc": 372,
+        "test_golden_loc": 81,
+        "source_loc": 186
+      },
+      "ccn_own": {
+        "before": 2.47,
+        "after": 2.468,
+        "delta": -0.002
+      },
+      "ccn_vs_main": {
+        "before": 2.47,
+        "after": 2.468,
+        "delta": -0.002
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/tlm-fifos-comparators",
+      "sha": "0164557ae6e5b5af7d07286eedfc18ddf0357a5f",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo/test.cpp",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo",
+        "tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 567,
+        "test_golden_loc": 105,
+        "source_loc": 823
+      },
+      "vs_main": {
+        "test_code_loc": 567,
+        "test_golden_loc": 105,
+        "source_loc": 823
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/tlm-req-rsp-channel-exports",
+      "sha": "5950e23d2de0307b9b1727604dc0a4889fcc973f",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 259,
+        "test_golden_loc": 56,
+        "source_loc": 186
+      },
+      "vs_main": {
+        "test_code_loc": 259,
+        "test_golden_loc": 56,
+        "source_loc": 186
+      },
+      "ccn_own": {
+        "before": 1,
+        "after": 1.077,
+        "delta": 0.077
+      },
+      "ccn_vs_main": {
+        "before": 1,
+        "after": 1.077,
+        "delta": 0.077
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/transaction-recording",
+      "sha": "7f61e2fe81c5a59f1cdd81837d46cfa4a435b6ec",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/14recording/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/14recording"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/14recording"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 224,
+        "test_golden_loc": 114,
+        "source_loc": 2391
+      },
+      "vs_main": {
+        "test_code_loc": 224,
+        "test_golden_loc": 114,
+        "source_loc": 2391
+      },
+      "ccn_own": {
+        "before": 1.575,
+        "after": 1.872,
+        "delta": 0.297
+      },
+      "ccn_vs_main": {
+        "before": 1.575,
+        "after": 1.872,
+        "delta": 0.297
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/uvm-barrier",
+      "sha": "cde2b9aa62c97847829dc4a409806f51bee054cc",
+      "parent": "feature/uvm-pool",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/11barrier/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/11barrier"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/10pool",
+        "tests/tests/uvm-systemc/unit_tests/00basic/11barrier"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 136,
+        "test_golden_loc": 45,
+        "source_loc": 359
+      },
+      "vs_main": {
+        "test_code_loc": 275,
+        "test_golden_loc": 87,
+        "source_loc": 894
+      },
+      "ccn_own": null,
+      "ccn_vs_main": {
+        "before": 1.556,
+        "after": 1.641,
+        "delta": 0.085
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/uvm-heartbeat",
+      "sha": "2d83788ebd4e3a3b51aa43d4804bff20c8120e81",
+      "parent": "feature/objection-callbacks",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/12heartbeat",
+        "tests/tests/uvm-systemc/unit_tests/40phasing/30objection_callbacks"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 218,
+        "test_golden_loc": 78,
+        "source_loc": 677
+      },
+      "vs_main": {
+        "test_code_loc": 352,
+        "test_golden_loc": 122,
+        "source_loc": 818
+      },
+      "ccn_own": null,
+      "ccn_vs_main": {
+        "before": 4.794,
+        "after": 4.22,
+        "delta": -0.574
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/uvm-pool",
+      "sha": "174aa6069c1e9b770b40511b54ee6d48db303934",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/10pool/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/10pool"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/10pool"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 139,
+        "test_golden_loc": 42,
+        "source_loc": 535
+      },
+      "vs_main": {
+        "test_code_loc": 139,
+        "test_golden_loc": 42,
+        "source_loc": 535
+      },
+      "ccn_own": {
+        "before": 1.556,
+        "after": 1.571,
+        "delta": 0.015
+      },
+      "ccn_vs_main": {
+        "before": 1.556,
+        "after": 1.571,
+        "delta": 0.015
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "feature/uvm-sequence-library",
+      "sha": "67336eb9f47024e0f1e6061b8bb8456ea2336fe3",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/02sequence_library/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/02sequence_library"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/02sequence_library"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 419,
+        "test_golden_loc": 94,
+        "source_loc": 972
+      },
+      "vs_main": {
+        "test_code_loc": 419,
+        "test_golden_loc": 94,
+        "source_loc": 972
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/component-schedule-lifetime",
+      "sha": "879c015eacc3db0846e6c5a531c143a5d192e990",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/40phasing/20component_lifetime/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/40phasing/20component_lifetime"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/40phasing/20component_lifetime"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 92,
+        "test_golden_loc": 17,
+        "source_loc": 22
+      },
+      "vs_main": {
+        "test_code_loc": 92,
+        "test_golden_loc": 17,
+        "source_loc": 22
+      },
+      "ccn_own": {
+        "before": 1.602,
+        "after": 1.634,
+        "delta": 0.032
+      },
+      "ccn_vs_main": {
+        "before": 1.602,
+        "after": 1.634,
+        "delta": 0.032
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/config-db-exists",
+      "sha": "1013c1956c8cfe03871c6d6ec37217a5b30de2f6",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/03config_db_exists/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/03config_db_exists"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/03config_db_exists"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 129,
+        "test_golden_loc": 27,
+        "source_loc": 4
+      },
+      "vs_main": {
+        "test_code_loc": 129,
+        "test_golden_loc": 27,
+        "source_loc": 4
+      },
+      "ccn_own": {
+        "before": 4.222,
+        "after": 4.333,
+        "delta": 0.111
+      },
+      "ccn_vs_main": {
+        "before": 4.222,
+        "after": 4.333,
+        "delta": 0.111
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/fifo-reg-golden",
+      "sha": "ed06a53c31a0f439e07c0bda2a7614ae9d284d9a",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 19,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 19,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/global-forward-declarations",
+      "sha": "0ae0ff273d160e26869ac73760ab09ef62e57cbf",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/06global_names"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 48,
+        "test_golden_loc": 4,
+        "source_loc": 12
+      },
+      "vs_main": {
+        "test_code_loc": 48,
+        "test_golden_loc": 4,
+        "source_loc": 12
+      },
+      "ccn_own": {
+        "before": 1.273,
+        "after": 1.273,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 1.273,
+        "after": 1.273,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/hdl-type-mismatch-message",
+      "sha": "6d0044e90283ff400b00fb123310e0829c7f4484",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/30type_mismatch/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/30type_mismatch"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/30bkdr/30type_mismatch"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 78,
+        "test_golden_loc": 22,
+        "source_loc": 21
+      },
+      "vs_main": {
+        "test_code_loc": 78,
+        "test_golden_loc": 22,
+        "source_loc": 21
+      },
+      "ccn_own": {
+        "before": 9.4,
+        "after": 8,
+        "delta": -1.4
+      },
+      "ccn_vs_main": {
+        "before": 9.4,
+        "after": 8,
+        "delta": -1.4
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/phase-schedule-order",
+      "sha": "ae77928221d3feae9361c2af7689454aecadd5c8",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 5,
+        "source_loc": 23
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 5,
+        "source_loc": 23
+      },
+      "ccn_own": {
+        "before": 6.37,
+        "after": 6.273,
+        "delta": -0.097
+      },
+      "ccn_vs_main": {
+        "before": 6.37,
+        "after": 6.273,
+        "delta": -0.097
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/re-match-search",
+      "sha": "36483c08d50ddcc32a47e4c52e226f4f7c126875",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/04re_match/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/04re_match"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/04re_match"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 158,
+        "test_golden_loc": 27,
+        "source_loc": 23
+      },
+      "vs_main": {
+        "test_code_loc": 158,
+        "test_golden_loc": 27,
+        "source_loc": 23
+      },
+      "ccn_own": {
+        "before": 3.897,
+        "after": 3.931,
+        "delta": 0.034
+      },
+      "ccn_vs_main": {
+        "before": 3.897,
+        "after": 3.931,
+        "delta": 0.034
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/reg-compare-mismatch-test",
+      "sha": "ba4cbddd9b342bfaff951cd56437fc4445caeb55",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 1,
+        "test_golden_loc": 27,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 1,
+        "test_golden_loc": 27,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/reg-data-width-128",
+      "sha": "c137759bd5d8c1f361a9a72d538ea2ed8e0d34eb",
+      "parent": "fix/reg-field-full-width",
+      "adds_test_own": false,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/01fields/20full_width"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 10,
+        "test_golden_loc": 8,
+        "source_loc": 4
+      },
+      "vs_main": {
+        "test_code_loc": 120,
+        "test_golden_loc": 25,
+        "source_loc": 15
+      },
+      "ccn_own": {
+        "before": 2.865,
+        "after": 2.865,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 4.03,
+        "after": 4.03,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/reg-deterministic-order",
+      "sha": "d7af0781dc5411bd0c17353331accf11b7cb53a8",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/02regs/30creation_order"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 193,
+        "test_golden_loc": 28,
+        "source_loc": 53
+      },
+      "vs_main": {
+        "test_code_loc": 193,
+        "test_golden_loc": 28,
+        "source_loc": 53
+      },
+      "ccn_own": {
+        "before": 3.289,
+        "after": 3.175,
+        "delta": -0.114
+      },
+      "ccn_vs_main": {
+        "before": 3.289,
+        "after": 3.175,
+        "delta": -0.114
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/reg-field-full-width",
+      "sha": "142b260b9bf014d6d96dd2e1f380af2fa9ab7e29",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/01fields/20full_width/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/01fields/20full_width"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/01fields/20full_width"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 110,
+        "test_golden_loc": 17,
+        "source_loc": 11
+      },
+      "vs_main": {
+        "test_code_loc": 110,
+        "test_golden_loc": 17,
+        "source_loc": 11
+      },
+      "ccn_own": {
+        "before": 5.413,
+        "after": 5.413,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 5.413,
+        "after": 5.413,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/reg-map-clone",
+      "sha": "e969e92cf6d7ee072f67dc0e919e3bf4765ef516",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/03maps/10clone/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/03maps/10clone"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/03maps/10clone"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 95,
+        "test_golden_loc": 22,
+        "source_loc": 4
+      },
+      "vs_main": {
+        "test_code_loc": 95,
+        "test_golden_loc": 22,
+        "source_loc": 4
+      },
+      "ccn_own": {
+        "before": 5.167,
+        "after": 5.167,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 5.167,
+        "after": 5.167,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/reg-map-internal-names",
+      "sha": "a2e326f02dd74f38ca6dee4d03c81c6c79526d53",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/05factory_reg_rw/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/05factory_reg_rw"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/05factory_reg_rw"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 66,
+        "test_golden_loc": 14,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 66,
+        "test_golden_loc": 14,
+        "source_loc": 0
+      },
+      "ccn_own": {
+        "before": 5.167,
+        "after": 5.308,
+        "delta": 0.141
+      },
+      "ccn_vs_main": {
+        "before": 5.167,
+        "after": 5.308,
+        "delta": 0.141
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/reg-map-small-memory",
+      "sha": "302a443cdbb773a4d7ce349b08443f7d81d70f3f",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/05mem/30stride/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/05mem/30stride"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/70regs/05mem/30stride"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 99,
+        "test_golden_loc": 14,
+        "source_loc": 38
+      },
+      "vs_main": {
+        "test_code_loc": 99,
+        "test_golden_loc": 14,
+        "source_loc": 38
+      },
+      "ccn_own": {
+        "before": 5.091,
+        "after": 5.036,
+        "delta": -0.055
+      },
+      "ccn_vs_main": {
+        "before": 5.091,
+        "after": 5.036,
+        "delta": -0.055
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/resource-pool-spell-check",
+      "sha": "be58442ad606ca22141465a54784092178b7b9a8",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02resource_read_by_name/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02resource_read_by_name"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02resource_read_by_name"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 76,
+        "test_golden_loc": 14,
+        "source_loc": 57
+      },
+      "vs_main": {
+        "test_code_loc": 76,
+        "test_golden_loc": 14,
+        "source_loc": 57
+      },
+      "ccn_own": {
+        "before": 3.667,
+        "after": 4.074,
+        "delta": 0.407
+      },
+      "ccn_vs_main": {
+        "before": 3.667,
+        "after": 4.074,
+        "delta": 0.407
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/sequencer-killed-requests",
+      "sha": "ce20f0e2cce7a3e25b88ffbcf94ebe29fa175348",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/01lock_zombie/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/01lock_zombie"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/01lock_zombie"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 184,
+        "test_golden_loc": 24,
+        "source_loc": 101
+      },
+      "vs_main": {
+        "test_code_loc": 184,
+        "test_golden_loc": 24,
+        "source_loc": 101
+      },
+      "ccn_own": {
+        "before": 3.196,
+        "after": 3.25,
+        "delta": 0.054
+      },
+      "ccn_vs_main": {
+        "before": 3.196,
+        "after": 3.25,
+        "delta": 0.054
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/sequencer-rsp-export",
+      "sha": "6b5819930a528dc68d0ee673ba1cfc5da3a8013a",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/04rsp_export/test.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/04rsp_export"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/tests/uvm-systemc/unit_tests/30seq/04rsp_export"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 132,
+        "test_golden_loc": 16,
+        "source_loc": 31
+      },
+      "vs_main": {
+        "test_code_loc": 132,
+        "test_golden_loc": 16,
+        "source_loc": 31
+      },
+      "ccn_own": {
+        "before": 2.954,
+        "after": 2.939,
+        "delta": -0.015
+      },
+      "ccn_vs_main": {
+        "before": 2.954,
+        "after": 2.939,
+        "delta": -0.015
+      }
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/ubus-portable-readback",
+      "sha": "db68776eeb2b11a0869ad961189ba6414b8a8bea",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 10,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 10,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "uvm-systemc",
+      "branch": "fix/uvm-reg-set-parent",
+      "sha": "82d70825f5949961cf844f2876c8aefc86a08424",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 2
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 2
+      },
+      "ccn_own": {
+        "before": 3.721,
+        "after": 3.721,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 3.721,
+        "after": 3.721,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "feature/array-reductions",
+      "sha": "b82ea0d921e23e08c75b2b482a2b2e04b00fd5cd",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 4,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 82,
+        "test_golden_loc": 0,
+        "source_loc": 86
+      },
+      "vs_main": {
+        "test_code_loc": 82,
+        "test_golden_loc": 0,
+        "source_loc": 86
+      },
+      "ccn_own": {
+        "before": 1.6,
+        "after": 1.389,
+        "delta": -0.211
+      },
+      "ccn_vs_main": {
+        "before": 1.6,
+        "after": 1.389,
+        "delta": -0.211
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "feature/rand-mode",
+      "sha": "d5dbe49c14da983da0fff96238476999fd73ec58",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 2,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 89,
+        "test_golden_loc": 0,
+        "source_loc": 77
+      },
+      "vs_main": {
+        "test_code_loc": 89,
+        "test_golden_loc": 0,
+        "source_loc": 77
+      },
+      "ccn_own": {
+        "before": 1.087,
+        "after": 1.189,
+        "delta": 0.102
+      },
+      "ccn_vs_main": {
+        "before": 1.087,
+        "after": 1.189,
+        "delta": 0.102
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "feature/randc",
+      "sha": "9c20b61f54d6b9231d2c8836b3ae16f5db845107",
+      "parent": "fix/vector-randomization",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "crave/tests/core/test_Randc.cpp",
+        "crave/tests/experimental/test_ExperimentalRandc.cpp",
+        "crave/tests/experimental/test_ExperimentalSystemC.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 60,
+      "stubs_touched": [
+        "crave/tests/sc_main_stub.cpp"
+      ],
+      "own": {
+        "test_code_loc": 1397,
+        "test_golden_loc": 0,
+        "source_loc": 1005
+      },
+      "vs_main": {
+        "test_code_loc": 1946,
+        "test_golden_loc": 0,
+        "source_loc": 1678
+      },
+      "ccn_own": {
+        "before": 1.589,
+        "after": 1.879,
+        "delta": 0.29
+      },
+      "ccn_vs_main": {
+        "before": 1.588,
+        "after": 1.822,
+        "delta": 0.234
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "feature/randomize-callbacks",
+      "sha": "0624d189fda489954e6cef04663b7da8ab59d495",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 2,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 74,
+        "test_golden_loc": 0,
+        "source_loc": 46
+      },
+      "vs_main": {
+        "test_code_loc": 74,
+        "test_golden_loc": 0,
+        "source_loc": 46
+      },
+      "ccn_own": {
+        "before": 1.923,
+        "after": 1.933,
+        "delta": 0.01
+      },
+      "ccn_vs_main": {
+        "before": 1.923,
+        "after": 1.933,
+        "delta": 0.01
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "feature/randomize-callbacks-rand-mode",
+      "sha": "72abe783f6796444002153f5839ce878eb5821bb",
+      "parent": "feature/rand-mode",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 3,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 91,
+        "test_golden_loc": 0,
+        "source_loc": 53
+      },
+      "vs_main": {
+        "test_code_loc": 180,
+        "test_golden_loc": 0,
+        "source_loc": 130
+      },
+      "ccn_own": {
+        "before": 1.926,
+        "after": 2,
+        "delta": 0.074
+      },
+      "ccn_vs_main": {
+        "before": 1.429,
+        "after": 1.527,
+        "delta": 0.098
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "feature/sv-signedness",
+      "sha": "73c8ecfa9b1448bc95219467747302d0609655ab",
+      "parent": "fix/bool-integer-promotion",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "crave/tests/core/test_SvSignedness.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 7,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 240,
+        "test_golden_loc": 0,
+        "source_loc": 390
+      },
+      "vs_main": {
+        "test_code_loc": 437,
+        "test_golden_loc": 0,
+        "source_loc": 482
+      },
+      "ccn_own": {
+        "before": 1.641,
+        "after": 2.24,
+        "delta": 0.599
+      },
+      "ccn_vs_main": {
+        "before": 1.658,
+        "after": 2.204,
+        "delta": 0.546
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "fix/bdd-solver-odr",
+      "sha": "49da55ab66dc898aa4b77eda559e7c03b3cfc9ea",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "crave/tests/core/test_BddSampler.cpp",
+        "crave/tests/sysc/process_stability.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 11,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 415,
+        "test_golden_loc": 0,
+        "source_loc": 570
+      },
+      "vs_main": {
+        "test_code_loc": 415,
+        "test_golden_loc": 0,
+        "source_loc": 570
+      },
+      "ccn_own": {
+        "before": 1.779,
+        "after": 1.723,
+        "delta": -0.056
+      },
+      "ccn_vs_main": {
+        "before": 1.779,
+        "after": 1.723,
+        "delta": -0.056
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "fix/bool-integer-promotion",
+      "sha": "06c6cdf812138176ecc7cd247bedeac324b6ffec",
+      "parent": "fix/if-then-else-integer-operands",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 3,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 87,
+        "test_golden_loc": 0,
+        "source_loc": 41
+      },
+      "vs_main": {
+        "test_code_loc": 197,
+        "test_golden_loc": 0,
+        "source_loc": 95
+      },
+      "ccn_own": {
+        "before": 1.442,
+        "after": 1.463,
+        "delta": 0.021
+      },
+      "ccn_vs_main": {
+        "before": 1.587,
+        "after": 1.771,
+        "delta": 0.184
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "fix/cudd-without-autotools",
+      "sha": "cfa0d67211337d0c6e9bc78c508d80e75f090348",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "crave",
+      "branch": "fix/cxx17-clang-libcxx",
+      "sha": "9618585a396b543fd1e0c76dde0056a314261eac",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 57
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 57
+      },
+      "ccn_own": {
+        "before": 2.041,
+        "after": 2.061,
+        "delta": 0.02
+      },
+      "ccn_vs_main": {
+        "before": 2.041,
+        "after": 2.061,
+        "delta": 0.02
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "fix/default-dist-bdd",
+      "sha": "a712ee8c216308b9f08a8975d06847cc477427ca",
+      "parent": "fix/bdd-solver-odr",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 8,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 153,
+        "test_golden_loc": 0,
+        "source_loc": 57
+      },
+      "vs_main": {
+        "test_code_loc": 568,
+        "test_golden_loc": 0,
+        "source_loc": 627
+      },
+      "ccn_own": {
+        "before": 1.784,
+        "after": 1.828,
+        "delta": 0.044
+      },
+      "ccn_vs_main": {
+        "before": 1.601,
+        "after": 1.63,
+        "delta": 0.029
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "fix/find-uvm-systemc",
+      "sha": "a5fae78b40b809e435245813bc8638bc4c070adb",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "crave",
+      "branch": "fix/if-then-else-integer-operands",
+      "sha": "826ec5e5d616decc5f0967b25e6f128c53c5a6e5",
+      "parent": "fix/logical-operators-on-integers",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 4,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 72,
+        "test_golden_loc": 0,
+        "source_loc": 18
+      },
+      "vs_main": {
+        "test_code_loc": 114,
+        "test_golden_loc": 0,
+        "source_loc": 58
+      },
+      "ccn_own": {
+        "before": 1.733,
+        "after": 1.781,
+        "delta": 0.048
+      },
+      "ccn_vs_main": {
+        "before": 1.587,
+        "after": 1.766,
+        "delta": 0.179
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "fix/inside-systemc-types",
+      "sha": "ed0101b1b2fbcb4f87a504b5d1dffb219dbd133d",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 2,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 33,
+        "test_golden_loc": 0,
+        "source_loc": 28
+      },
+      "vs_main": {
+        "test_code_loc": 33,
+        "test_golden_loc": 0,
+        "source_loc": 28
+      },
+      "ccn_own": {
+        "before": 1.396,
+        "after": 1.396,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 1.396,
+        "after": 1.396,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "fix/installed-package-config",
+      "sha": "5f253984dbcd3f9d82ae71e2020548cb57c342e8",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "crave",
+      "branch": "fix/logical-operators-on-integers",
+      "sha": "9661da26c07a33040d422c686349ca4b4d7b4322",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 2,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 42,
+        "test_golden_loc": 0,
+        "source_loc": 40
+      },
+      "vs_main": {
+        "test_code_loc": 42,
+        "test_golden_loc": 0,
+        "source_loc": 40
+      },
+      "ccn_own": {
+        "before": 1.061,
+        "after": 1.365,
+        "delta": 0.304
+      },
+      "ccn_vs_main": {
+        "before": 1.061,
+        "after": 1.365,
+        "delta": 0.304
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "fix/macos-shared-systemc",
+      "sha": "8ff2d43d8e3c5d628e19cb99c4f319c89f51f838",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [
+        "crave/tests/sc_main_stub.cpp"
+      ],
+      "own": {
+        "test_code_loc": 34,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 34,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "crave",
+      "branch": "fix/metasmt-cxx-standard",
+      "sha": "6ad9020089b1438db02dfa2897d28f5ef97e941c",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "crave",
+      "branch": "fix/mixed-sign-division",
+      "sha": "b6391522c62919b93d8856c90944abb50e45afdb",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 1,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 39,
+        "test_golden_loc": 0,
+        "source_loc": 41
+      },
+      "vs_main": {
+        "test_code_loc": 39,
+        "test_golden_loc": 0,
+        "source_loc": 41
+      },
+      "ccn_own": {
+        "before": 1.598,
+        "after": 1.767,
+        "delta": 0.169
+      },
+      "ccn_vs_main": {
+        "before": 1.598,
+        "after": 1.767,
+        "delta": 0.169
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "fix/system-boost",
+      "sha": "e1a36607c11d74279cc215656d4152a6ab8e73c4",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "crave",
+      "branch": "fix/systemc-tests-not-built",
+      "sha": "01438015714ad109a18c43aec2b9cccd069db034",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "crave",
+      "branch": "fix/systemc-types-in-dist",
+      "sha": "f7ead34bcddf3cd3d86e6d63a6e76306dd54ca46",
+      "parent": "fix/inside-systemc-types",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "crave/tests/experimental/test_ExperimentalSystemC.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 10,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 225,
+        "test_golden_loc": 0,
+        "source_loc": 88
+      },
+      "vs_main": {
+        "test_code_loc": 258,
+        "test_golden_loc": 0,
+        "source_loc": 116
+      },
+      "ccn_own": {
+        "before": 1.381,
+        "after": 1.386,
+        "delta": 0.005
+      },
+      "ccn_vs_main": {
+        "before": 1.381,
+        "after": 1.386,
+        "delta": 0.005
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "fix/ubus-driver-stack",
+      "sha": "0978f92a13c32b601fa3b9571bde2d67f5e4bb9f",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "crave",
+      "branch": "fix/vector-randomization",
+      "sha": "def520b811c27d94a85efca46a415d49b00aaa3a",
+      "parent": "fix/bdd-solver-odr",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 6,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 134,
+        "test_golden_loc": 0,
+        "source_loc": 104
+      },
+      "vs_main": {
+        "test_code_loc": 549,
+        "test_golden_loc": 0,
+        "source_loc": 674
+      },
+      "ccn_own": {
+        "before": 1.989,
+        "after": 2.179,
+        "delta": 0.19
+      },
+      "ccn_vs_main": {
+        "before": 1.882,
+        "after": 1.896,
+        "delta": 0.014
+      }
+    },
+    {
+      "project": "crave",
+      "branch": "fix/z3-clang-build",
+      "sha": "9743d0776532f830430c4b0bad5fce023b2470a2",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "fc4sc",
+      "branch": "feature/cmake-ci",
+      "sha": "bfe25e28118c4218c1285d9612a2283481bec13a",
+      "parent": "fix/illegal-bin-rethrow",
+      "adds_test_own": false,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 17
+      },
+      "vs_main": {
+        "test_code_loc": 59,
+        "test_golden_loc": 0,
+        "source_loc": 19
+      },
+      "ccn_own": {
+        "before": 2.209,
+        "after": 2.209,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 2.209,
+        "after": 2.209,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "feature/covergroup-options-methods",
+      "sha": "f480efba81631030810d3ee6318b6e7e5e69cb7b",
+      "parent": "feature/cmake-ci",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/cvp_get_coverage_test.cpp",
+        "test/fc4sc/detect_overlap_test.cpp",
+        "test/fc4sc/set_inst_name_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 9,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 456,
+        "test_golden_loc": 0,
+        "source_loc": 210
+      },
+      "vs_main": {
+        "test_code_loc": 515,
+        "test_golden_loc": 0,
+        "source_loc": 229
+      },
+      "ccn_own": {
+        "before": 2.036,
+        "after": 2.139,
+        "delta": 0.103
+      },
+      "ccn_vs_main": {
+        "before": 2.102,
+        "after": 2.183,
+        "delta": 0.081
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "feature/cross-bin-select",
+      "sha": "a713bb6bf86a9f9e83bdeb0847ed7903f4dda698",
+      "parent": "fix/cross-all-hit-bins",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/bin_order_test.cpp",
+        "test/fc4sc/cross_bin_select_test.cpp",
+        "test/fc4sc/cross_get_inst_coverage_counts_test.cpp",
+        "test/fc4sc/cross_order_test.cpp",
+        "test/fc4sc/cross_xml_test.cpp",
+        "test/fc4sc/cvp_get_coverage_test.cpp",
+        "test/fc4sc/detect_overlap_test.cpp",
+        "test/fc4sc/merge_instances_test.cpp",
+        "test/fc4sc/merged_cvp_coverage_test.cpp",
+        "test/fc4sc/set_inst_name_test.cpp",
+        "test/fc4sc/wildcard_bin_test.cpp",
+        "test/fc4sc/xml_escape_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 44,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 2071,
+        "test_golden_loc": 0,
+        "source_loc": 1578
+      },
+      "vs_main": {
+        "test_code_loc": 2837,
+        "test_golden_loc": 0,
+        "source_loc": 2351
+      },
+      "ccn_own": {
+        "before": 2.225,
+        "after": 2.824,
+        "delta": 0.599
+      },
+      "ccn_vs_main": {
+        "before": 2.076,
+        "after": 2.824,
+        "delta": 0.748
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "feature/default-bins",
+      "sha": "049d660f5d0bfd7a9cc93cf17c5e1aec69c6346a",
+      "parent": "feature/transition-bins",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/default_bin_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 6,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 247,
+        "test_golden_loc": 0,
+        "source_loc": 337
+      },
+      "vs_main": {
+        "test_code_loc": 874,
+        "test_golden_loc": 0,
+        "source_loc": 1077
+      },
+      "ccn_own": {
+        "before": 2.407,
+        "after": 2.422,
+        "delta": 0.015
+      },
+      "ccn_vs_main": {
+        "before": 2.209,
+        "after": 2.422,
+        "delta": 0.213
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "feature/merge-instances",
+      "sha": "aa571f1771f41ef2203053457a182c647c9d0a6d",
+      "parent": "feature/cmake-ci",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/merge_instances_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 6,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 200,
+        "test_golden_loc": 0,
+        "source_loc": 225
+      },
+      "vs_main": {
+        "test_code_loc": 259,
+        "test_golden_loc": 0,
+        "source_loc": 244
+      },
+      "ccn_own": {
+        "before": 2.125,
+        "after": 2.528,
+        "delta": 0.403
+      },
+      "ccn_vs_main": {
+        "before": 2.061,
+        "after": 2.217,
+        "delta": 0.156
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "feature/transition-bins",
+      "sha": "4ac3c1e0997d9a36b1483d19f407901111905170",
+      "parent": "feature/cmake-ci",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/transition_bin_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 18,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 568,
+        "test_golden_loc": 0,
+        "source_loc": 721
+      },
+      "vs_main": {
+        "test_code_loc": 627,
+        "test_golden_loc": 0,
+        "source_loc": 740
+      },
+      "ccn_own": {
+        "before": 2.209,
+        "after": 2.407,
+        "delta": 0.198
+      },
+      "ccn_vs_main": {
+        "before": 2.209,
+        "after": 2.407,
+        "delta": 0.198
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "feature/wildcard-bins",
+      "sha": "b1bfceb81142185256ac2ca1aca3b68b144d19ac",
+      "parent": "feature/cmake-ci",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/wildcard_bin_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 9,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 198,
+        "test_golden_loc": 0,
+        "source_loc": 240
+      },
+      "vs_main": {
+        "test_code_loc": 257,
+        "test_golden_loc": 0,
+        "source_loc": 259
+      },
+      "ccn_own": {
+        "before": 1.846,
+        "after": 3.524,
+        "delta": 1.678
+      },
+      "ccn_vs_main": {
+        "before": 2.209,
+        "after": 2.735,
+        "delta": 0.526
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/cross-all-hit-bins",
+      "sha": "3670e71e33068376732f88f15b803d14d50f66da",
+      "parent": "feature/transition-bins",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/cross_all_hit_bins_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 2,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 139,
+        "test_golden_loc": 0,
+        "source_loc": 47
+      },
+      "vs_main": {
+        "test_code_loc": 766,
+        "test_golden_loc": 0,
+        "source_loc": 783
+      },
+      "ccn_own": {
+        "before": 2.256,
+        "after": 2.29,
+        "delta": 0.034
+      },
+      "ccn_vs_main": {
+        "before": 2.206,
+        "after": 2.41,
+        "delta": 0.204
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/cross-bin-names",
+      "sha": "c8a829815429b63a985fae98957ee33c70482210",
+      "parent": "fix/cross-xml-bins",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 1,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 37,
+        "test_golden_loc": 0,
+        "source_loc": 7
+      },
+      "vs_main": {
+        "test_code_loc": 273,
+        "test_golden_loc": 0,
+        "source_loc": 79
+      },
+      "ccn_own": {
+        "before": 4.833,
+        "after": 5,
+        "delta": 0.167
+      },
+      "ccn_vs_main": {
+        "before": 3.25,
+        "after": 4,
+        "delta": 0.75
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/cross-inst-coverage-counts",
+      "sha": "332826b741747cddc5cc51a6c2dab1129db7c1e8",
+      "parent": "feature/cmake-ci",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/cross_get_inst_coverage_counts_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 2,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 103,
+        "test_golden_loc": 0,
+        "source_loc": 2
+      },
+      "vs_main": {
+        "test_code_loc": 162,
+        "test_golden_loc": 0,
+        "source_loc": 21
+      },
+      "ccn_own": {
+        "before": 2.192,
+        "after": 2.231,
+        "delta": 0.039
+      },
+      "ccn_vs_main": {
+        "before": 2.206,
+        "after": 2.213,
+        "delta": 0.007
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/cross-order",
+      "sha": "3ca14ca87bf1a575abe4fb17915ee9cada6d67f8",
+      "parent": "feature/cmake-ci",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/bin_order_test.cpp",
+        "test/fc4sc/cross_order_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 2,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 206,
+        "test_golden_loc": 0,
+        "source_loc": 24
+      },
+      "vs_main": {
+        "test_code_loc": 265,
+        "test_golden_loc": 0,
+        "source_loc": 43
+      },
+      "ccn_own": {
+        "before": 2.397,
+        "after": 2.378,
+        "delta": -0.019
+      },
+      "ccn_vs_main": {
+        "before": 2.206,
+        "after": 2.199,
+        "delta": -0.007
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/cross-xml-bins",
+      "sha": "691ae519c466d6eaa79a964cbf5faf4e047306ce",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/cross_xml_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 3,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 236,
+        "test_golden_loc": 0,
+        "source_loc": 72
+      },
+      "vs_main": {
+        "test_code_loc": 236,
+        "test_golden_loc": 0,
+        "source_loc": 72
+      },
+      "ccn_own": {
+        "before": 3.25,
+        "after": 3.875,
+        "delta": 0.625
+      },
+      "ccn_vs_main": {
+        "before": 3.25,
+        "after": 3.875,
+        "delta": 0.625
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/cross-xml-no-bins",
+      "sha": "53f0aa58c8e3e7f155b8a17e83e18d416f8c4ad3",
+      "parent": "fix/cross-bin-names",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 1,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 44,
+        "test_golden_loc": 0,
+        "source_loc": 24
+      },
+      "vs_main": {
+        "test_code_loc": 317,
+        "test_golden_loc": 0,
+        "source_loc": 101
+      },
+      "ccn_own": {
+        "before": 5,
+        "after": 5.333,
+        "delta": 0.333
+      },
+      "ccn_vs_main": {
+        "before": 3.25,
+        "after": 4.25,
+        "delta": 1.0
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/gcc-cstdint",
+      "sha": "bc04234334d603f4110d36de9df80210e07d064e",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 1
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 1
+      },
+      "ccn_own": {
+        "before": 1.516,
+        "after": 1.516,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 1.516,
+        "after": 1.516,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/illegal-bin-rethrow",
+      "sha": "dec7a94fd416661fbe4aa52f216028b44f26c2dd",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/illegal_bin_sample_expression_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 1,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 59,
+        "test_golden_loc": 0,
+        "source_loc": 2
+      },
+      "vs_main": {
+        "test_code_loc": 59,
+        "test_golden_loc": 0,
+        "source_loc": 2
+      },
+      "ccn_own": {
+        "before": 2.511,
+        "after": 2.511,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 2.511,
+        "after": 2.511,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/interval-map-end-hint",
+      "sha": "82a6856f5e8003e10db7cacf61290312e3adf1b0",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/interval_map_end_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 1,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 61,
+        "test_golden_loc": 0,
+        "source_loc": 3
+      },
+      "vs_main": {
+        "test_code_loc": 61,
+        "test_golden_loc": 0,
+        "source_loc": 3
+      },
+      "ccn_own": {
+        "before": 2.511,
+        "after": 2.511,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 2.511,
+        "after": 2.511,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/libcxx-build",
+      "sha": "7d082865171be3c58ce04564558551653b72ff57",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 17
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 17
+      },
+      "ccn_own": {
+        "before": 2.026,
+        "after": 2.026,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 2.026,
+        "after": 2.026,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/merged-cvp-coverage",
+      "sha": "b2d2dca487a6770abcbced2c4233f66e7e8a87c5",
+      "parent": "feature/covergroup-options-methods",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/merge_instances_test.cpp",
+        "test/fc4sc/merged_cvp_coverage_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 8,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 326,
+        "test_golden_loc": 0,
+        "source_loc": 262
+      },
+      "vs_main": {
+        "test_code_loc": 841,
+        "test_golden_loc": 0,
+        "source_loc": 490
+      },
+      "ccn_own": {
+        "before": 2.231,
+        "after": 2.613,
+        "delta": 0.382
+      },
+      "ccn_vs_main": {
+        "before": 2.102,
+        "after": 2.294,
+        "delta": 0.192
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/nonstandard-uint",
+      "sha": "19dab21de5eb723151b46029e31bbd6533209f29",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 5,
+        "test_golden_loc": 0,
+        "source_loc": 15
+      },
+      "vs_main": {
+        "test_code_loc": 5,
+        "test_golden_loc": 0,
+        "source_loc": 15
+      },
+      "ccn_own": {
+        "before": 1,
+        "after": 1,
+        "delta": 0
+      },
+      "ccn_vs_main": {
+        "before": 1,
+        "after": 1,
+        "delta": 0
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/ucis-history-self-parent",
+      "sha": "773e201f675d2fc09e806f793f810f70c0d5a0f4",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": {
+        "before": 4,
+        "after": 4,
+        "delta": 0
+      },
+      "ccn_vs_main": {
+        "before": 4,
+        "after": 4,
+        "delta": 0
+      }
+    },
+    {
+      "project": "fc4sc",
+      "branch": "fix/xml-escape-names-comments",
+      "sha": "78b5dc51519ad039c2517bfaa6edd19a82e61fed",
+      "parent": "feature/cmake-ci",
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "test/fc4sc/xml_escape_test.cpp"
+      ],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 2,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 106,
+        "test_golden_loc": 0,
+        "source_loc": 28
+      },
+      "vs_main": {
+        "test_code_loc": 165,
+        "test_golden_loc": 0,
+        "source_loc": 47
+      },
+      "ccn_own": {
+        "before": 4,
+        "after": 4.5,
+        "delta": 0.5
+      },
+      "ccn_vs_main": {
+        "before": 2.209,
+        "after": 2.256,
+        "delta": 0.047
+      }
+    },
+    {
+      "project": "systemc",
+      "branch": "fix/cmake-build-tree-targets",
+      "sha": "f2bc94e592d8feeebce972fd637c1340416a9744",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "systemc",
+      "branch": "fix/signal-default-name",
+      "sha": "ad3d332ca74ab906bf0899850543ae5a0bb70db4",
+      "parent": null,
+      "adds_test_own": true,
+      "adds_test_vs_main": true,
+      "new_test_files_own": [
+        "tests/systemc/communication/sc_signal/default_name/default_name.cpp"
+      ],
+      "new_golden_dirs_own": [
+        "tests/systemc/communication/sc_signal/default_name"
+      ],
+      "new_golden_dirs_vs_main": [
+        "tests/systemc/communication/sc_signal/default_name"
+      ],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 86,
+        "test_golden_loc": 7,
+        "source_loc": 13
+      },
+      "vs_main": {
+        "test_code_loc": 86,
+        "test_golden_loc": 7,
+        "source_loc": 13
+      },
+      "ccn_own": {
+        "before": 1.34,
+        "after": 1.333,
+        "delta": -0.007
+      },
+      "ccn_vs_main": {
+        "before": 1.34,
+        "after": 1.333,
+        "delta": -0.007
+      }
+    },
+    {
+      "project": "systemc",
+      "branch": "fix/simple-cpu-debug-assert",
+      "sha": "0a4793a189cf67e1b3b303d3fc0fa6407d4b4d75",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 4,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "vs_main": {
+        "test_code_loc": 4,
+        "test_golden_loc": 0,
+        "source_loc": 0
+      },
+      "ccn_own": null,
+      "ccn_vs_main": null
+    },
+    {
+      "project": "systemc",
+      "branch": "fix/std-thread-stack-size-test",
+      "sha": "05d0091f519e218bc95bce82c8cecd020e005afc",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 3
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 3
+      },
+      "ccn_own": {
+        "before": 1.111,
+        "after": 1.111,
+        "delta": 0.0
+      },
+      "ccn_vs_main": {
+        "before": 1.111,
+        "after": 1.111,
+        "delta": 0.0
+      }
+    },
+    {
+      "project": "systemc",
+      "branch": "fix/std-thread-unstarted-teardown",
+      "sha": "eb31eb31b3ea2ecee8d280db9bf89e09794421f5",
+      "parent": null,
+      "adds_test_own": false,
+      "adds_test_vs_main": false,
+      "new_test_files_own": [],
+      "new_golden_dirs_own": [],
+      "new_golden_dirs_vs_main": [],
+      "new_test_cases_own": 0,
+      "stubs_touched": [],
+      "own": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 71
+      },
+      "vs_main": {
+        "test_code_loc": 0,
+        "test_golden_loc": 0,
+        "source_loc": 71
+      },
+      "ccn_own": {
+        "before": 1.222,
+        "after": 1.611,
+        "delta": 0.389
+      },
+      "ccn_vs_main": {
+        "before": 1.222,
+        "after": 1.611,
+        "delta": 0.389
+      }
+    }
+  ]
+}

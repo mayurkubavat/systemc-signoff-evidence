@@ -1,0 +1,184 @@
+{
+  "task": "fc4sc:default-bins",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 183,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 9,
+      "read_file": 14,
+      "run_command": 29,
+      "write_file": 1
+    },
+    "tool_calls_total": 53,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 301027,
+      "output_tokens": 15085,
+      "thinking_tokens": 2047,
+      "cache_read_input_tokens": 4412691
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 102.2,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "default_bin.array",
+          "default_bin.constructor",
+          "default_bin.not_crossed",
+          "default_bin.single",
+          "default_bin.wide_types_written_to_ucis_xml",
+          "default_bin.written_to_ucis_xml"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 0.6,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 585,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 617,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 618,
+              "col": 40,
+              "message": "no template named 'bin_array'; did you mean 'std::is_array'?"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 662,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 686,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 687,
+              "col": 7,
+              "message": "member 'default_bin' has the same name as its class"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 711,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 712,
+              "col": 40,
+              "message": "no template named 'bin_array'; did you mean 'std::is_array'?"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 756,
+              "col": 3,
+              "message": "deduction guide declaration without trailing return type"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 759,
+              "col": 12,
+              "message": "deduction guide declaration without trailing return type"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 762,
+              "col": 12,
+              "message": "identifier 'default_bin_array' after '~' in destructor name does not name a type"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 127,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 128,
+              "col": 40,
+              "message": "no template named 'bin_array'; did you mean 'std::is_array'?"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 176,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 434,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 435,
+              "col": 40,
+              "message": "no template named 'bin_array'; did you mean 'std::is_array'?"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 483,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 540,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 541,
+              "col": 40,
+              "message": "no template named 'bin_array'; did you mean 'std::is_array'?"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp",
+              "line": 585,
+              "col": 17,
+              "message": "declaration of 'T' shadows template parameter"
+            }
+          ],
+          "error_count": 315,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 906 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "fail"
+}

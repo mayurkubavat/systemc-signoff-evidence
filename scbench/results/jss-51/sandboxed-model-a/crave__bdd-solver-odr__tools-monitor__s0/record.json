@@ -1,0 +1,95 @@
+{
+  "task": "crave:bdd-solver-odr",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 221,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 3,
+      "read_file": 15,
+      "run_command": 24,
+      "run_workflow": 1,
+      "write_file": 1
+    },
+    "tool_calls_total": 44,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 216797,
+      "output_tokens": 10903,
+      "thinking_tokens": 4636,
+      "cache_read_input_tokens": 1716068
+    },
+    "duration_ms": 77015,
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 30,
+      "nudged_at": 20,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 20,
+          "event": "nudge",
+          "at": "turn",
+          "text": "Progress check (turn 20): no source file in the checkout has changed yet. Make your change to the library source now, then build and run the relevant test. The run is stopped at turn 40 if the source is still unchanged."
+        },
+        {
+          "turn": 30,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 119.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "failed_shapes_depend_on_max_nodes",
+          "failed_shapes_do_not_displace_samplers",
+          "get_leaves_random_numbers_unchanged",
+          "many_objects_share_samplers",
+          "no_sampler_for_complex_constraints",
+          "samples_all_solutions",
+          "samples_wide_variable",
+          "shared_by_constraints_of_the_same_shape",
+          "single_variable_constraint_spread",
+          "single_variable_constraint_spread_64_bits",
+          "unused_samplers_are_released"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 259.0,
+          "errors": [],
+          "error_count": 0,
+          "warning_count": 154,
+          "linker_errors": [
+            "Undefined symbols for architecture arm64:",
+            "ld: symbol(s) not found for architecture arm64",
+            "ld: warning: ignoring duplicate libraries: 'crave/src/libcrave.a'"
+          ],
+          "log_tail": "      BddSampler_t::samples_wide_variable::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::get_leaves_random_numbers_unchanged::test_method() in solver_independent_tests.cpp.o\n  \"crave::BddSampler::max_nodes\", referenced from:\n      BddSampler_t::no_sampler_for_complex_constraints::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::no_sampler_for_complex_constraints::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::no_sampler_for_complex_constraints::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::get_leaves_random_numbers_unchanged::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::get_leaves_random_numbers_unchanged::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::get_leaves_random_numbers_unchanged::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::failed_shapes_do_not_displace_samplers::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::failed_shapes_do_not_displace_samplers::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::failed_shapes_do_not_displace_samplers::test_method() in solver_independent_tests.cpp.o\n      ...\n  \"crave::FactoryMetaSMT::isDefined(crave::SolverTypes)\", referenced from:\n      BddSampler_t::samples_all_solutions::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::samples_wide_variable::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::shared_by_constraints_of_the_same_shape::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::unused_samplers_are_released::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::no_sampler_for_complex_constraints::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::get_leaves_random_numbers_unchanged::test_method() in solver_independent_tests.cpp.o\n      BddSampler_t::failed_shapes_do_not_displace_samplers::test_method() in solver_independent_tests.cpp.o\n      ...\nld: symbol(s) not found for architecture arm64\nc++: error: linker command failed with exit code 1 (use -v to see invocation)\n[66/71] Linking CXX executable crave/tests/SystemC_Data\nld: warning: ignoring duplicate libraries: 'crave/src/libcrave.a'\n[67/71] Linking CXX executable crave/tests/sysc_process_stability\n[68/71] Building CXX object crave/tests/CMakeFiles/use_Z3.dir/core/use_Z3.cpp.o\n[69/71] Building CXX object crave/tests/CMakeFiles/experimental_tests.dir/experimental/experimental_tests.cpp.o\nninja: build stopped: subcommand failed."
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 1 insertion(+)"
+    ]
+  },
+  "status": "fail"
+}

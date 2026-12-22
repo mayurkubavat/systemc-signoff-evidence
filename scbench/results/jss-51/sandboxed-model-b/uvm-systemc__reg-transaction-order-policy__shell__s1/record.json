@@ -1,0 +1,175 @@
+{
+  "task": "uvm-systemc:reg-transaction-order-policy",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 119,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "define_subagent": 1,
+      "manage_subagents": 2,
+      "manage_task": 1,
+      "read_file": 8,
+      "run_command": 10,
+      "schedule": 3
+    },
+    "tool_calls_total": 25,
+    "num_turns": 36,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 165973,
+      "output_tokens": 5703,
+      "thinking_tokens": 1644,
+      "cache_read_input_tokens": 1206272
+    },
+    "duration_ms": 140660,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 143.5,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/40order_policy",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-02regs-40order_policy",
+          "seconds": 2.7,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/factory/uvm_object_registry.h",
+              "line": 145,
+              "col": 15,
+              "message": "allocating an object of abstract class type 'uvm::uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_transaction_order_policy.h",
+              "line": 39,
+              "col": 3,
+              "message": "unknown type name 'UVM_OBJECT_UTILS'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_transaction_order_policy.h",
+              "line": 39,
+              "col": 53,
+              "message": "expected ';' at end of declaration list"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_transaction_order_policy.h",
+              "line": 39,
+              "col": 3,
+              "message": "unknown type name 'UVM_OBJECT_UTILS'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_transaction_order_policy.h",
+              "line": 39,
+              "col": 53,
+              "message": "expected ';' at end of declaration list"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/factory/uvm_object_registry.h",
+              "line": 145,
+              "col": 15,
+              "message": "allocating an object of abstract class type 'uvm::uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/factory/uvm_object_registry.h",
+              "line": 145,
+              "col": 15,
+              "message": "allocating an object of abstract class type 'uvm::uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/factory/uvm_object_registry.h",
+              "line": 145,
+              "col": 15,
+              "message": "allocating an object of abstract class type 'uvm::uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/factory/uvm_object_registry.h",
+              "line": 145,
+              "col": 15,
+              "message": "allocating an object of abstract class type 'uvm::uvm_reg_transaction_order_policy'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_transaction_order_policy.h",
+              "line": 39,
+              "col": 3,
+              "message": "unknown type name 'UVM_OBJECT_UTILS'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_transaction_order_policy.h",
+              "line": 39,
+              "col": 53,
+              "message": "expected ';' at end of declaration list"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1228,
+              "col": 38,
+              "message": "use of undeclared identifier 'original_addrs'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1229,
+              "col": 30,
+              "message": "use of undeclared identifier 'original_addrs'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1419,
+              "col": 38,
+              "message": "use of undeclared identifier 'original_addrs'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1420,
+              "col": 30,
+              "message": "use of undeclared identifier 'original_addrs'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1437,
+              "col": 14,
+              "message": "use of undeclared identifier 'n_bits_init'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1504,
+              "col": 11,
+              "message": "use of undeclared identifier 'found'; did you mean 'round'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_map.cpp",
+              "line": 1504,
+              "col": 11,
+              "message": "reference to overloaded function could not be resolved; did you mean to call it?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/factory/uvm_object_registry.h",
+              "line": 145,
+              "col": 15,
+              "message": "allocating an object of abstract class type 'uvm::uvm_reg_transaction_order_policy'"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 142 insertions(+), 45 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

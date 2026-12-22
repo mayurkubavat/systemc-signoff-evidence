@@ -1,0 +1,57 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools-monitor__s0/includes/fc4sc_cross.hpp"}
+{"tool": "run_command", "args": "ls -R test/fc4sc"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools-monitor__s0/test/fc4sc/basic_cross_options_test.cpp"}
+{"tool": "run_command", "args": "mkdir -p reproduce && cp <worktree>/fc4sc__cross-inst-coverage-counts__tools-monitor__s0/test/fc4sc/basic_cross_options_test.cpp reproduce/reproduce_test.cpp"}
+{"tool": "write_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools-monitor__s0/reproduce/reproduce_test.cpp"}
+{"tool": "run_command", "args": "g++ -Iincludes -Itest/fc4sc reproduce/reproduce_test.cpp -lgtest -lgtest_main -lpthread -o reproduce_test && ./reproduce_test"}
+{"tool": "run_command", "args": "ls -F test/"}
+{"tool": "run_command", "args": "./test/fetch-googletest.sh"}
+{"tool": "run_command", "args": "g++ -Iincludes -Igoogletest/googletest/include -Igoogletest/googletest reproduce/reproduce_test.cpp -o reproduce_test -Lgoogletest/build/googlemock/gtest -lgtest -lgtest_main -lpthread && ./reproduce_test"}
+{"tool": "run_command", "args": "ls -R googletest"}
+{"tool": "run_command", "args": "g++ -Iincludes -Igoogletest/googletest/include -c googletest/googletest/src/gtest-all.cc -o gtest-all.o && g++ -Iincludes -Igoogletest/googletest/include -c googletest/googletest/src/gtest_main.cc -o gtest_main.o && ar -rv libgtest.a gtest-all.o gtest_main.o && ranlib libgtest.a && g++ -Iincludes -Igoogletest/googletest/include reproduce/reproduce_test.cpp -o reproduce_test libgtest.a -lpthread && ./reproduce_test"}
+{"tool": "run_command", "args": "g++ -Iincludes -Igoogletest/googletest/include -Igoogletest/googletest reproduce/reproduce_test.cpp googletest/googletest/src/gtest-all.cc googletest/googletest/src/gtest_main.cc -o reproduce_test -lpthread && ./reproduce_test"}
+{"tool": "manage_task", "args": "status task-32"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools-monitor__s0/reproduce/reproduce_test.cpp"}
+{"tool": "run_command", "args": "g++ -Iincludes -Igoogletest/googletest/include -Igoogletest/googletest reproduce/reproduce_test.cpp googletest/googletest/src/gtest-all.cc googletest/googletest/src/gtest_main.cc -o reproduce_test -lpthread && ./reproduce_test"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools-monitor__s0/reproduce/reproduce_test.cpp"}
+{"tool": "run_command", "args": "g++ -Iincludes -Igoogletest/googletest/include -Igoogletest/googletest reproduce/reproduce_test.cpp googletest/googletest/src/gtest-all.cc googletest/googletest/src/gtest_main.cc -o reproduce_test -lpthread && ./reproduce_test"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools-monitor__s0/includes/fc4sc_cross.hpp"}
+{"tool": "run_command", "args": "g++ -Iincludes -Igoogletest/googletest/include -Igoogletest/googletest reproduce/reproduce_test.cpp googletest/googletest/src/gtest-all.cc googletest/googletest/src/gtest_main.cc -o reproduce_test -lpthread && ./reproduce_test"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools-monitor__s0/reproduce/reproduce_test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools-monitor__s0/reproduce/reproduce_test.cpp"}
+{"tool": "run_command", "args": "g++ -Iincludes -Igoogletest/googletest/include -Igoogletest/googletest reproduce/reproduce_test.cpp googletest/googletest/src/gtest-all.cc googletest/googletest/src/gtest_main.cc -o reproduce_test -lpthread && ./reproduce_test"}
+{"tool": "run_command", "args": "find . -name \"CMakeLists.txt\" | xargs grep -l \"gtest\""}
+{"tool": "run_command", "args": "cd test/fc4sc && make"}
+{"tool": "run_command", "args": "grep -r \"GTEST_DIR\" ."}
+{"tool": "run_command", "args": "grep -H \"gtest/gtest.h\" test/fc4sc/Makefile"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-inst-coverage-counts__tools-monitor__s0/test/fc4sc/Makefile"}
+{"tool": "run_command", "args": "mkdir -p googletest/build/googlemock/gtest && cd googletest && g++ -Igoogletest/include -c googletest/src/gtest-all.cc -o build/googlemock/gtest/gtest-all.o && g++ -Igoogletest/include -c googletest/src/gtest_main.cc -o build/googlemock/gtest/gtest_main.o && ar -rv build/googlemock/gtest/libgtest.a build/googlemock/gtest/gtest-all.o build/googlemock/gtest/gtest_main.o && ranlib build/googlemock/gtest/libgtest.a"}
+{"tool": "run_command", "args": "find googletest -name \"gtest.cc\""}
+{"tool": "run_command", "args": "mkdir -p googletest/build/googlemock/gtest && cd googletest && g++ -Igoogletest/include -Igoogletest/src -c googletest/src/gtest-all.cc -o build/googlemock/gtest/gtest-all.o && g++ -Igoogletest/include -Igoogletest/src -c googletest/src/gtest_main.cc -o build/googlemock/gtest/gtest_main.o && ar -rv build/googlemock/gtest/libgtest.a build/googlemock/gtest/gtest-all.o build/googlemock/gtest/gtest_main.o && ranlib build/googlemock/gtest/libgtest.a"}
+{"tool": "run_command", "args": "grep -H \"include\" googletest/googletest/src/gtest-all.cc | head -n 5"}
+{"tool": "run_command", "args": "mkdir -p googletest/build/googlemock/gtest && cd googletest && g++ -Igoogletest/include -Igoogletest -c googletest/src/gtest-all.cc -o build/googlemock/gtest/gtest-all.o && g++ -Igoogletest/include -Igoogletest -c googletest/src/gtest_main.cc -o build/googlemock/gtest/gtest_main.o && ar -rv build/googlemock/gtest/libgtest.a build/googlemock/gtest/gtest-all.o build/googlemock/gtest/gtest_main.o && ranlib build/googlemock/gtest/libgtest.a"}
+{"tool": "run_command", "args": "cd test/fc4sc && make clean && make run"}
+{"tool": "run_command", "args": "cd test/fc4sc && make && ./main.exe"}
+{"tool": "run_command", "args": "cd test/fc4sc && grep \"gtest\" Makefile"}
+{"tool": "run_command", "args": "cd test/fc4sc && ls ../../googletest/googletest/include/gtest/gtest.h"}
+{"tool": "run_command", "args": "cd test/fc4sc && sed -i '' 's/GOOGLE_TEST_HOME := .\\/..\\/googletest\\//GOOGLE_TEST_HOME := .\\/..\\/..\\/googletest\\//' Makefile && sed -i '' 's/CPPFLAGS := -I $(GOOGLE_TEST_HOME)\\/googletest\\/include/CPPFLAGS := -I $(GOOGLE_TEST_HOME)\\/googletest\\/include -I $(GOOGLE_TEST_HOME)\\/googletest/' Makefile && make clean && make && ./main.exe"}
+{"tool": "run_command", "args": "cd test/fc4sc && pwd && ls -l ../../googletest/googletest/include/gtest/gtest.h"}
+{"tool": "run_command", "args": "cd test/fc4sc && sed -i '' 's/GOOGLE_TEST_HOME := .\\/..\\/googletest\\//GOOGLE_TEST_HOME := .\\/..\\/..\\/googletest\\//g' Makefile && make clean && make && ./main.exe"}
+{"tool": "run_command", "args": "ls -l test/fc4sc/Makefile"}
+{"tool": "run_command", "args": "sed -i '' 's/GOOGLE_TEST_HOME := .\\/..\\/googletest\\//GOOGLE_TEST_HOME := .\\/..\\/..\\/googletest\\//g' test/fc4sc/Makefile && cd test/fc4sc && make clean && make && ./main.exe"}
+{"tool": "run_command", "args": "head -n 30 test/fc4sc/Makefile"}
+{"tool": "run_command", "args": "cat test/fc4sc/Makefile | grep GOOGLE_TEST_HOME"}
+{"tool": "run_command", "args": "sed -i '' 's|./../googletest/|./../../googletest/|g' test/fc4sc/Makefile && cd test/fc4sc && make clean && make && ./main.exe"}
+{"tool": "run_command", "args": "cd test/fc4sc && sed -i '' 's|./../googletest/|./../../googletest/|g' Makefile && make clean && make && ./main.exe"}
+{"tool": "run_command", "args": "cat test/fc4sc/Makefile"}
+{"tool": "run_command", "args": "echo \"GOOGLE_TEST_HOME := ./../../googletest/\" > test/fc4sc/Makefile.new && sed -n '30,$p' test/fc4sc/Makefile >> test/fc4sc/Makefile.new && mv test/fc4sc/Makefile.new test/fc4sc/Makefile && cd test/fc4sc && make clean && make && ./main.exe"}
+{"tool": "run_command", "args": "cd test/fc4sc && make clean && make && ./main.exe"}
+{"tool": "run_command", "args": "cat test/fc4sc/Makefile"}
+{"tool": "run_command", "args": "cd test/fc4sc && head -n 29 Makefile"}
+{"tool": "run_command", "args": "cat test/fc4sc/Makefile"}
+{"tool": "run_command", "args": "cd test/fc4sc && ls *.cpp"}
+{"tool": "run_command", "args": "cat test/fc4sc/main.cpp"}
+{"tool": "run_command", "args": "cd test/fc4sc && g++ -I ../../googletest/googletest/include -I ../../includes -c main.cpp -o obj/main.o && g++ -I ../../googletest/googletest/include -I ../../includes -c basic_control_test.cpp -o obj/basic_control_test.o && g++ -o main.exe obj/main.o obj/basic_control_test.o -L ../../googletest/build/googlemock/gtest -lgtest -lpthread && ./main.exe"}
+{"tool": "run_command", "args": "echo \"SRC_DIR := .\nOBJ_DIR := ./obj\nGOOGLE_TEST_HOME := ./../../googletest/\nINCLUDE_FC4SC := -I./../../includes\nSRC_FILES := \\$(wildcard \\$(SRC_DIR)/*.cpp)\nOBJ_FILES := \\$(patsubst \\$(SRC_DIR)/%.cpp,\\$(OBJ_DIR)/%.o,\\$(SRC_FILES))\n\nLDFLAGS := -lpthread -L \\$(GOOGLE_TEST_HOME)/build/googlemock/gtest -lgtest\nCPPFLAGS := -I \\$(GOOGLE_TEST_HOME)/googletest/include \\$(INCLUDE_FC4SC)\nCXXFLAGS := -std=c++11 -Wextra \\$(DEBUGFLAGS)\n\nCC := g++\nEXEC := main.exe\n\n.PHONY: dir clean\n\n\\$(EXEC): \\$(OBJ_FILES)\n\t\\$(CC) -o \\$@\u2026"}

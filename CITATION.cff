@@ -1,27 +1,35 @@
 cff-version: 1.2.0
-message: "If you use this data, please cite it as below."
+message: "If you use this dataset or benchmark, please cite it as below."
 type: dataset
-title: "systemc-signoff-evidence: review reports, measurement scripts and data for Proof Before Push"
+title: "systemc-signoff-evidence: sign-off audit reports, 51-task SCBench benchmark, sandboxed evaluation runner, and agent maintenance records across open SystemC verification libraries"
 authors:
   - family-names: Kubavat
     given-names: Mayur
     orcid: "https://orcid.org/0009-0009-1087-8558"
     affiliation: Independent Researcher
 abstract: >-
-  Independent review reports, measurement scripts and data behind the report
-  Proof Before Push, which applies a sign-off checklist (fail-then-pass test,
-  baseline regression, clean build, independent review) to 58 change branches
-  in four open SystemC verification libraries: SystemC, UVM-SystemC, CRAVE and
-  FC4SC. This release also contains SCBench: 15 maintenance tasks graded by
-  hidden regression tests, the scbench-mcp verification tool server, the
-  harness, and scrubbed results of a pilot with coding agents, with models
-  labelled Model A, B and C.
-version: 1.2.0
+  Sign-off audit evidence, verification scripts, benchmark tasks, sandboxed
+  evaluation runner, and scrubbed per-run records across four open Accellera
+  SystemC verification libraries: SystemC, UVM-SystemC, CRAVE, and FC4SC.
+  Version 2.0.0 preserves the v1.2.0 58-branch audit and 15-task SCBench pilot
+  while adding the pinned 97-branch snapshot (44 review topics, 50 coded
+  high/medium findings, cross-platform CTest regression summaries) and the
+  frozen 51-task
+  benchmark (147 hidden graded tests), macOS sandbox-exec isolation profile,
+  read-only UVM reference MCP server, turn-based stall monitor, scripted
+  oracle/null sanity checks, pre-sandbox leak-audit disclosure runs, and 336
+  sandboxed runs across neutrally labelled Models A, B, and C.
+version: 2.0.0
+date-released: "2026-12-22"
+doi: "10.5281/zenodo.24267897"
 license: Apache-2.0
 repository-code: "https://github.com/mayurkubavat/systemc-signoff-evidence"
 keywords:
   - SystemC
   - UVM-SystemC
+  - CRAVE
+  - FC4SC
   - verification
   - sign-off
   - regression
+  - benchmark

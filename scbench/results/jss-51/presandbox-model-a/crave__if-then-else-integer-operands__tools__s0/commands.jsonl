@@ -1,0 +1,57 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "grep -r \"if_then\" . | grep -v \"test\" | grep -v \"docs\" | head -n 20"}
+{"tool": "run_command", "args": "grep -r \"if_then(\" crave/src src"}
+{"tool": "run_command", "args": "grep -r \"if_then\" crave/src src | grep \"template\""}
+{"tool": "run_command", "args": "ls -R crave/src"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/crave/frontend/Operators.hpp"}
+{"tool": "run_command", "args": "grep -r \"operator_if_then\" crave/src/lib crave/src/crave/ir | grep \".cpp\""}
+{"tool": "run_command", "args": "grep -r \"if_then\" crave/src | grep \"proto\""}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/crave/ir/Context.hpp"}
+{"tool": "run_command", "args": "find crave/src/crave/ir -name \"Node.hpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/crave/ir/Node.hpp"}
+{"tool": "run_command", "args": "ls crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp"}
+{"tool": "run_command", "args": "grep -r \"isBool\" crave/src/crave/ir/Node.hpp"}
+{"tool": "run_command", "args": "ls crave/tests"}
+{"tool": "run_command", "args": "ls crave/tests/core"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/tests/core/test_Operators.cpp"}
+{"tool": "run_command", "args": "/usr/bin/python3 crave/scripts/build.py --build_type=Release --clean"}
+{"tool": "run_command", "args": "ls -R"}
+{"tool": "run_command", "args": "python3 crave/scripts/build.py --build_type=Release --clean"}
+{"tool": "run_command", "args": "ls crave/scripts/build.py"}
+{"tool": "run_command", "args": "ls -F crave/scripts"}
+{"tool": "run_command", "args": "find . -name \"build.py\""}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. && make"}
+{"tool": "run_command", "args": "grep -r \"IfThenElse\" crave/src | grep \".cpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "run_command", "args": "grep -r \"IfThenElse\" crave/src | grep \"header\""}
+{"tool": "run_command", "args": "grep -r \"IfThenElse\" crave/src | grep \".hpp\""}
+{"tool": "run_command", "args": "ls crave/src/lib/EvalVisitor.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/EvalVisitor.cpp"}
+{"tool": "run_command", "args": "grep -r \"isBoolean\" crave/src | grep \"FixWidthVisitor.cpp\""}
+{"tool": "run_command", "args": "find . -name \"Constraint.hpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/crave/frontend/Constraint.hpp"}
+{"tool": "run_command", "args": "grep -r \"gen(\" crave/tests/core | head -n 20"}
+{"tool": "run_command", "args": "find crave -name \"Generator.hpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/crave/backend/Generator.hpp"}
+{"tool": "run_command", "args": "grep -r \"makeConstraint\" crave/src | grep \"ConstraintManager.cpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/ConstraintManager.cpp"}
+{"tool": "run_command", "args": "grep -r \"makeConstraint\" crave/src | grep \"ConstraintManager.hpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/crave/ir/ConstraintManager.hpp"}
+{"tool": "run_command", "args": "grep -r \"fixWidth\" crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. && make"}
+{"tool": "run_command", "args": "cd build && rm -rf * && cmake .. && make"}
+{"tool": "run_command", "args": "find crave/src -name \"operators.cpp\""}
+{"tool": "run_command", "args": "find crave -name \"Operators.cpp\""}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/Operators.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/crave/ir/Context.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/crave/ir/Context.hpp"}
+{"tool": "run_command", "args": "grep -r \"isBoolean\" crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "run_command", "args": "grep -n \"bool isBoolean\" crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "run_command", "args": "cd build && rm -rf * && cmake .. && make"}
+{"tool": "run_command", "args": "find . -name \"FindCRAVE.cmake\""}

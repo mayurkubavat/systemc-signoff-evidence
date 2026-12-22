@@ -1,0 +1,100 @@
+{
+  "task": "crave:rand-mode",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 182,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 9,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 3,
+      "read_file": 15,
+      "run_command": 12,
+      "write_file": 1
+    },
+    "tool_calls_total": 41,
+    "num_turns": 50,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 163602,
+      "output_tokens": 9760,
+      "thinking_tokens": 4899,
+      "cache_read_input_tokens": 1552384
+    },
+    "duration_ms": 164770,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 167.7,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "rand_mode_object",
+          "rand_mode_variable"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 43.6,
+          "errors": [
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s1/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 245,
+              "col": 10,
+              "message": "use of undeclared identifier 'rand_mode'; did you mean 'randomize'?"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s1/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 245,
+              "col": 10,
+              "message": "use of undeclared identifier 'rand_mode'; did you mean 'randomize'?"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s1/crave/tests/../src/crave/experimental/Variable.hpp",
+              "line": 245,
+              "col": 10,
+              "message": "use of undeclared identifier 'rand_mode'; did you mean 'randomize'?"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s1/crave/tests/experimental/test_rand_mode.cpp",
+              "line": 10,
+              "col": 38,
+              "message": "no matching constructor for initialization of 'crv_sequence_item'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s1/crave/tests/experimental/test_rand_mode.cpp",
+              "line": 10,
+              "col": 65,
+              "message": "no matching constructor for initialization of 'crv_variable<int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s1/crave/tests/experimental/test_rand_mode.cpp",
+              "line": 10,
+              "col": 81,
+              "message": "no matching constructor for initialization of 'crv_variable<int>'"
+            }
+          ],
+          "error_count": 6,
+          "warning_count": 145,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 14 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

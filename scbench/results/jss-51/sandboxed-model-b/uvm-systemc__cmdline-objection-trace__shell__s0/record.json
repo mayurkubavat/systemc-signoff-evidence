@@ -1,0 +1,56 @@
+{
+  "task": "uvm-systemc:cmdline-objection-trace",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 5,
+      "manage_task": 3,
+      "read_file": 13,
+      "run_command": 35,
+      "write_file": 1
+    },
+    "tool_calls_total": 57,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 214306,
+      "output_tokens": 10645,
+      "thinking_tokens": 4648,
+      "cache_read_input_tokens": 2953216
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 367.7,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/05cmdline/05objection_trace",
+        "seconds": 0.1,
+        "uvm_counts": {
+          "UVM_INFO": 14,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/05cmdline/05objection_trace/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 25 insertions(+)"
+    ]
+  },
+  "status": "pass"
+}

@@ -1,0 +1,75 @@
+{
+  "task": "crave:randomize-callbacks",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 186,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 6,
+      "manage_subagents": 1,
+      "manage_task": 1,
+      "read_file": 11,
+      "run_command": 21,
+      "schedule": 1
+    },
+    "tool_calls_total": 41,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 193281,
+      "output_tokens": 7847,
+      "thinking_tokens": 2339,
+      "cache_read_input_tokens": 1298432
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 137.7,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "pre_post_randomize",
+          "pre_post_randomize_with"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 61.0,
+          "errors": [
+            {
+              "file": "<worktree>/crave__randomize-callbacks__shell__s1/crave/src/lib/experimental/Object.cpp",
+              "line": 93,
+              "col": 18,
+              "message": "redefinition of 'pre_randomize'"
+            },
+            {
+              "file": "<worktree>/crave__randomize-callbacks__shell__s1/crave/src/lib/experimental/Object.cpp",
+              "line": 94,
+              "col": 18,
+              "message": "redefinition of 'post_randomize'"
+            }
+          ],
+          "error_count": 2,
+          "warning_count": 148,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 20 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

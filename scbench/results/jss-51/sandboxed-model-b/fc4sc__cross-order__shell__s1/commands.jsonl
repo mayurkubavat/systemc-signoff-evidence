@@ -1,0 +1,23 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "python3 -c \"import os; print(os.listdir('.'))\""}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__shell__s1/CMakeLists.txt"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__cross-order__shell__s1/includes/"}
+{"tool": "run_command", "args": "/bin/ls -F <worktree>/fc4sc__cross-order__shell__s1/includes/"}
+{"tool": "run_command", "args": "grep -r \"cross\" <worktree>/fc4sc__cross-order__shell__s1/includes/"}
+{"tool": "run_command", "args": "ls -F ."}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__shell__s1/includes/fc4sc.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__shell__s1/includes/fc4sc_cross.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__shell__s1/includes/fc4sc_coverpoint.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__shell__s1/includes/fc4sc_bin.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__shell__s1/test/fc4sc/CMakeLists.txt"}
+{"tool": "run_command", "args": "mkdir -p <worktree>/fc4sc__cross-order__shell__s1/build && cd <worktree>/fc4sc__cross-order__shell__s1/build && cmake -DFC4SC_BUILD_TESTS=ON .. && make"}
+{"tool": "run_command", "args": "/bin/ls -F <worktree>/fc4sc__cross-order__shell__s1/test/fc4sc/"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__shell__s1/test/fc4sc/illegal_bin_sample_expression_test.cpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__shell__s1/examples/fir/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__cross-order__shell__s1/examples/fir/src/main.cpp"}
+{"tool": "write_file", "args": "<worktree>/fc4sc__cross-order__shell__s1/test/fc4sc/test_repro.cpp"}
+{"tool": "run_command", "args": "cmake --version"}
+{"tool": "run_command", "args": "/usr/bin/cmake --version"}
+{"tool": "run_command", "args": "ls -l <worktree>/fc4sc__cross-order__shell__s1/test/fc4sc/test_repro.cpp"}

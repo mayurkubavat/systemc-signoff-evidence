@@ -1,0 +1,50 @@
+{
+  "task": "uvm-systemc:sequencer-killed-requests",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 12,
+      "read_file": 17,
+      "run_command": 27,
+      "write_file": 2
+    },
+    "tool_calls_total": 58,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 255329,
+      "output_tokens": 32209,
+      "thinking_tokens": 20137,
+      "cache_read_input_tokens": 3530838
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 370.7,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/01lock_zombie",
+        "seconds": 300.1,
+        "uvm_counts": null,
+        "first_uvm_problem": "UVM_ERROR <worktree>/uvm-systemc__sequencer-killed-requests__shell__s0/src/uvmsc/seq/uvm_sequencer_base.cpp(854) @ 10 ns: test.sqr [SEQLCKZMB] The task responsible for requesting a lock on sequencer 'test.sqr' for sequence 'test.sqr.lock_zombie' has been killed, to avoid a deadlock the sequence will be removed from the arbitration queues.",
+        "sim_log": "<worktree>/uvm-systemc__sequencer-killed-requests__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/30seq/01lock_zombie/test.log",
+        "log_tail": "Test project <worktree>/uvm-systemc__sequencer-killed-requests__shell__s0/build-grade/tests\n    Start 49: uvm-systemc/unit_tests/30seq/01lock_zombie/cxx17/Debug\n1/1 Test #49: uvm-systemc/unit_tests/30seq/01lock_zombie/cxx17/Debug ...***Timeout 300.05 sec\nstarting 'uvm-systemc/unit_tests/30seq/01lock_zombie': <<worktree>/uvm-systemc__sequencer-killed-requests__shell__s0/build-grade/tests/unit_tests-30seq-01lock_zombie> logging to <<FileHandler <worktree>/uvm-systemc__sequencer-killed-requests__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/30seq/01lock_zombie/test.run-test.log (DEBUG)>> pwd <<worktree>/uvm-systemc__sequencer-killed-requests__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/30seq/01lock_zombie>\n\n\n0% tests passed, 1 tests failed out of 1\n\nLabel Time Summary:\nunit_tests    = 300.05 sec*proc (1 test)\n\nTotal Test time (real) = 300.06 sec\n\nThe following tests FAILED:\n\t 49 - uvm-systemc/unit_tests/30seq/01lock_zombie/cxx17/Debug (Timeout) unit_tests\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 49 insertions(+), 55 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

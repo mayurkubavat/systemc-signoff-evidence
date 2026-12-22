@@ -1,0 +1,184 @@
+{
+  "task": "fc4sc:default-bins",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 3,
+      "manage_task": 1,
+      "read_file": 36,
+      "run_command": 19
+    },
+    "tool_calls_total": 59,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 356633,
+      "output_tokens": 105511,
+      "thinking_tokens": 99710,
+      "cache_read_input_tokens": 5188750
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 424.0,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "default_bin.array",
+          "default_bin.constructor",
+          "default_bin.not_crossed",
+          "default_bin.single",
+          "default_bin.wide_types_written_to_ucis_xml",
+          "default_bin.written_to_ucis_xml"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 1.1,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/declaration_definition_covergroup.hpp",
+              "line": 24,
+              "col": 18,
+              "message": "field type 'coverpoint<int>' is an abstract class"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/declaration_definition_covergroup.hpp",
+              "line": 35,
+              "col": 20,
+              "message": "field type 'coverpoint<int>' is an abstract class"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/declaration_definition_covergroup.hpp",
+              "line": 29,
+              "col": 1,
+              "message": "cannot initialize object parameter of type 'fc4sc::scope' with an expression of type 'top_scope'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/declaration_definition_covergroup.hpp",
+              "line": 29,
+              "col": 1,
+              "message": "cannot initialize object parameter of type 'fc4sc::scope' with an expression of type 'top_scope'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/declaration_definition_covergroup.hpp",
+              "line": 29,
+              "col": 1,
+              "message": "cannot initialize object parameter of type 'fc4sc::scope' with an expression of type 'top_scope'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/declaration_definition_covergroup.hpp",
+              "line": 29,
+              "col": 1,
+              "message": "cannot initialize object parameter of type 'fc4sc::scope' with an expression of type 'top_scope'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/declaration_definition_covergroup.hpp",
+              "line": 29,
+              "col": 1,
+              "message": "cannot initialize object parameter of type 'fc4sc::scope' with an expression of type 'top_scope'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/declaration_definition_covergroup.hpp",
+              "line": 29,
+              "col": 1,
+              "message": "cannot initialize object parameter of type 'fc4sc::scope' with an expression of type 'top_scope'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/declaration_definition_covergroup.cpp",
+              "line": 26,
+              "col": 17,
+              "message": "no matching member function for call to 'get_inst_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/declaration_definition_covergroup.cpp",
+              "line": 28,
+              "col": 3,
+              "message": "cannot initialize object parameter of type 'fc4sc::covergroup' with an expression of type 'decl_def_cvg'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/declaration_definition_covergroup.cpp",
+              "line": 29,
+              "col": 17,
+              "message": "no matching member function for call to 'get_inst_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/basic_cvg_weight_test.cpp",
+              "line": 44,
+              "col": 19,
+              "message": "field type 'coverpoint<int>' is an abstract class"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/basic_cvg_weight_test.cpp",
+              "line": 40,
+              "col": 17,
+              "message": "cannot initialize object parameter of type 'fc4sc::covergroup' with an expression of type 'basic_cvg_weight_test'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/basic_cvg_weight_test.cpp",
+              "line": 58,
+              "col": 3,
+              "message": "cannot initialize object parameter of type 'const fc4sc::covergroup' with an expression of type 'basic_cvg_weight_test'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/basic_cvg_weight_test.cpp",
+              "line": 59,
+              "col": 3,
+              "message": "cannot initialize object parameter of type 'const fc4sc::covergroup' with an expression of type 'basic_cvg_weight_test'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/basic_cvg_weight_test.cpp",
+              "line": 61,
+              "col": 26,
+              "message": "no matching member function for call to 'get_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/basic_cvg_weight_test.cpp",
+              "line": 62,
+              "col": 26,
+              "message": "no matching member function for call to 'get_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/basic_cvg_weight_test.cpp",
+              "line": 66,
+              "col": 24,
+              "message": "no matching member function for call to 'get_inst_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/basic_cvg_weight_test.cpp",
+              "line": 67,
+              "col": 24,
+              "message": "no matching member function for call to 'get_inst_coverage'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/basic_cvg_weight_test.cpp",
+              "line": 68,
+              "col": 24,
+              "message": "no matching member function for call to 'get_coverage'"
+            }
+          ],
+          "error_count": 123,
+          "warning_count": 33,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 36 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "fail"
+}

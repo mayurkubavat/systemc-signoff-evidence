@@ -1,0 +1,60 @@
+{
+  "task": "uvm-systemc:component-schedule-lifetime",
+  "arm": "tools-uvmref",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 184,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 8,
+      "manage_task": 4,
+      "mcp__scbench__build": 4,
+      "mcp__scbench__list_tests": 2,
+      "mcp__scbench__run_regression": 1,
+      "read_file": 20,
+      "run_command": 9,
+      "run_workflow": 4,
+      "write_file": 2
+    },
+    "tool_calls_total": 54,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 340871,
+      "output_tokens": 12484,
+      "thinking_tokens": 5396,
+      "cache_read_input_tokens": 3663872
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 203.6,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/40phasing/20component_lifetime",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 3,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__component-schedule-lifetime__tools-uvmref__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/40phasing/20component_lifetime/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 23 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

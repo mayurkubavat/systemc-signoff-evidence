@@ -1,0 +1,54 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "ls /"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__objection-callbacks__shell__s1"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/README.md"}
+{"tool": "run_command", "args": "ls -l <worktree>/uvm-systemc__objection-callbacks__shell__s1"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection.h"}
+{"tool": "run_command", "args": "grep -r \"class uvm_callback\" ."}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/base/uvm_object.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvm.h"}
+{"tool": "run_command", "args": "grep -r \"template <typename T, typename CB> class uvm_callbacks\" src/uvmsc"}
+{"tool": "run_command", "args": "find . -name \"*callback*\""}
+{"tool": "run_command", "args": "ls -F ."}
+{"tool": "run_command", "args": "ls -R"}
+{"tool": "run_command", "args": "find src/uvmsc -name \"uvm_callback.h\""}
+{"tool": "run_command", "args": "ls -F src/uvmsc"}
+{"tool": "run_command", "args": "ls -R src/uvmsc"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/cb/uvm_callback.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_phasing.h"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection_callback.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/cb/uvm_callbacks.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "run_command", "args": "echo $SYSTEMC_HOME"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. && make -j$(nproc)"}
+{"tool": "run_command", "args": "find . -name \"*objection*callback*\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/tests/tests/uvm-systemc/unit_tests/40phasing/06started_ended/test.cpp"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/tests/test_objection_callback.cpp"}
+{"tool": "run_command", "args": "cd build && cmake -DENABLE_REGRESSION=ON .. && make -j$(nproc)"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/tests/CMakeLists.txt"}
+{"tool": "run_command", "args": "mkdir -p tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/02objection_callback/golden && mv tests/test_objection_callback.cpp tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/02objection_callback/test.cpp && touch tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/02objection_callback/golden/test.log"}
+{"tool": "run_command", "args": "cd build && cmake .. && make -j$(nproc)"}
+{"tool": "run_command", "args": "ls -R tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/02objection_callback/"}
+{"tool": "run_command", "args": "cd build && rm CMakeCache.txt && cmake .. && make -j$(nproc)"}
+{"tool": "run_command", "args": "cd build && rm CMakeCache.txt && cmake -DENABLE_REGRESSION=ON .. && make -j$(nproc)"}
+{"tool": "run_command", "args": "ls -F tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/02objection_callback/"}
+{"tool": "run_command", "args": "cd build && make help"}
+{"tool": "run_command", "args": "cd build && make unit_tests-40phasing-99fixes-02objection_callback && ./tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/02objection_callback/objection_callback"}
+{"tool": "run_command", "args": "cd build/tests && ./unit_tests-40phasing-99fixes-02objection_callback"}
+{"tool": "run_command", "args": "grep -r \"UVM_REGISTER_CB\" ."}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection.h"}
+{"tool": "run_command", "args": "cd build && make -j$(nproc) && ./tests/unit_tests-40phasing-99fixes-02objection_callback"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/macros/uvm_callback_defines.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/reg/uvm_reg.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/base/uvm_object.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__objection-callbacks__shell__s1/src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "run_command", "args": "cd build && make -j$(nproc) && ./tests/tests/uvm-systemc/unit_tests/40phasing/99fixes/02objection_callback/unit_tests-40phasing-99fixes-02objection_callback"}

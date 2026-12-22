@@ -1,0 +1,72 @@
+{
+  "task": "uvm-systemc:algorithmic-comparator",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 173,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 1,
+      "manage_task": 6,
+      "read_file": 6,
+      "run_command": 30,
+      "write_file": 3
+    },
+    "tool_calls_total": 46,
+    "num_turns": 49,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 211424,
+      "output_tokens": 9264,
+      "thinking_tokens": 4211,
+      "cache_read_input_tokens": 1140736
+    },
+    "duration_ms": 181375,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 184.2,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-20fifos-04algorithmic_comparator",
+          "seconds": 4.5,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvmsc/comps/uvm_algorithmic_comparator.h",
+              "line": 57,
+              "col": 3,
+              "message": "constructor for 'uvm::uvm_algorithmic_comparator<unsigned char, packet, byte_to_packet>' must explicitly initialize the member 'before_fifo' which does not have a default constructor"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvmsc/comps/uvm_algorithmic_comparator.h",
+              "line": 57,
+              "col": 3,
+              "message": "constructor for 'uvm::uvm_algorithmic_comparator<unsigned char, packet, byte_to_packet>' must explicitly initialize the member 'after_fifo_for_comp' which does not have a default constructor"
+            }
+          ],
+          "error_count": 2,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 1 insertion(+)"
+    ]
+  },
+  "status": "fail"
+}

@@ -1,0 +1,46 @@
+{"tool": "run_command", "args": "find . -maxdepth 3 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls src/uvmsc/reg"}
+{"tool": "run_command", "args": "grep -n \"std::map\" src/uvmsc/reg/uvm_reg_block.h | head -n 20"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "run_command", "args": "grep -n \"void uvm_reg_block::add_\" src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "run_command", "args": "/usr/bin/python3 -c \"import subprocess; print(subprocess.check_output(['/usr/bin/python3', '<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/cmake/run-test.py', '--list']).decode())\""}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc"}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc/unit_tests"}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc/unit_tests/70regs"}
+{"tool": "run_command", "args": "grep -n \"void uvm_reg_block::add_reg\" src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "read_file", "args": "360 <worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h 340"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "read_file", "args": "1900 <worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp 1810"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "read_file", "args": "1915 <worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp 1900"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.cpp"}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake .. && make"}
+{"tool": "manage_task", "args": "status <id>/task-63"}
+{"tool": "manage_task", "args": "status <id>/task-63"}
+{"tool": "manage_task", "args": "status <id>/task-63"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "run_command", "args": "find tests/tests/uvm-systemc/unit_tests -name \"*regs*\""}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc/unit_tests/70regs/02regs"}
+{"tool": "call_mcp_tool", "args": "{'test': 'uvm-systemc/unit_tests/70regs/02regs/10maxsize'} scbench run_test"}
+{"tool": "read_file", "args": "155 <worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h 110"}
+{"tool": "call_mcp_tool", "args": "{} scbench run_regression"}
+{"tool": "run_command", "args": "cat <cli-home>/..."}
+{"tool": "run_command", "args": "ls build/tests/Testing/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/cxx17/Debug/"}
+{"tool": "run_command", "args": "find build -name \"20compare_mismatch\""}
+{"tool": "run_command", "args": "find build -name \"test.log\""}
+{"tool": "run_command", "args": "ls -R build"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h"}
+{"tool": "read_file", "args": "375 <worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h 345"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-deterministic-order__tools__s0/src/uvmsc/reg/uvm_reg_block.h"}

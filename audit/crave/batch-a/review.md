@@ -1,0 +1,2 @@
+# Review: batch A CRAVE (2026-11-16)
+Reviewer: independent reviewer; second independent review pending. Round 1: HIGH 64-bit sc_bigint (pow() bound) -> fixed b5f8e6e; MEDIUM bool array reductions crash -> fixed b82ea0d; LOW soft + rand_mode off fails -> documented (soft handling decided before state values); LOW hooks on disabled members -> feature/randomize-callbacks-rand-mode 72abe78; LOW bool promotion width -> 32-bit int 06c6cdf. Round-2 fixes not re-reviewed. Existing examples identical before/after (42 sources x 2 backends). 314/314 + 25/25 Mac.

@@ -1,0 +1,66 @@
+{
+  "task": "fc4sc:transition-bins",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "fc4sc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 6.3,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 6.3,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "transition_bin.bad_transitions",
+          "transition_bin.bool_type",
+          "transition_bin.cross",
+          "transition_bin.declared_before_value_bins",
+          "transition_bin.expansion_is_bounded",
+          "transition_bin.hit_once_per_sample",
+          "transition_bin.ignore",
+          "transition_bin.ignored_transitions",
+          "transition_bin.ignored_values",
+          "transition_bin.illegal",
+          "transition_bin.illegal_values",
+          "transition_bin.mixed_with_value_bins",
+          "transition_bin.sample_condition",
+          "transition_bin.sampling_does_not_scale_with_sequences",
+          "transition_bin.sequences",
+          "transition_bin.set_and_array",
+          "transition_bin.single_sequence",
+          "transition_bin.written_to_ucis_xml"
+        ],
+        "seconds": 0.6,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 18
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 5 files changed, 721 insertions(+), 14 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

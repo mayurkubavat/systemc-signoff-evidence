@@ -1,0 +1,100 @@
+{
+  "task": "uvm-systemc:re-match-search",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 210,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 3,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 2,
+      "mcp__scbench__run_test": 2,
+      "read_file": 5,
+      "run_command": 5,
+      "run_workflow": 31
+    },
+    "tool_calls_total": 49,
+    "num_turns": 55,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 242351,
+      "output_tokens": 14737,
+      "thinking_tokens": 4463,
+      "cache_read_input_tokens": 2188048
+    },
+    "duration_ms": 270733,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 33,
+      "nudged_at": 20,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 20,
+          "event": "nudge",
+          "at": "turn",
+          "text": "Progress check (turn 20): no source file in the checkout has changed yet. Make your change to the library source now, then build and run the relevant test. The run is stopped at turn 40 if the source is still unchanged."
+        },
+        {
+          "turn": 33,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 273.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/99fixes/04re_match",
+        "seconds": 0.4,
+        "uvm_counts": null,
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__re-match-search__tools-monitor__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/00basic/99fixes/04re_match/test.log",
+        "golden_diff": [
+          "--- 04re_match/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -10,18 +10,8 @@",
+          " get 'glob' in 'test.env.agent0': 4",
+          " get 'glob' in 'top.test.env': not found",
+          " 20 ns: test.a was notified",
+          "-40 ns: test.a was notified of speed",
+          " 50 ns: test.b was notified of speed",
+          "-70 ns: uvm_top was notified of level",
+          "-resource with empty scope found in '': 1, in 'test.a': 0",
+          "-** UVM TEST PASSED **",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 80 ns: reporter [UVM/REPORT/SERVER]",
+          "---- UVM Report Summary ---",
+          "-** Report counts by severity",
+          "-UVM_INFO      :   1",
+          "-UVM_WARNING   :   0",
+          "-UVM_ERROR     :   0",
+          "-UVM_FATAL     :   0",
+          "-** Report counts by id",
+          "-[RNTST]                 1",
+          "-UVM_INFO @ 80 ns: reporter [FINISH] UVM-SystemC phasing completed; simulation finished",
+          "+50 ns: test.a was notified of speed",
+          "+Error: (E549) uncaught exception: An empty regex is not allowed in the POSIX grammar.",
+          "+In file: <removed by verify-uvm.pl>",
+          "+In process: test.exec_proc_run_test_0 @ 70 ns"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 4 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

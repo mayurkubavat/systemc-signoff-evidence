@@ -1,0 +1,59 @@
+{"tool": "run_command", "args": "rg -n \"class uvm_object|class uvm_printer|class uvm_event_callback\" src/"}
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && which cmake ninja ctest"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/base/uvm_event.h 1"}
+{"tool": "read_file", "args": "70 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/dap/uvm_simple_lock_dap.h 1"}
+{"tool": "read_file", "args": "70 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/dap/uvm_get_to_lock_dap.h 1"}
+{"tool": "read_file", "args": "70 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/dap/uvm_set_before_get_dap.h 1"}
+{"tool": "run_command", "args": "python3 -c '\nimport glob, re\nfor path in sorted(glob.glob(\"src/**/*.h\", recursive=True)):\n    with open(path) as f:\n        lines = f.readlines()\n    in_ns = False\n    for i, line in enumerate(lines, 1):\n        if re.match(r\"^\\s*namespace\\s+uvm\\b\", line):\n            in_ns = True\n        if not in_ns and re.match(r\"^\\s*(class|struct)\\s+uvm_\\w+\\s*;\", line):\n            print(f\"{path}:{i}: {line.strip()}\")\n'"}
+{"tool": "run_command", "args": "python3 -c '\nimport glob, re\nfor path in sorted(glob.glob(\"src/**/*.h\", recursive=True)):\n    with open(path) as f:\n        lines = f.readlines()\n    depth = 0\n    for i, line in enumerate(lines, 1):\n        # naive check for namespace uvm\n        if re.match(r\"^\\s*namespace\\s+uvm\\b\", line):\n            depth += 1\n        elif depth == 0 and re.match(r\"^\\s*(class|struct)\\s+uvm_\\w+\", line):\n            print(f\"{path}:{i}: {line.strip()}\")\n'"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/base/uvm_event.h 90"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/base/uvm_event_callback.h 1"}
+{"tool": "run_command", "args": "rg -n \"add_callback|delete_callback|uvm_event_callback\" src/uvmsc/base/uvm_event.cpp"}
+{"tool": "read_file", "args": "45 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/base/uvm_event.cpp 1"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME"}
+{"tool": "run_command", "args": "cmake --build build -j4"}
+{"tool": "run_command", "args": "rg -n \"ENABLE_REGRESSION|enable_testing|add_test\" CMakeLists.txt tests/"}
+{"tool": "read_file", "args": "130 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/base/uvm_base.h 1"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/dap/uvm_dap.h 1"}
+{"tool": "manage_task", "args": "list"}
+{"tool": "run_command", "args": "find tests/ -maxdepth 4 -type d"}
+{"tool": "run_command", "args": "rg -n \"uvm_event_callback|add_callback|delete_callback\" tests/ examples/"}
+{"tool": "read_file", "args": "560 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/CMakeLists.txt 525"}
+{"tool": "read_file", "args": "186 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/CMakeLists.txt 131"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME -DENABLE_REGRESSION=ON"}
+{"tool": "run_command", "args": "ctest --test-dir build -N"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/base/uvm_object.h 35"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/base/uvm_event.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/dap/uvm_simple_lock_dap.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/dap/uvm_get_to_lock_dap.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/dap/uvm_set_before_get_dap.h"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/00basic/ tests/tests/uvm-systemc/unit_tests/00basic/00hello/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/00hello/test.cpp 1"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/00basic/00hello/golden/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/01global_comparer/test.cpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/01global_comparer/golden/test.log 1"}
+{"tool": "run_command", "args": "cmake --build build -j4"}
+{"tool": "run_command", "args": "cmake --build build --target unit_tests-00basic-00hello && ctest --test-dir build -R 00hello --output-on-failure"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02global_forward_decl/test.cpp"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02global_forward_decl/golden/test.log"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME -DENABLE_REGRESSION=ON && cmake --build build --target unit_tests-00basic-99fixes-02global_forward_decl && ctest --test-dir build -R 02global_forward_decl --output-on-failure"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02global_forward_decl/test.cpp"}
+{"tool": "run_command", "args": "cmake --build build --target unit_tests-00basic-99fixes-02global_forward_decl && ctest --test-dir build -R 02global_forward_decl --output-on-failure"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/build/tests/Testing/uvm-systemc/unit_tests/00basic/99fixes/02global_forward_decl/test.log 1"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02global_forward_decl/test.cpp"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02global_forward_decl/golden/test.log"}
+{"tool": "run_command", "args": "cmake --build build --target unit_tests-00basic-99fixes-02global_forward_decl && ctest --test-dir build -R 02global_forward_decl --output-on-failure"}
+{"tool": "read_file", "args": "30 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/00hello/golden/test.log 1"}
+{"tool": "read_file", "args": "30 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/build/tests/Testing/uvm-systemc/unit_tests/00basic/99fixes/02global_forward_decl/test.log 1"}
+{"tool": "read_file", "args": "355 <worktree>/uvm-systemc__global-forward-declarations__shell__s0/src/uvmsc/base/uvm_event.cpp 295"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02global_forward_decl/test.cpp"}
+{"tool": "run_command", "args": "cmake --build build --target unit_tests-00basic-99fixes-02global_forward_decl && ctest --test-dir build -R 02global_forward_decl --output-on-failure"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__global-forward-declarations__shell__s0/tests/tests/uvm-systemc/unit_tests/00basic/99fixes/02global_forward_decl/golden/test.log"}
+{"tool": "run_command", "args": "ctest --test-dir build -R 02global_forward_decl --output-on-failure"}
+{"tool": "run_command", "args": "cmake --build build -j4"}
+{"tool": "run_command", "args": "cmake --build build --target all-tests -j4"}
+{"tool": "run_command", "args": "git status && git diff src/"}
+{"tool": "run_command", "args": "ctest --test-dir build -j4 --output-on-failure"}
+{"tool": "run_command", "args": "rg -n \"uvm_base|uvm_dap\" src/uvm*"}

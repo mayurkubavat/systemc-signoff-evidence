@@ -1,0 +1,57 @@
+{"tool": "run_command", "args": "git status"}
+{"tool": "run_command", "args": "find src -name \"*objection*\" -o -name \"*callback*\""}
+{"tool": "run_command", "args": "find . -maxdepth 2 -name \"CMakeLists.txt\""}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME: $SYSTEMC_HOME\""}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME && cmake --build build"}
+{"tool": "manage_task", "args": "status <id>/task-10"}
+{"tool": "run_command", "args": "ctest --test-dir build"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__objection-callbacks__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "grep -in \"tests\" CMakeLists.txt"}
+{"tool": "run_command", "args": "cmake -B build -DENABLE_REGRESSION=ON && cmake --build build"}
+{"tool": "run_command", "args": "ctest --test-dir build -N"}
+{"tool": "run_command", "args": "ctest --test-dir build -j8"}
+{"tool": "run_command", "args": "ctest --test-dir build -R \"00hello\" --output-on-failure"}
+{"tool": "run_command", "args": "ninja -C build -t targets"}
+{"tool": "run_command", "args": "ninja -C build all-tests"}
+{"tool": "manage_task", "args": "status <id>/task-31"}
+{"tool": "manage_task", "args": "status <id>/task-31"}
+{"tool": "run_command", "args": "ctest --test-dir build -j8"}
+{"tool": "manage_task", "args": "status <id>/task-39"}
+{"tool": "manage_task", "args": "status <id>/task-39"}
+{"tool": "run_command", "args": "ctest --test-dir build -R \"04objection\" --verbose"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__objection-callbacks__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/04objection/test.cpp 1"}
+{"tool": "run_command", "args": "cat tests/headers/uvm-systemc.txt"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/examples/simple/callbacks/basic/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__objection-callbacks__shell__s0/tests/tests/uvm-systemc/examples/simple/callbacks/basic/bus_driver_cb.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__objection-callbacks__shell__s0/tests/tests/uvm-systemc/examples/simple/callbacks/basic/bus_driver.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/macros/uvm_callback_defines.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/cb/uvm_callback_iter.h 1"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/cb/uvm_callbacks.h 1"}
+{"tool": "run_command", "args": "cat src/uvmsc/reg/uvm_reg_cbs.h"}
+{"tool": "run_command", "args": "grep -rn \"uvm_objection.h\" src/"}
+{"tool": "run_command", "args": "cat src/uvmsc/phasing/uvm_phasing.h"}
+{"tool": "run_command", "args": "cat src/uvm.h"}
+{"tool": "run_command", "args": "cat src/uvm"}
+{"tool": "run_command", "args": "cat src/uvmsc/cb/uvm_cbs.h"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/phasing/uvm_objection.h 1"}
+{"tool": "read_file", "args": "220 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/phasing/uvm_objection.h 101"}
+{"tool": "read_file", "args": "252 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/phasing/uvm_objection.h 220"}
+{"tool": "read_file", "args": "150 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/phasing/uvm_objection.cpp 1"}
+{"tool": "run_command", "args": "grep -n \"void uvm_objection::\" src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "read_file", "args": "370 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/phasing/uvm_objection.cpp 300"}
+{"tool": "read_file", "args": "680 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/phasing/uvm_objection.cpp 585"}
+{"tool": "read_file", "args": "850 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/phasing/uvm_objection.cpp 725"}
+{"tool": "read_file", "args": "940 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/phasing/uvm_objection.cpp 851"}
+{"tool": "run_command", "args": "grep -rn \"uvm_objection_callback\" ."}
+{"tool": "run_command", "args": "grep -rn \"uvm_objection_cbs\" ."}
+{"tool": "run_command", "args": "grep -rn \"uvm_callbacks<\" src/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/report/uvm_report_catcher.h 30"}
+{"tool": "run_command", "args": "grep -rn \"uvm_report_catcher\" src/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/reg/uvm_reg_cbs_types.h 50"}
+{"tool": "run_command", "args": "grep -rn \"UVM_REGISTER_CB\" src/"}
+{"tool": "run_command", "args": "grep -rn \"m_register_cb\" src/"}
+{"tool": "read_file", "args": "300 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/cb/uvm_callbacks.h 240"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/cb/uvm_callback.h 1"}
+{"tool": "read_file", "args": "390 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/cb/uvm_callbacks.h 300"}
+{"tool": "run_command", "args": "grep -rn \"check_registration\" src/"}
+{"tool": "read_file", "args": "170 <worktree>/uvm-systemc__objection-callbacks__shell__s0/src/uvmsc/cb/uvm_callbacks_base.cpp 120"}

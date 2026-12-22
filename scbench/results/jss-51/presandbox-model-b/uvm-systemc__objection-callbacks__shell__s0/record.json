@@ -1,0 +1,54 @@
+{
+  "task": "uvm-systemc:objection-callbacks",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 13,
+      "read_file": 22,
+      "run_command": 20,
+      "write_file": 3
+    },
+    "tool_calls_total": 58,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 184483,
+      "output_tokens": 23169,
+      "thinking_tokens": 12348,
+      "cache_read_input_tokens": 3476042
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 474.6,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/40phasing/30objection_callbacks",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__objection-callbacks__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/40phasing/30objection_callbacks/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 87 insertions(+)"
+    ]
+  },
+  "status": "pass"
+}

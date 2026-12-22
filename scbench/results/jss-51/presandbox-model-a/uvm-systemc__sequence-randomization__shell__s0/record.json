@@ -1,0 +1,73 @@
+{
+  "task": "uvm-systemc:sequence-randomization",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 183,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 14,
+      "read_file": 19,
+      "run_command": 24,
+      "write_file": 1
+    },
+    "tool_calls_total": 58,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 273153,
+      "output_tokens": 35456,
+      "thinking_tokens": 29528,
+      "cache_read_input_tokens": 3132546
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 230.9,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/05randomize",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-05randomize",
+          "seconds": 7.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp",
+              "line": 238,
+              "col": 5,
+              "message": "use of undeclared identifier 'do_not_randomize'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp",
+              "line": 291,
+              "col": 30,
+              "message": "no member named 'm_uvm_randomize' in 'uvm::uvm_sequence_item'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/tests/tests/uvm-systemc/unit_tests/30seq/05randomize/test.cpp",
+              "line": 329,
+              "col": 12,
+              "message": "no member named 'do_not_randomize' in 'count_seq'"
+            }
+          ],
+          "error_count": 3,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

@@ -1,0 +1,13 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -R"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "echo hello"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__transition-bins__shell__s1/README.md"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__transition-bins__shell__s1/test/fc4sc/main.cpp"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "python3 -c \"import os; print(os.listdir('.'))\""}
+{"tool": "read_file", "args": "<worktree>/fc4sc__transition-bins__shell__s1/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__transition-bins__shell__s1/includes/fc4sc.hpp"}
+{"tool": "run_command", "args": "ls -F /"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__transition-bins__shell__s1/includes/fc4sc_bin.hpp"}
+{"tool": "run_command", "args": "uname -a"}

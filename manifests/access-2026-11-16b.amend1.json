@@ -1,0 +1,97 @@
+{
+  "name": "access-2026-11-16b.frozen.amend1",
+  "amends": {
+    "file": "manifests/access-2026-11-16b.frozen.json",
+    "sha256": "61449c01c84ff7542708560131a4631c471a584a18f6f24e66538211f7f3f85c",
+    "pre_scrub_sha256": "c8ba54d719a66ad85b627a604392607d43db207fb59fae0103f302e63da90024"
+  },
+  "written_utc": "2026-11-18T01:47:41+00:00",
+  "note": "Pins the harness the sandboxed grid runs on. Snapshot and task set unchanged. Every grid run's config.json also records its harness commit. A run counts as on the pinned harness when its commit's src/ tree equals harness.src_tree.",
+  "task_set": {
+    "file": "tasks/access-v1.json",
+    "sha256": "b9086cc5b0deed4956d2f9531e0a2f75ed845ac13f3761f18497174740c72632",
+    "unchanged": true
+  },
+  "harness": {
+    "commit": "bc26ee928d4c524080ccc4b0e88700a0d978646d",
+    "src_clean": true,
+    "previous": "df2e007da8833ac89343d401a89f6aca071b9bd3",
+    "src_commits_since_freeze": [
+      {
+        "commit": "976233d5ca3b897f66b8ec18aec9c1664f20d014",
+        "subject": "Scripted oracle/null agents for sandbox sanity runs (--agent script, arms oracle,null)"
+      },
+      {
+        "commit": "e19eab4d17486968297bf725a679269696cfa3f9",
+        "subject": "C agent env whitelisted like vendor CLI; deny prompt-bearing parts of ~/<cli-dir>"
+      },
+      {
+        "commit": "67c4b2d58dfa07f285133514cccc8730b831b010",
+        "subject": "Agents run without the user's git configuration"
+      },
+      {
+        "commit": "02fe859653693854bd961243fff7d2eb116eb9c1",
+        "subject": "Sandbox: deny dev-head installs under ~/.local/opt; filter CMAKE_PREFIX_PATH per task"
+      },
+      {
+        "commit": "6c5ead84488e3116d1368adc312496ba2934fb90",
+        "subject": "Sandbox: UVM reference readable only in setups that offer it"
+      },
+      {
+        "commit": "8963b2ca76121810550ade510d20a412be5b6e53",
+        "subject": "Expose only the installs a task may see (never its own library)"
+      },
+      {
+        "commit": "ede05073f25e30ae3074b85720c0e4f205f2212b",
+        "subject": "Sandbox: deny file contents, not metadata (agent CLI refuses edits under unreadable parents); allow the run's own output folder"
+      },
+      {
+        "commit": "de43fa49cbaabeb27d6566ab3b205eec410738b3",
+        "subject": "Run agents under a macOS sandbox-exec profile that denies reads of answer material"
+      },
+      {
+        "commit": "a3c0b611d27679f9edfbc2fe28bccf1db9a4bb88",
+        "subject": "Re-audit of the AGENT pilot transcripts with reads outside the workspace; audit rule changes recorded"
+      }
+    ],
+    "src_tree": "87baa390104b12183ebe1810ea580c1b343aaf4d"
+  },
+  "sandbox": {
+    "profile_sha256_per_library": {
+      "systemc": "95896717756edbd7a085a57c59df1f72fcaea6a64aebf4f7382165f2ef7bef75",
+      "systemc+uvmref": "8fe79572e94df588ee418a0f1faf315f50cf5a262db60b971fbdb9ead07a2e49",
+      "uvm-systemc": "dcde252cfd15bd14def3a93f20bf95ba24c8eab6b44fd93d1d9457eeecf73d09",
+      "uvm-systemc+uvmref": "0f87b7befb7286cc7c6e44e526974e2bef66874b1cdfe156e3eb201ae03457fe",
+      "crave": "a2e03a492b637382a7798841dc3886f5f1f0857de6787a5974b7f45080b4bfa5",
+      "crave+uvmref": "b79b3a23b6050281a50493179a1c479f85ad7a3de5b412a8fe35fb773514f2ba",
+      "fc4sc": "95896717756edbd7a085a57c59df1f72fcaea6a64aebf4f7382165f2ef7bef75",
+      "fc4sc+uvmref": "8fe79572e94df588ee418a0f1faf315f50cf5a262db60b971fbdb9ead07a2e49"
+    },
+    "profile_note": "computed for a placeholder worktree path with the caller's install env"
+  },
+  "task_installs": {
+    "systemc": [],
+    "uvm-systemc": [
+      "SYSTEMC_HOME"
+    ],
+    "crave": [
+      "SYSTEMC_HOME",
+      "UVM_SYSTEMC_HOME"
+    ],
+    "fc4sc": []
+  },
+  "environment": {
+    "unchanged_from_freeze": [
+      "install_prefix",
+      "cmake",
+      "compiler",
+      "ninja",
+      "googletest"
+    ]
+  },
+  "sensitivity_tags": {
+    "file": "tasks/access-v1.sensitivity.json",
+    "sha256": "3dc77ded815c929595df014da3162903db4a078b957e5f74cc5acd672d470455"
+  },
+  "scrub_note": "environment.agent_clis and CLI-specific commit subject strings were scrubbed for vendor-neutral public release; snapshot, task_set, and sensitivity_tags sha256 digests are bit-identical."
+}

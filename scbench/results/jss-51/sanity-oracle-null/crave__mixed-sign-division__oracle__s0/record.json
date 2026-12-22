@@ -1,0 +1,49 @@
+{
+  "task": "crave:mixed-sign-division",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "crave",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 148.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 148.1,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "divide_mixed_signedness"
+        ],
+        "seconds": 0.6,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 1
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 41 insertions(+), 4 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

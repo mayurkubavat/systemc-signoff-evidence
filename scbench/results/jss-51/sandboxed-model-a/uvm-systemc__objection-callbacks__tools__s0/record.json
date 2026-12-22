@@ -1,0 +1,66 @@
+{
+  "task": "uvm-systemc:objection-callbacks",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 7,
+      "mcp__scbench__build": 4,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 8,
+      "run_command": 17,
+      "write_file": 1
+    },
+    "tool_calls_total": 38,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 211703,
+      "output_tokens": 11521,
+      "thinking_tokens": 6154,
+      "cache_read_input_tokens": 2382343
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 115.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/40phasing/30objection_callbacks",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-40phasing-30objection_callbacks",
+          "seconds": 2.7,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__objection-callbacks__tools__s0/src/uvmsc/phasing/uvm_objection_callback.h",
+              "line": 24,
+              "col": 10,
+              "message": "'uvmsc/base/uvm_callback.h' file not found"
+            }
+          ],
+          "error_count": 1,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 7 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

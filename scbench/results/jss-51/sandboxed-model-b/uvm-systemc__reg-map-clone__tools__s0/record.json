@@ -1,0 +1,62 @@
+{
+  "task": "uvm-systemc:reg-map-clone",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 228,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 2,
+      "manage_subagents": 5,
+      "manage_task": 13,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 2,
+      "mcp__scbench__run_regression": 1,
+      "read_file": 10,
+      "run_command": 3,
+      "run_workflow": 14,
+      "write_file": 1
+    },
+    "tool_calls_total": 53,
+    "num_turns": 59,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 265888,
+      "output_tokens": 8722,
+      "thinking_tokens": 2913,
+      "cache_read_input_tokens": 2447360
+    },
+    "duration_ms": 175008,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 177.8,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/70regs/03maps/10clone",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 1,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__reg-map-clone__tools__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/03maps/10clone/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 2 insertions(+), 4 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

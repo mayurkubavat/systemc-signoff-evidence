@@ -1,0 +1,55 @@
+{
+  "task": "uvm-systemc:config-db-exists",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 104,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 1,
+      "read_file": 6,
+      "run_command": 13
+    },
+    "tool_calls_total": 20,
+    "num_turns": 23,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 94741,
+      "output_tokens": 4742,
+      "thinking_tokens": 2970,
+      "cache_read_input_tokens": 405504
+    },
+    "duration_ms": 42822,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 45.9,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/00basic/99fixes/03config_db_exists",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__config-db-exists__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/00basic/99fixes/03config_db_exists/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 3 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "pass"
+}

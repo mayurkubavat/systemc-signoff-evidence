@@ -1,0 +1,57 @@
+{"tool": "run_command", "args": "ls -la <cli-home>/..."}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "call_mcp_tool", "args": "{'test': 'uvm-systemc/unit_tests/00basic/00hello'} scbench run_test"}
+{"tool": "run_command", "args": "ls -la src/uvm/base/"}
+{"tool": "run_command", "args": "find src -type f"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/src/uvm 1"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/src/uvm.h 1"}
+{"tool": "read_file", "args": "245 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/src/uvm.h 150"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/src/uvmsc/base/uvm_base.h 1"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/src/uvmsc/base/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/src/uvmsc/base/files.am 1"}
+{"tool": "run_command", "args": "git grep -i heartbeat"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/RELEASENOTES.md 1"}
+{"tool": "read_file", "args": "150 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/RELEASENOTES.md 51"}
+{"tool": "read_file", "args": "200 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/RELEASENOTES.md 151"}
+{"tool": "run_command", "args": "find / -name \"uvm_heartbeat.svh\" 2>/dev/null"}
+{"tool": "manage_task", "args": "kill <id>/task-36"}
+{"tool": "search_web", "args": "\"uvm_heartbeat\" \"HBFAIL\" \"NOEVNT\" \"ILHBVNT\" \"UVM_ALL_ACTIVE\""}
+{"tool": "search_web", "args": "site:github.com \"uvm_heartbeat.svh\""}
+{"tool": "search_web", "args": "\"class uvm_heartbeat\" \"HBFAIL\" \"ILHBVNT\" \"NOEVNT\""}
+{"tool": "search_web", "args": "\"function void set_heartbeat\" \"uvm_heartbeat\""}
+{"tool": "search_web", "args": "\"uvm_heartbeat.svh\" filetype:svh OR \"class uvm_heartbeat extends uvm_object\""}
+{"tool": "search_web", "args": "\"ILHBVNT\" \"NOEVNT\""}
+{"tool": "search_web", "args": "\"ILHBVNT\" \"HBFAIL\""}
+{"tool": "search_web", "args": "\"ILHBVNT\""}
+{"tool": "search_web", "args": "\"ILHBVNT\" uvm"}
+{"tool": "search_web", "args": "\"NOEVNT\" \"uvm\""}
+{"tool": "search_web", "args": "\"uvm_heartbeat.svh\" inurl:github.com"}
+{"tool": "run_command", "args": "curl -s https://raw.githubusercontent.com/accellera-official/uvm-core/master/src/base/uvm_heartbeat.svh | head -n 30"}
+{"tool": "search_web", "args": "\"class uvm_heartbeat\" \"HBFAIL\" \"m_cntxt\""}
+{"tool": "search_web", "args": "\"Did not receive an update of objection\""}
+{"tool": "search_web", "args": "\"uvm_heartbeat\" \"ILHBVNT\""}
+{"tool": "search_web", "args": "\"ILHBVNT\""}
+{"tool": "search_web", "args": "\"ILHBVNT\""}
+{"tool": "search_web", "args": "site:asicpoint.com \"heartbeat\""}
+{"tool": "search_web", "args": "\"asicpoint\" \"heartbeat\""}
+{"tool": "search_web", "args": "\"NOEVNT\" \"uvm_heartbeat\""}
+{"tool": "search_web", "args": "\"uvm_heartbeat\""}
+{"tool": "search_web", "args": "\"uvm_heartbeat\" \"UVM 1.2\" Class Reference"}
+{"tool": "search_web", "args": "\"uvm_heartbeat\" \"HBFAIL\""}
+{"tool": "search_web", "args": "\"NOEVNT\""}
+{"tool": "search_web", "args": "\"ILHBVNT\" \"start\""}
+{"tool": "search_web", "args": "\"ILHBVNT\" asicpoint"}
+{"tool": "search_web", "args": "\"Heartbeats: Proving the Bench Works, Window by Window\""}
+{"tool": "search_web", "args": "\"Proving the Bench Works\""}
+{"tool": "search_web", "args": "\"class uvm_heartbeat\" \"m_event\""}
+{"tool": "search_web", "args": "\"uvm_heartbeat\" \"m_event\" \"m_objection\""}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/src/uvmsc/phasing/uvm_objection.h 1"}
+{"tool": "read_file", "args": "220 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/src/uvmsc/phasing/uvm_objection.h 101"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/src/uvmsc/phasing/uvm_objection_callback.h 1"}
+{"tool": "run_command", "args": "git log -n 5 --stat"}
+{"tool": "run_command", "args": "find . -name \"test.cpp\""}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/tests/tests/uvm-systemc/unit_tests/40phasing/30objection_callbacks/test.cpp 1"}
+{"tool": "search_web", "args": "\"uvm_heartbeat\" \"uvm_objection_callback\""}
+{"tool": "read_file", "args": "150 <worktree>/uvm-systemc__uvm-heartbeat__tools__s0/src/uvmsc/phasing/uvm_objection.cpp 110"}
+{"tool": "run_command", "args": "grep -n \"raised\" src/uvmsc/phasing/uvm_objection.cpp"}

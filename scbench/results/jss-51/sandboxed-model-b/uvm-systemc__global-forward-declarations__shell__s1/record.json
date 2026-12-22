@@ -1,0 +1,180 @@
+{
+  "task": "uvm-systemc:global-forward-declarations",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 187,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "define_subagent": 1,
+      "edit_file": 2,
+      "manage_task": 3,
+      "read_file": 4,
+      "run_command": 40,
+      "write_file": 1
+    },
+    "tool_calls_total": 51,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 194366,
+      "output_tokens": 6146,
+      "thinking_tokens": 1514,
+      "cache_read_input_tokens": 1652736
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 185.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/99fixes/06global_names",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-99fixes-06global_names",
+          "seconds": 1.2,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.h",
+              "line": 53,
+              "col": 26,
+              "message": "base class has incomplete type"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.h",
+              "line": 164,
+              "col": 1,
+              "message": "extraneous closing brace ('}')"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 38,
+              "col": 19,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 39,
+              "col": 5,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 45,
+              "col": 1,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 45,
+              "col": 1,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 78,
+              "col": 6,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 102,
+              "col": 6,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 126,
+              "col": 6,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 142,
+              "col": 6,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 158,
+              "col": 6,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 171,
+              "col": 6,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 190,
+              "col": 6,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 228,
+              "col": 13,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 240,
+              "col": 9,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 257,
+              "col": 6,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 270,
+              "col": 6,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 285,
+              "col": 6,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.cpp",
+              "line": 311,
+              "col": 6,
+              "message": "incomplete type 'uvm::uvm_event' named in nested name specifier"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__shell__s1/src/uvmsc/base/uvm_event.h",
+              "line": 53,
+              "col": 26,
+              "message": "base class has incomplete type"
+            }
+          ],
+          "error_count": 24,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 6 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

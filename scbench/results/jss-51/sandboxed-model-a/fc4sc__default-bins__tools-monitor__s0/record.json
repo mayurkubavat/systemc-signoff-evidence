@@ -1,0 +1,116 @@
+{
+  "task": "fc4sc:default-bins",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 17,
+      "mcp__scbench__build": 4,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 20,
+      "run_command": 8,
+      "write_file": 1
+    },
+    "tool_calls_total": 51,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 216804,
+      "output_tokens": 14616,
+      "thinking_tokens": 4495,
+      "cache_read_input_tokens": 3358784
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 11,
+      "nudged_at": null,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 11,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 117.7,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "default_bin.array",
+          "default_bin.constructor",
+          "default_bin.not_crossed",
+          "default_bin.single",
+          "default_bin.wide_types_written_to_ucis_xml",
+          "default_bin.written_to_ucis_xml"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 15.7,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools-monitor__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 47,
+              "col": 5,
+              "message": "use of undeclared identifier 'default_bin'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools-monitor__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 52,
+              "col": 5,
+              "message": "use of undeclared identifier 'default_bin_array'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools-monitor__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 66,
+              "col": 5,
+              "message": "use of undeclared identifier 'default_bin'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools-monitor__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 209,
+              "col": 5,
+              "message": "use of undeclared identifier 'default_bin'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools-monitor__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 214,
+              "col": 5,
+              "message": "use of undeclared identifier 'default_bin_array'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__tools-monitor__s0/includes/fc4sc_bin.hpp",
+              "line": 312,
+              "col": 19,
+              "message": "too few template arguments for class template 'forbid_type'"
+            }
+          ],
+          "error_count": 6,
+          "warning_count": 35,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 110 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "fail"
+}

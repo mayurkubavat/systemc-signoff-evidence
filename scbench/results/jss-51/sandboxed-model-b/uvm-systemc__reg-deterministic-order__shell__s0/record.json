@@ -1,0 +1,172 @@
+{
+  "task": "uvm-systemc:reg-deterministic-order",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 2,
+      "read_file": 8,
+      "run_command": 46,
+      "write_file": 1
+    },
+    "tool_calls_total": 57,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 256430,
+      "output_tokens": 17453,
+      "thinking_tokens": 2314,
+      "cache_read_input_tokens": 3094528
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 386.9,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/30creation_order",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-02regs-30creation_order",
+          "seconds": 3.9,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 568,
+              "col": 3,
+              "message": "expected unqualified-id"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 588,
+              "col": 6,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 588,
+              "col": 6,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 615,
+              "col": 6,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 615,
+              "col": 6,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 648,
+              "col": 1,
+              "message": "unknown type name 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 648,
+              "col": 16,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 648,
+              "col": 16,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 690,
+              "col": 1,
+              "message": "unknown type name 'uvm_reg_map'; did you mean 'uvm::uvm_reg_map'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 690,
+              "col": 14,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 690,
+              "col": 14,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 729,
+              "col": 1,
+              "message": "unknown type name 'uvm_reg'; did you mean 'uvm::uvm_reg'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 729,
+              "col": 10,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 729,
+              "col": 10,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 767,
+              "col": 1,
+              "message": "unknown type name 'uvm_reg_field'; did you mean 'uvm::uvm_reg_field'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 767,
+              "col": 16,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 767,
+              "col": 16,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 818,
+              "col": 1,
+              "message": "unknown type name 'uvm_mem'; did you mean 'uvm::uvm_mem'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-deterministic-order__shell__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 818,
+              "col": 10,
+              "message": "use of undeclared identifier 'uvm_reg_block'; did you mean 'uvm::uvm_reg_block'?"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 14 insertions(+), 10 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

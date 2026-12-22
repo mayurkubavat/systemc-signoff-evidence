@@ -1,0 +1,79 @@
+{
+  "task": "crave:bdd-solver-odr",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 184,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 9,
+      "read_file": 26,
+      "run_command": 23,
+      "schedule": 1
+    },
+    "tool_calls_total": 59,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 261301,
+      "output_tokens": 13420,
+      "thinking_tokens": 9695,
+      "cache_read_input_tokens": 2264738
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 170.4,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "failed_shapes_depend_on_max_nodes",
+          "failed_shapes_do_not_displace_samplers",
+          "get_leaves_random_numbers_unchanged",
+          "many_objects_share_samplers",
+          "no_sampler_for_complex_constraints",
+          "samples_all_solutions",
+          "samples_wide_variable",
+          "shared_by_constraints_of_the_same_shape",
+          "single_variable_constraint_spread",
+          "single_variable_constraint_spread_64_bits",
+          "unused_samplers_are_released"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 355.2,
+          "errors": [
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/tests/core/test_BddSampler.cpp",
+              "line": 30,
+              "col": 10,
+              "message": "'lib/BddSampler.hpp' file not found"
+            },
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/tests/core/test_Distribution.cpp",
+              "line": 30,
+              "col": 10,
+              "message": "'lib/BddSampler.hpp' file not found"
+            }
+          ],
+          "error_count": 2,
+          "warning_count": 156,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

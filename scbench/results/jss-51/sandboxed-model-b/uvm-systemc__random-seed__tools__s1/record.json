@@ -1,0 +1,224 @@
+{
+  "task": "uvm-systemc:random-seed",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 158,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "define_subagent": 1,
+      "manage_subagents": 4,
+      "manage_task": 7,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 4,
+      "run_command": 8,
+      "run_workflow": 4,
+      "schedule": 2,
+      "send_message": 2
+    },
+    "tool_calls_total": 34,
+    "num_turns": 42,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 173994,
+      "output_tokens": 5313,
+      "thinking_tokens": 2314,
+      "cache_read_input_tokens": 1052672
+    },
+    "duration_ms": 167042,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 169.9,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/examples_uvmsc/sequence/arbitration",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 18,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__tools__s1/build-grade/tests/Testing/uvm-systemc/examples_uvmsc/sequence/arbitration/sc_main.log",
+        "golden_diff": [
+          "--- arbitration/golden/sc_main.log",
+          "+++ sc_main.log.stripped",
+          "@@ -2,11 +2,11 @@",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test arb_test...",
+          " UVM_INFO @ 0 s: arb_test [arb_test:] Sequencer Arbitration selected: SEQ_ARB_STRICT_RANDOM",
+          " UVM_INFO @ 1 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:1 SEQ_2:0 SEQ_3:0 SEQ_4:0",
+          "-UVM_INFO @ 11 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:2 SEQ_2:0 SEQ_3:0 SEQ_4:0",
+          "+UVM_INFO @ 11 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:1 SEQ_2:1 SEQ_3:0 SEQ_4:0",
+          " UVM_INFO @ 21 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:2 SEQ_2:1 SEQ_3:0 SEQ_4:0",
+          " UVM_INFO @ 31 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:2 SEQ_2:2 SEQ_3:0 SEQ_4:0",
+          "-UVM_INFO @ 41 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:3 SEQ_2:2 SEQ_3:0 SEQ_4:0",
+          "-UVM_INFO @ 51 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:3 SEQ_2:3 SEQ_3:0 SEQ_4:0",
+          "+UVM_INFO @ 41 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:2 SEQ_2:3 SEQ_3:0 SEQ_4:0",
+          "+UVM_INFO @ 51 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:2 SEQ_2:4 SEQ_3:0 SEQ_4:0",
+          " UVM_INFO @ 61 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:3 SEQ_2:4 SEQ_3:0 SEQ_4:0",
+          " UVM_INFO @ 71 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:4 SEQ_2:4 SEQ_3:0 SEQ_4:0",
+          " UVM_INFO @ 81 ms: arb_test.m_driver [RECEIVED_SEQ] Access totals: SEQ_1:4 SEQ_2:4 SEQ_3:1 SEQ_4:0"
+        ]
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/01random_seed",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-01random_seed",
+          "seconds": 0.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__tools__s1/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 52,
+              "col": 23,
+              "message": "no matching function for call to 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__tools__s1/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 53,
+              "col": 23,
+              "message": "no matching function for call to 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__tools__s1/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 54,
+              "col": 23,
+              "message": "no matching function for call to 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__tools__s1/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 59,
+              "col": 23,
+              "message": "no matching function for call to 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__tools__s1/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 65,
+              "col": 11,
+              "message": "no matching function for call to 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__tools__s1/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 66,
+              "col": 11,
+              "message": "no matching function for call to 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__tools__s1/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 67,
+              "col": 11,
+              "message": "no matching function for call to 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__tools__s1/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 68,
+              "col": 11,
+              "message": "no matching function for call to 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__tools__s1/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 72,
+              "col": 11,
+              "message": "no matching function for call to 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__tools__s1/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 75,
+              "col": 23,
+              "message": "no matching function for call to 'uvm_create_random_seed'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__random-seed__tools__s1/tests/tests/uvm-systemc/unit_tests/00basic/01random_seed/test.cpp",
+              "line": 76,
+              "col": 11,
+              "message": "no matching function for call to 'uvm_create_random_seed'"
+            }
+          ],
+          "error_count": 11,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/20sequences/01random_arbitration",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__tools__s1/build-grade/tests/Testing/uvm-systemc/unit_tests/20sequences/01random_arbitration/test.log",
+        "golden_diff": [
+          "--- 01random_arbitration/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,9 +1,9 @@",
+          " SystemC Simulation",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test test...",
+          "-sequence 0: 9 of the first 40 grants",
+          "+sequence 0: 14 of the first 40 grants",
+          " sequence 1: 13 of the first 40 grants",
+          "-sequence 2: 12 of the first 40 grants",
+          "-sequence 3: 6 of the first 40 grants",
+          "+sequence 2: 6 of the first 40 grants",
+          "+sequence 3: 7 of the first 40 grants",
+          " ** UVM TEST PASSED **",
+          " UVM_INFO <removed by verify-uvm.pl> @ 1 us: reporter [UVM/REPORT/SERVER]",
+          " --- UVM Report Summary ---"
+        ]
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/20sequences/02weighted_arbitration",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__random-seed__tools__s1/build-grade/tests/Testing/uvm-systemc/unit_tests/20sequences/02weighted_arbitration/test.log",
+        "golden_diff": [
+          "--- 02weighted_arbitration/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,9 +1,9 @@",
+          " SystemC Simulation",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test test...",
+          "-sequence 0: 15 of the first 100 grants",
+          "-sequence 1: 17 of the first 100 grants",
+          "-sequence 2: 11 of the first 100 grants",
+          "-sequence 3: 57 of the first 100 grants",
+          "+sequence 0: 10 of the first 100 grants",
+          "+sequence 1: 13 of the first 100 grants",
+          "+sequence 2: 14 of the first 100 grants",
+          "+sequence 3: 63 of the first 100 grants",
+          " ** UVM TEST PASSED **",
+          " UVM_INFO <removed by verify-uvm.pl> @ 4 us: reporter [UVM/REPORT/SERVER]",
+          " --- UVM Report Summary ---"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 77 insertions(+), 18 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

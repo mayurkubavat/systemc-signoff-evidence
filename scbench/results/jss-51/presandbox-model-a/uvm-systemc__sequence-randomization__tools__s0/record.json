@@ -1,0 +1,117 @@
+{
+  "task": "uvm-systemc:sequence-randomization",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 33,
+      "mcp__scbench__build": 2,
+      "read_file": 14,
+      "run_command": 6
+    },
+    "tool_calls_total": 55,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 210325,
+      "output_tokens": 15859,
+      "thinking_tokens": 4779,
+      "cache_read_input_tokens": 3072089
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 113.8,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/05randomize",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-05randomize",
+          "seconds": 1.4,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s0/src/uvmsc/macros/uvm_object_defines.h",
+              "line": 56,
+              "col": 25,
+              "message": "no template named 'HasRandomize'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s0/src/uvmsc/macros/uvm_object_defines.h",
+              "line": 57,
+              "col": 26,
+              "message": "invalid use of 'this' outside of a non-static member function"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s0/src/uvmsc/macros/uvm_object_defines.h",
+              "line": 60,
+              "col": 26,
+              "message": "no template named 'HasRandomize'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s0/src/uvmsc/macros/uvm_object_defines.h",
+              "line": 61,
+              "col": 51,
+              "message": "'__PSI_TYPE' does not refer to a value"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "'m_uvm_randomize' marked 'override' but does not override any member functions"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s0/src/uvmsc/macros/uvm_object_defines.h",
+              "line": 56,
+              "col": 25,
+              "message": "no template named 'HasRandomize'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s0/src/uvmsc/macros/uvm_object_defines.h",
+              "line": 57,
+              "col": 26,
+              "message": "invalid use of 'this' outside of a non-static member function"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s0/src/uvmsc/macros/uvm_object_defines.h",
+              "line": 60,
+              "col": 26,
+              "message": "no template named 'HasRandomize'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s0/src/uvmsc/macros/uvm_object_defines.h",
+              "line": 61,
+              "col": 51,
+              "message": "'__PSI_TYPE' does not refer to a value"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__tools__s0/src/uvmsc/report/uvm_report_handler.h",
+              "line": 73,
+              "col": 3,
+              "message": "'m_uvm_randomize' marked 'override' but does not override any member functions"
+            }
+          ],
+          "error_count": 10,
+          "warning_count": 4,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 6 files changed, 104 insertions(+), 8 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

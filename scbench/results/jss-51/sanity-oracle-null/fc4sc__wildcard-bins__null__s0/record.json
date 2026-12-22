@@ -1,0 +1,163 @@
+{
+  "task": "fc4sc:wildcard-bins",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "fc4sc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "wildcard_bin.bad_patterns",
+          "wildcard_bin.bad_sizes",
+          "wildcard_bin.binary_patterns",
+          "wildcard_bin.literal_extension",
+          "wildcard_bin.literal_patterns",
+          "wildcard_bin.sampling",
+          "wildcard_bin.signed_literals",
+          "wildcard_bin.signed_types",
+          "wildcard_bin.values"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 4.7,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 33,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 35,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 36,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 37,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 38,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 42,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 42,
+              "col": 43,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 43,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 44,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 49,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 51,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 52,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 63,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 64,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 65,
+              "col": 32,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 69,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 70,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 71,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard'"
+            },
+            {
+              "file": "<worktree>/fc4sc__wildcard-bins__null__s0/test/fc4sc/wildcard_bin_test.cpp",
+              "line": 75,
+              "col": 13,
+              "message": "use of undeclared identifier 'wildcard_values'"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

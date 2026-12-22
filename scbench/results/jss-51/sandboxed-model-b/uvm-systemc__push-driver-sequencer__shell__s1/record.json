@@ -1,0 +1,70 @@
+{
+  "task": "uvm-systemc:push-driver-sequencer",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 5,
+      "read_file": 7,
+      "run_command": 39,
+      "write_file": 3
+    },
+    "tool_calls_total": 54,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 265905,
+      "output_tokens": 9363,
+      "thinking_tokens": 1849,
+      "cache_read_input_tokens": 1890304
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 260.8,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/03push",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-03push",
+          "seconds": 3.4,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__shell__s1/src/uvmsc/seq/uvm_push_sequencer.h",
+              "line": 35,
+              "col": 3,
+              "message": "no template named 'uvm_blocking_put_port'; did you mean 'tlm::tlm_nonblocking_put_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__shell__s1/src/uvmsc/seq/uvm_push_driver.h",
+              "line": 26,
+              "col": 10,
+              "message": "'uvmsc/base/uvm_report_server.h' file not found"
+            }
+          ],
+          "error_count": 2,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 12 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

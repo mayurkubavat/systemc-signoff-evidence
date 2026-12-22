@@ -1,0 +1,101 @@
+{
+  "task": "uvm-systemc:uvm-pool",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 10,
+      "mcp__scbench__build": 6,
+      "mcp__scbench__list_tests": 2,
+      "mcp__scbench__run_test": 2,
+      "read_file": 7,
+      "run_command": 25,
+      "write_file": 3
+    },
+    "tool_calls_total": 55,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 195818,
+      "output_tokens": 13338,
+      "thinking_tokens": 3979,
+      "cache_read_input_tokens": 1923072
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 170.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/10pool",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 0,
+          "UVM_WARNING": 2,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__uvm-pool__tools__s1/build-grade/tests/Testing/uvm-systemc/unit_tests/00basic/10pool/test.log",
+        "golden_diff": [
+          "--- 10pool/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -6,30 +6,27 @@",
+          " forward: 10 20 25 30",
+          " backward: 30 25 20 10",
+          " a warning for a key which does not exist is expected",
+          "-UVM_WARNING @ 0 s: reporter [POOLDEL] delete: pool key doesn't exist. Ignoring delete request",
+          "+UVM_WARNING @ 0 s: reporter [POOLDEL] do_delete: key does not exist",
+          " after delete: num 3",
+          "-copy has 3 items, the original 2",
+          "-forward: 10 20 30",
+          "-backward: 30 20 10",
+          "----------------------------------------------------",
+          "-Name           Type              Size  Value",
+          "----------------------------------------------------",
+          "-copy           uvm_pool          -     @<removed by verify-uvm.pl>",
+          "-  pool         aa_object_string  3     -",
+          "-    [-key0--]                    -1    ten",
+          "-    [-key1--]                    -1    twenty again",
+          "-    [-key2--]                    -1    thirty",
+          "----------------------------------------------------",
+          "+copy has 0 items, the original 2",
+          "+forward:",
+          "+backward:",
+          "+------------------------------",
+          "+Name    Type       Size  Value",
+          "+------------------------------",
+          "+copy    <unknown>  -     @<removed by verify-uvm.pl>",
+          "+  copy  pool       0     -",
+          "+------------------------------",
+          " global get(1) = 'global one'",
+          " event names: a, b; num 2",
+          " second get returns the same event: 1",
+          " added event found: 1",
+          " names: a b own",
+          " a warning for a name which does not exist is expected",
+          "-UVM_WARNING @ 0 s: reporter [POOLDEL] delete: key 'z' doesn't exist",
+          "+UVM_WARNING @ 0 s: reporter [POOLDEL] do_delete: key does not exist",
+          " events left: 2",
+          " global event: shared, same again: 1",
+          "... (diff truncated)"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 20 insertions(+), 54 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

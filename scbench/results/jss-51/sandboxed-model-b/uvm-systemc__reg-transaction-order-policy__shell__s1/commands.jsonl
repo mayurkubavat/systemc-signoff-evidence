@@ -1,0 +1,25 @@
+{"tool": "run_command", "args": "ls -R"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "find . -name \"uvm_reg_map.*\""}
+{"tool": "run_command", "args": "ls"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/CMakeLists.txt"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg -maxdepth 1"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvm.h"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvm"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvm"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_layer.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/base/uvm_object.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "define_subagent", "args": "Implement uvm_reg_transaction_order_policy and add support to uvm_reg_map. implementer"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s1/src/uvmsc/reg/uvm_reg_bus_op.h"}
+{"tool": "manage_task", "args": "list"}
+{"tool": "manage_subagents", "args": "list"}
+{"tool": "schedule", "args": "30 Check if the subagent has finished its task."}
+{"tool": "manage_subagents", "args": "list"}
+{"tool": "schedule", "args": "60 Check if the subagent has finished its task again."}
+{"tool": "schedule", "args": "60 Check if the subagent has finished the refactoring."}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. && make && ctest"}
+{"tool": "run_command", "args": "ls -F build/"}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake .. && make"}

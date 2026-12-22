@@ -1,0 +1,73 @@
+{
+  "task": "fc4sc:cross-all-hit-bins",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 120,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 5,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 6,
+      "run_command": 8,
+      "write_file": 1
+    },
+    "tool_calls_total": 23,
+    "num_turns": 30,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 123495,
+      "output_tokens": 8692,
+      "thinking_tokens": 4168,
+      "cache_read_input_tokens": 945859
+    },
+    "duration_ms": 68775,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 17,
+      "nudged_at": null,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 17,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 72.0,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "cross_all_hit_bins.overlapping_bins",
+          "cross_all_hit_bins.value_and_transition_bin"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 2
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 27 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

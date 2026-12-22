@@ -1,0 +1,39 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "python3 -c \"import os; print(os.listdir('.'))\""}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp"}
+{"tool": "read_file", "args": "1718 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 1650"}
+{"tool": "run_command", "args": "grep -n \"uvm_component::~uvm_component\" <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp"}
+{"tool": "read_file", "args": "1650 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 1500"}
+{"tool": "read_file", "args": "1200 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 1000"}
+{"tool": "read_file", "args": "1400 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 1200"}
+{"tool": "read_file", "args": "1600 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 1400"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_domain.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_domain.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_phase.h"}
+{"tool": "run_command", "args": "python3 -c \"import os; print(os.getcwd())\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 1"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_domain.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_phase.cpp"}
+{"tool": "read_file", "args": "850 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_phase.cpp 801"}
+{"tool": "read_file", "args": "875 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_phase.cpp 851"}
+{"tool": "run_command", "args": "grep -n \"void uvm_domain::add\" <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_domain.cpp"}
+{"tool": "read_file", "args": "113 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_phase.h 109"}
+{"tool": "run_command", "args": "ls -R <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/"}
+{"tool": "run_command", "args": "python3 -c \"import os; print(os.listdir('<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests'))\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/tests/CMakeLists.txt"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/scratch/reproduce_bug.cpp"}
+{"tool": "run_command", "args": "g++ -I<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src -I$SYSTEMC_HOME/include -L<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/build/src -L$SYSTEMC_HOME/lib-linux64 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/scratch/reproduce_bug.cpp -luvm-systemc -lsystemc -o <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/s\u2026"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_domain.h"}
+{"tool": "read_file", "args": "1445 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 1430"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp"}
+{"tool": "read_file", "args": "680 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 666"}
+{"tool": "read_file", "args": "642 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp 634"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/base/uvm_component.cpp"}
+{"tool": "read_file", "args": "300 <worktree>/uvm-systemc__component-schedule-lifetime__shell__s0/src/uvmsc/phasing/uvm_phase.h 1"}
+{"tool": "write_file", "args": "<cli-home>/..."}

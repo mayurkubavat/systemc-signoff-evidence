@@ -1,0 +1,131 @@
+{
+  "task": "crave:sv-signedness",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 185,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_subagents": 1,
+      "manage_task": 1,
+      "read_file": 12,
+      "run_command": 37,
+      "send_message": 1
+    },
+    "tool_calls_total": 52,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 208906,
+      "output_tokens": 6784,
+      "thinking_tokens": 2012,
+      "cache_read_input_tokens": 1542144
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 169.5,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "default_signedness",
+          "sv_signedness_at_definition",
+          "sv_signedness_config",
+          "sv_signedness_evaluator_values",
+          "sv_signedness_rules",
+          "sv_signedness_solutions",
+          "sv_signedness_solver_evaluator_agree"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 58.6,
+          "errors": [
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/tests/core/test_Evaluations.cpp",
+              "line": 621,
+              "col": 28,
+              "message": "use of undeclared identifier 'sv_signedness'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/tests/core/test_Evaluations.cpp",
+              "line": 633,
+              "col": 17,
+              "message": "use of undeclared identifier 'sv_signedness'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/tests/core/test_Evaluations.cpp",
+              "line": 642,
+              "col": 18,
+              "message": "use of undeclared identifier 'sv_signedness'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/tests/core/test_Evaluations.cpp",
+              "line": 647,
+              "col": 3,
+              "message": "use of undeclared identifier 'set_sv_signedness'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/tests/core/test_Evaluations.cpp",
+              "line": 653,
+              "col": 17,
+              "message": "use of undeclared identifier 'sv_signedness'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/tests/core/test_Evaluations.cpp",
+              "line": 654,
+              "col": 3,
+              "message": "use of undeclared identifier 'set_sv_signedness'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/tests/core/test_Evaluations.cpp",
+              "line": 656,
+              "col": 17,
+              "message": "use of undeclared identifier 'sv_signedness'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/tests/core/test_Evaluations.cpp",
+              "line": 658,
+              "col": 3,
+              "message": "use of undeclared identifier 'set_sv_signedness'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/tests/core/test_SvSignedness.cpp",
+              "line": 39,
+              "col": 48,
+              "message": "use of undeclared identifier 'sv_signedness'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/tests/core/test_SvSignedness.cpp",
+              "line": 39,
+              "col": 67,
+              "message": "use of undeclared identifier 'set_sv_signedness'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/tests/core/test_SvSignedness.cpp",
+              "line": 40,
+              "col": 28,
+              "message": "use of undeclared identifier 'set_sv_signedness'"
+            }
+          ],
+          "error_count": 11,
+          "warning_count": 148,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

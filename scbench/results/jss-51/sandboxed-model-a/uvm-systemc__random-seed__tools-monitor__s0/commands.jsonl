@@ -1,0 +1,57 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "grep -r \"SEQ_ARB\" src/uvmsc | head -n 20"}
+{"tool": "run_command", "args": "ls -d <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "grep -n \"void uvm_sequencer_base::m_update_lists\" <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "grep -n \"m_arbitration\" <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.cpp | grep \"=\""}
+{"tool": "run_command", "args": "sed -n '960,1100p' <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "find src/uvm -name \"uvm_macros.h\""}
+{"tool": "run_command", "args": "ls src/uvm"}
+{"tool": "run_command", "args": "ls src/uvmsc/base"}
+{"tool": "run_command", "args": "find src/uvmsc -name \"uvm_globals.h\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/base/uvm_globals.h"}
+{"tool": "run_command", "args": "find src/uvmsc/seq -name \"uvm_sequencer.h\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer.h"}
+{"tool": "run_command", "args": "ls <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_param_base.h"}
+{"tool": "run_command", "args": "ls <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_param_base.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_param_base.h"}
+{"tool": "run_command", "args": "grep -n \"m_choose_next_request\" <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "sed -n '930,1100p' <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "cat <<EOF > test_reseed.cpp\n#include <iostream>\n#include <cstdlib>\n#include <ctime>\n\nint main() {\n    srand(25);\n    for(int i=0; i<5; ++i) std::cout << rand() % 100 << \" \";\n    std::cout << std::endl;\n    srand(25);\n    for(int i=0; i<5; ++i) std::cout << rand() % 100 << \" \";\n    std::cout << std::endl;\n    return 0;\n}\nEOF\ng++ test_reseed.cpp -o test_reseed\n./test_reseed\n"}
+{"tool": "run_command", "args": "ls tests/tests/sequence/arbitration"}
+{"tool": "run_command", "args": "ls tests/tests"}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc"}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc/examples_uvmsc/sequence/arbitration"}
+{"tool": "run_command", "args": "cat tests/tests/uvm-systemc/examples_uvmsc/sequence/arbitration/golden"}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc/examples_uvmsc/sequence/arbitration/golden"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__random-seed__tools-monitor__s0/tests/tests/uvm-systemc/examples_uvmsc/sequence/arbitration/golden/sc_main.log"}
+{"tool": "run_command", "args": "grep -r \"srand\" src/uvmsc | grep -v \"TODO\""}
+{"tool": "run_command", "args": "cat src/uvmsc/base/uvm_component.h | grep -A 5 \"class uvm_component\""}
+{"tool": "run_command", "args": "cat src/uvmsc/base/uvm_component.cpp | grep -A 20 \"uvm_component::uvm_component\""}
+{"tool": "run_command", "args": "grep -r \"uvm_create_random_seed\" src/uvmsc | grep -v \"TODO\""}
+{"tool": "run_command", "args": "grep -r \"uvm_create_random_seed\" src/uvmsc"}
+{"tool": "run_command", "args": "grep -r \"uvm_create_random_seed\" src/uvm"}
+{"tool": "run_command", "args": "grep -r \"uvm_create_random_seed\" src/uvmsc/.."}
+{"tool": "run_command", "args": "grep -r \"uvm_global_random_seed\" src/uvmsc"}
+{"tool": "run_command", "args": "ls src/uvmsc/rng"}
+{"tool": "run_command", "args": "find src/uvmsc -maxdepth 2"}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc/examples_uvmsc/sequence/arbitration"}
+{"tool": "run_command", "args": "read_file <worktree>/uvm-systemc__random-seed__tools-monitor__s0/tests/tests/uvm-systemc/examples_uvmsc/sequence/arbitration/sc_main.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__random-seed__tools-monitor__s0/tests/tests/uvm-systemc/examples_uvmsc/sequence/arbitration/sc_main.cpp"}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc/examples_uvmsc/sequence/arbitration/seq_arb_sequencer.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__random-seed__tools-monitor__s0/tests/tests/uvm-systemc/examples_uvmsc/sequence/arbitration/seq_arb_sequencer.h"}
+{"tool": "run_command", "args": "cat src/uvmsc/seq/uvm_sequencer_base.cpp | grep -n \"m_choose_next_request\" -A 100 | grep \"m_arbitration == SEQ_ARB_RANDOM\" -A 5"}
+{"tool": "run_command", "args": "sed -n '40,50p' src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "sed -n '42,47p' src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "sed -n '42,47p' src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "sed -n '42,47p' src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "python3 -c \"print((5 - 2) + 2 + 1)\""}
+{"tool": "run_command", "args": "grep -n \"g_sequencer_id\" <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "sed -n '930,1100p' <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "grep -n \"g_request_id\" <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "run_command", "args": "cat <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.h | grep \"struct uvm_sequence_request\" -A 10"}
+{"tool": "run_command", "args": "grep -n \"struct uvm_sequence_request\" <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.h"}
+{"tool": "run_command", "args": "grep -r \"uvm_sequence_request\" <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/"}
+{"tool": "run_command", "args": "grep -n \"class uvm_sequence_request\" <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.h"}
+{"tool": "run_command", "args": "sed -n '188,210p' <worktree>/uvm-systemc__random-seed__tools-monitor__s0/src/uvmsc/seq/uvm_sequencer_base.h"}

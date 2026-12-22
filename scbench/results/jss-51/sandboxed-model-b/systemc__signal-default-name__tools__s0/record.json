@@ -1,0 +1,67 @@
+{
+  "task": "systemc:signal-default-name",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 204,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 18,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 1,
+      "read_file": 5,
+      "run_command": 7,
+      "run_workflow": 19
+    },
+    "tool_calls_total": 53,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 238514,
+      "output_tokens": 16344,
+      "thinking_tokens": 1980,
+      "cache_read_input_tokens": 3162112
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 181.2,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "systemc/communication/sc_signal/default_name",
+        "seconds": 0.3,
+        "uvm_counts": null,
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/systemc__signal-default-name__tools__s0/build-grade/tests/Testing/systemc/communication/sc_signal/default_name/default_name.log",
+        "golden_diff": [
+          "--- default_name/golden/default_name.log",
+          "+++ default_name.log.stripped",
+          "@@ -1,7 +1,7 @@",
+          " SystemC Simulation",
+          " signal_0",
+          "-sig_0",
+          "+item_1",
+          " buffer_0",
+          "-buf_0",
+          "+item_3",
+          "",
+          " default constructed items: 4"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 2 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

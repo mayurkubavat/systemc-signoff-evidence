@@ -1,0 +1,56 @@
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\"; which cmake ninja ctest"}
+{"tool": "run_command", "args": "find src -name \"*.h\" -o -name \"*.cpp\""}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME && cmake --build build"}
+{"tool": "manage_task", "args": "status <id>/task-8"}
+{"tool": "manage_task", "args": "status <id>/task-8"}
+{"tool": "manage_task", "args": "status <id>/task-8"}
+{"tool": "read_file", "args": "0 100 <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "grep -n \"tests\" CMakeLists.txt; grep -n \"ENABLE_REGRESSION\" CMakeLists.txt"}
+{"tool": "run_command", "args": "ls tests"}
+{"tool": "run_command", "args": "ls tests/tests"}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc"}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc/unit_tests"}
+{"tool": "read_file", "args": "0 100 <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "0 186 <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/tests/CMakeLists.txt 101"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME -DENABLE_REGRESSION=ON"}
+{"tool": "run_command", "args": "cmake --build build && ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "cmake --build build --target all-tests"}
+{"tool": "manage_task", "args": "status <id>/task-40"}
+{"tool": "manage_task", "args": "status <id>/task-40"}
+{"tool": "manage_task", "args": "status <id>/task-40"}
+{"tool": "manage_task", "args": "status <id>/task-40"}
+{"tool": "run_command", "args": "sleep 5"}
+{"tool": "manage_task", "args": "status <id>/task-40"}
+{"tool": "manage_task", "args": "status <id>/task-40"}
+{"tool": "manage_task", "args": "status <id>/task-40"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure"}
+{"tool": "manage_task", "args": "status <id>/task-60"}
+{"tool": "read_file", "args": "0 100 <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/src/uvmsc/seq/uvm_seq.h 1"}
+{"tool": "read_file", "args": "0 100 <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/src/uvm.h 1"}
+{"tool": "run_command", "args": "find src -name \"uvm\""}
+{"tool": "read_file", "args": "0 100 <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/src/uvm 1"}
+{"tool": "read_file", "args": "0 245 <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/src/uvm.h 195"}
+{"tool": "read_file", "args": "0 100 <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/src/uvmsc/seq/uvm_sequence.h 1"}
+{"tool": "read_file", "args": "0 227 <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/src/uvmsc/seq/uvm_sequence.h 101"}
+{"tool": "read_file", "args": "0 100 <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/src/uvmsc/macros/uvm_sequence_defines.h 1"}
+{"tool": "read_file", "args": "0 173 <worktree>/uvm-systemc__uvm-sequence-library__shell__s0/src/uvmsc/macros/uvm_sequence_defines.h 101"}
+{"tool": "run_command", "args": "grep -rn \"uvm_sequence_library\" ."}
+{"tool": "search_web", "args": "\"uvm_sequence_library.svh\" github"}
+{"tool": "search_web", "args": "\"class uvm_sequence_library\" \"m_init_sequence_library\" OR \"init_sequence_library\""}
+{"tool": "search_web", "args": "\"uvm_sequence_library\" \"select_sequence\" \"selection_mode\" \"SEQLIB\""}
+{"tool": "search_web", "args": "\"class uvm_sequence_library\" \"m_init_sequence_library\" github \"uvm_sequence_library.svh\""}
+{"tool": "search_web", "args": "\"default_sequence.config\" \"uvm_sequence_library\""}
+{"tool": "search_web", "args": "\"class uvm_sequence_library\" site:github.com \"pre_start\" OR \"body\" \"SEQLIB\""}
+{"tool": "search_web", "args": "\"SEQLIB/START\" \"SEQLIB/NOSEQS\" \"uvm_sequence_library\""}
+{"tool": "search_web", "args": "\"`uvm_info(\\\"SEQLIB/START\\\"\" OR \"`uvm_error(\\\"SEQLIB/NOSEQS\\\"\""}
+{"tool": "search_web", "args": "\"SEQLIB/START\" site:raw.githubusercontent.com OR site:github.com \"uvm_sequence_library.svh\""}
+{"tool": "search_web", "args": "\"Starting sequence library %s in %s phase\""}
+{"tool": "search_web", "args": "\"task body();\" \"Starting sequence library\" \"uvm_sequence_library.svh\""}
+{"tool": "search_web", "args": "\"class uvm_sequence_library_cfg\" site:github.com"}
+{"tool": "search_web", "args": "\"function int unsigned select_sequence\" \"uvm_sequence_library.svh\""}
+{"tool": "search_web", "args": "\"select_sequence = counter\" OR \"counter > max\" \"uvm_sequence_library.svh\""}
+{"tool": "search_web", "args": "\"function void add_sequence\" \"remove_sequence\" \"uvm_sequence_library\""}
+{"tool": "search_web", "args": "\"SEQLIB\" \"remove_sequence\" site:github.com OR site:verificationacademy.com"}
+{"tool": "search_web", "args": "\"function void remove_sequence\" \"uvm_warning\" OR \"uvm_report_warning\" OR \"SEQLIB\""}
+{"tool": "search_web", "args": "\"SEQLIB/\" site:github.com \"uvm_sequence_library.svh\""}

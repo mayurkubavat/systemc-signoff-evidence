@@ -1,0 +1,148 @@
+{
+  "task": "uvm-systemc:push-driver-sequencer",
+  "arm": "tools-uvmref",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 144,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 2,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "mcp__uvmref__uvm_ref_search": 1,
+      "read_file": 8,
+      "run_command": 9,
+      "run_workflow": 1,
+      "write_file": 4
+    },
+    "tool_calls_total": 29,
+    "num_turns": 39,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 200383,
+      "output_tokens": 8887,
+      "thinking_tokens": 3321,
+      "cache_read_input_tokens": 983040
+    },
+    "duration_ms": 81552,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 84.5,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/03push",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-03push",
+          "seconds": 3.4,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/src/uvmsc/seq/uvm_push_sequencer.h",
+              "line": 38,
+              "col": 3,
+              "message": "no template named 'uvm_blocking_put_port'; did you mean 'tlm::tlm_nonblocking_put_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/src/uvmsc/seq/uvm_push_driver.h",
+              "line": 38,
+              "col": 8,
+              "message": "no template named 'tlm_blocking_put_imp' in namespace 'tlm'; did you mean 'tlm_blocking_put_if'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/src/uvmsc/seq/uvm_push_driver.h",
+              "line": 38,
+              "col": 8,
+              "message": "too many template arguments for class template 'tlm_blocking_put_if'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 45,
+              "col": 3,
+              "message": "using declaration refers into '::uvm::uvm_report_object', which is not a base class of 'driver'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 45,
+              "col": 3,
+              "message": "using declaration refers into '::uvm::uvm_report_object', which is not a base class of 'driver'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 45,
+              "col": 3,
+              "message": "using declaration refers into '::uvm::uvm_report_object', which is not a base class of 'driver'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 45,
+              "col": 3,
+              "message": "using declaration refers into '::uvm::uvm_report_object', which is not a base class of 'driver'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 47,
+              "col": 39,
+              "message": "type 'uvm_push_driver<item>' is not a direct or virtual base of 'driver'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 57,
+              "col": 5,
+              "message": "use of undeclared identifier 'rsp_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 123,
+              "col": 19,
+              "message": "no member named 'connect' in 'tlm::tlm_nonblocking_put_port<item>'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 123,
+              "col": 32,
+              "message": "no member named 'req_export' in 'driver'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/tests/tests/uvm-systemc/unit_tests/30seq/03push/test.cpp",
+              "line": 124,
+              "col": 10,
+              "message": "no member named 'rsp_port' in 'driver'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/src/uvmsc/factory/uvm_component_registry.h",
+              "line": 148,
+              "col": 10,
+              "message": "cannot initialize return object of type 'uvm_component *' with an lvalue of type 'driver *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__push-driver-sequencer__tools-uvmref__s0/src/uvmsc/seq/uvm_push_sequencer.h",
+              "line": 62,
+              "col": 17,
+              "message": "no member named 'put' in 'tlm::tlm_nonblocking_put_if<item>'"
+            }
+          ],
+          "error_count": 14,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 8 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

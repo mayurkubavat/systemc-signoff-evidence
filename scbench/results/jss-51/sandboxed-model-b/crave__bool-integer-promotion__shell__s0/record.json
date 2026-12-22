@@ -1,0 +1,175 @@
+{
+  "task": "crave:bool-integer-promotion",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 10,
+      "read_file": 21,
+      "run_command": 22
+    },
+    "tool_calls_total": 53,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 274371,
+      "output_tokens": 15674,
+      "thinking_tokens": 3013,
+      "cache_read_input_tokens": 3282944
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 367.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "bool_integer_operands",
+          "bool_integer_promotion_width",
+          "if_then_else_mixed_t1"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 130.0,
+          "errors": [
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 435,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 435,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 458,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 458,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 467,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 467,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 476,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 476,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 485,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 485,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 508,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 508,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 526,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 526,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 535,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 535,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 544,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 544,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            },
+            {
+              "file": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp",
+              "line": 552,
+              "col": 6,
+              "message": "no template named 'metaSMTVisitorImpl'; did you mean 'crave::metaSMTVisitorImpl'?"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 143,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 67 insertions(+), 62 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

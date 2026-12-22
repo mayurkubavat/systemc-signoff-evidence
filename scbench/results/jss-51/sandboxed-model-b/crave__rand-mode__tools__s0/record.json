@@ -1,0 +1,183 @@
+{
+  "task": "crave:rand-mode",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 13,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 15,
+      "run_command": 19,
+      "run_workflow": 1
+    },
+    "tool_calls_total": 51,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 186640,
+      "output_tokens": 11786,
+      "thinking_tokens": 3483,
+      "cache_read_input_tokens": 1648640
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 298.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "rand_mode_object",
+          "rand_mode_variable"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 91.0,
+          "errors": [
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/VariableBase.hpp",
+              "line": 113,
+              "col": 8,
+              "message": "class member cannot be redeclared"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/VariableBase.hpp",
+              "line": 114,
+              "col": 8,
+              "message": "class member cannot be redeclared"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 275,
+              "col": 20,
+              "message": "only virtual member functions can be marked 'override'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 265,
+              "col": 3,
+              "message": "type 'crv_variable_base<bool>' is not a direct or virtual base of 'crave::crv_variable<bool>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 266,
+              "col": 3,
+              "message": "no member named 'value' in 'crave::crv_variable<bool>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 266,
+              "col": 3,
+              "message": "no member named 'value' in 'crave::crv_variable<bool>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 266,
+              "col": 3,
+              "message": "no member named 'value' in 'crave::crv_variable<bool>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 268,
+              "col": 3,
+              "message": "no member named 'value' in 'crave::crv_variable<bool>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 268,
+              "col": 3,
+              "message": "no member named 'value' in 'crave::crv_variable<bool>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 268,
+              "col": 3,
+              "message": "no member named 'value' in 'crave::crv_variable<bool>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 277,
+              "col": 11,
+              "message": "no member named 'value' in 'crave::crv_variable<bool>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 282,
+              "col": 33,
+              "message": "no member named 'var' in 'crave::crv_variable<bool>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Variable.hpp",
+              "line": 286,
+              "col": 38,
+              "message": "call to non-static member function without an object argument"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Experimental.hpp",
+              "line": 77,
+              "col": 3,
+              "message": "no member named 'value' in 'crv_variable<T, typename std::enable_if<is_better_enum<T>::value>::type>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Experimental.hpp",
+              "line": 77,
+              "col": 3,
+              "message": "no member named 'value' in 'crv_variable<T, typename std::enable_if<is_better_enum<T>::value>::type>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Experimental.hpp",
+              "line": 82,
+              "col": 29,
+              "message": "use of undeclared identifier 'var'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Experimental.hpp",
+              "line": 84,
+              "col": 37,
+              "message": "use of undeclared identifier 'actual_value'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/Experimental.hpp",
+              "line": 85,
+              "col": 49,
+              "message": "use of undeclared identifier 'actual_value'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/../ir/../frontend/bitsize_traits.hpp",
+              "line": 64,
+              "col": 17,
+              "message": "static assertion failed due to requirement 'sizeof(crave::Constant) == 0': zero-sized type"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__tools__s0/crave/src/lib/experimental/../../crave/experimental/VariableBase.hpp",
+              "line": 113,
+              "col": 8,
+              "message": "class member cannot be redeclared"
+            }
+          ],
+          "error_count": 51,
+          "warning_count": 123,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 29 insertions(+), 4 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

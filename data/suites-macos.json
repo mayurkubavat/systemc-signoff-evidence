@@ -1,0 +1,44 @@
+{
+  "crave-examples": {
+    "total": 25,
+    "pass": 25,
+    "fail": 0,
+    "skip": 0
+  },
+  "crave-tests": {
+    "total": 344,
+    "pass": 344,
+    "fail": 0,
+    "skip": 0
+  },
+  "fc4sc-tests": {
+    "total": 133,
+    "pass": 133,
+    "fail": 0,
+    "skip": 0
+  },
+  "systemc-examples": {
+    "total": 35,
+    "pass": 35,
+    "fail": 0,
+    "skip": 0
+  },
+  "systemc-tests": {
+    "total": 917,
+    "pass": 917,
+    "fail": 0,
+    "skip": 0
+  },
+  "uvm-systemc-integ-tests": {
+    "total": 122,
+    "pass": 122,
+    "fail": 0,
+    "skip": 0
+  },
+  "uvm-systemc-tests": {
+    "total": 118,
+    "pass": 118,
+    "fail": 0,
+    "skip": 0
+  }
+}

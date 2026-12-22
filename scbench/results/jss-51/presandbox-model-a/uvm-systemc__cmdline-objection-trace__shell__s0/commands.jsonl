@@ -1,0 +1,59 @@
+{"tool": "run_command", "args": "git status"}
+{"tool": "run_command", "args": "git log -n 5 --oneline"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\""}
+{"tool": "run_command", "args": "git grep -i \"uvm_objection\" src/"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME -DBUILD_TESTING=ON"}
+{"tool": "run_command", "args": "git grep -i \"regression\" CMakeLists.txt"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME -DENABLE_REGRESSION=ON"}
+{"tool": "run_command", "args": "ninja -C build"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/phasing/uvm_objection.h 50"}
+{"tool": "read_file", "args": "250 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/phasing/uvm_objection.h 121"}
+{"tool": "manage_task", "args": "status <id>/task-18"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/phasing/uvm_objection.cpp 1"}
+{"tool": "read_file", "args": "200 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/phasing/uvm_objection.cpp 101"}
+{"tool": "run_command", "args": "git grep -n \"m_objection_init\" src/"}
+{"tool": "read_file", "args": "560 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/phasing/uvm_objection.cpp 515"}
+{"tool": "read_file", "args": "1010 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/phasing/uvm_objection.cpp 970"}
+{"tool": "read_file", "args": "1100 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/phasing/uvm_objection.cpp 1050"}
+{"tool": "manage_task", "args": "status <id>/task-18"}
+{"tool": "manage_task", "args": "status <id>/task-18"}
+{"tool": "run_command", "args": "ctest --test-dir build"}
+{"tool": "run_command", "args": "ctest --test-dir build -R \"00hello\" --output-on-failure"}
+{"tool": "run_command", "args": "ninja -C build help"}
+{"tool": "run_command", "args": "ninja -C build unit_tests-40phasing-04objection"}
+{"tool": "run_command", "args": "ctest --test-dir build -R \"04objection\" --output-on-failure"}
+{"tool": "run_command", "args": "git grep -i \"UVM_\" src/uvmsc/base/uvm_cmdline*"}
+{"tool": "read_file", "args": "150 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/base/uvm_cmdline_settings.cpp 1"}
+{"tool": "read_file", "args": "300 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/base/uvm_cmdline_settings.cpp 151"}
+{"tool": "read_file", "args": "500 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/base/uvm_cmdline_settings.cpp 301"}
+{"tool": "read_file", "args": "600 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/base/uvm_cmdline_settings.cpp 501"}
+{"tool": "read_file", "args": "900 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/base/uvm_cmdline_settings.cpp 750"}
+{"tool": "read_file", "args": "1050 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/base/uvm_cmdline_settings.cpp 900"}
+{"tool": "run_command", "args": "git grep -n \"uvm_cmdline_settings\" src/"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/base/uvm_root.cpp 90"}
+{"tool": "run_command", "args": "git grep -i \"OBJECTION_TRACE\""}
+{"tool": "run_command", "args": "git grep \"UVM_PHASE_TRACE\""}
+{"tool": "run_command", "args": "git grep -n \"UVM_PHASE_TRACE\" src/uvmsc/phasing/uvm_phase.cpp"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/phasing/uvm_phase.cpp 90"}
+{"tool": "search_web", "args": "\"UVM_OBJECTION_TRACE\" uvm_objection"}
+{"tool": "search_web", "args": "\"UVM_OBJECTION_TRACE\" filetype:svh OR site:github.com \"uvm_objection\""}
+{"tool": "run_command", "args": "git grep \"new uvm_objection\" src/"}
+{"tool": "read_file", "args": "180 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/phasing/uvm_phase.cpp 130"}
+{"tool": "run_command", "args": "git grep -n \"phase_done = new uvm_objection\" src/"}
+{"tool": "read_file", "args": "90 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/phasing/uvm_phase.cpp 70"}
+{"tool": "run_command", "args": "git grep -n \"new uvm_phase\" src/"}
+{"tool": "run_command", "args": "head -n 50 src/uvmsc/phasing/uvm_common_phases.cpp"}
+{"tool": "run_command", "args": "git grep -n \"~uvm_objection\" src/"}
+{"tool": "run_command", "args": "git grep \"get_root\" src/"}
+{"tool": "run_command", "args": "git grep -n \"m_uvm_get_root\" src/"}
+{"tool": "read_file", "args": "450 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/base/uvm_root.cpp 425"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/base/uvm_cmdline_processor.cpp 100"}
+{"tool": "read_file", "args": "260 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/base/uvm_cmdline_processor.cpp 215"}
+{"tool": "read_file", "args": "290 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/base/uvm_cmdline_processor.cpp 254"}
+{"tool": "run_command", "args": "git grep -n \"turn_on_tracing\" src/"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/conf/uvm_config_db_options.cpp 30"}
+{"tool": "read_file", "args": "92 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s0/src/uvmsc/conf/uvm_config_db_options.cpp 60"}
+{"tool": "run_command", "args": "git grep -n \"m_trace_mode\" src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "run_command", "args": "git grep -n \"m_objections\" src/"}
+{"tool": "run_command", "args": "git grep \"uvm_test_done_objection\" src/"}

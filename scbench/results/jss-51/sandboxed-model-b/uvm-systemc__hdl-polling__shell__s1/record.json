@@ -1,0 +1,185 @@
+{
+  "task": "uvm-systemc:hdl-polling",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 178,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 14,
+      "read_file": 6,
+      "run_command": 30,
+      "write_file": 2
+    },
+    "tool_calls_total": 52,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 242362,
+      "output_tokens": 12459,
+      "thinking_tokens": 4392,
+      "cache_read_input_tokens": 1892352
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 196.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/examples/simple/factory/basic",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 8,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__hdl-polling__shell__s1/build-grade/tests/Testing/uvm-systemc/examples/simple/factory/basic/test.log"
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/13hdl_polling",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-13hdl_polling",
+          "seconds": 0.9,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 35,
+              "col": 22,
+              "message": "unknown type name 'uvm_poll_data_t'; did you mean 'uvm_hdl_data_t'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 36,
+              "col": 22,
+              "message": "unknown type name 'uvm_poll_data_t'; did you mean 'uvm_hdl_data_t'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 50,
+              "col": 17,
+              "message": "reference to type 'const sc_dt::sc_uint_base' could not bind to an lvalue of type 'int'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 51,
+              "col": 18,
+              "message": "reference to type 'const sc_dt::sc_uint_base' could not bind to an lvalue of type 'int'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 61,
+              "col": 27,
+              "message": "expected class name"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 69,
+              "col": 41,
+              "message": "unknown type name 'uvm_poll_data_t'; did you mean 'uvm_hdl_data_t'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 66,
+              "col": 43,
+              "message": "member initializer 'uvm_hdl_polling_cbs' does not name a non-static data member or base class"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 72,
+              "col": 54,
+              "message": "use of undeclared identifier 'get_name'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 77,
+              "col": 32,
+              "message": "unknown class name 'uvm_polling_backdoor'; did you mean 'uvm_reg_backdoor'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 89,
+              "col": 47,
+              "message": "unknown type name 'uvm_poll_status_e'; did you mean 'uvm_status_e'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 89,
+              "col": 74,
+              "message": "unknown type name 'uvm_poll_data_t'; did you mean 'uvm_hdl_data_t'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 96,
+              "col": 26,
+              "message": "unknown type name 'uvm_poll_status_e'; did you mean 'uvm_status_e'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 96,
+              "col": 53,
+              "message": "unknown type name 'uvm_poll_data_t'; did you mean 'uvm_hdl_data_t'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 80,
+              "col": 23,
+              "message": "initializer 'uvm_polling_backdoor' does not name a non-static data member or base class; did you mean the base class 'uvm_reg_backdoor'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 84,
+              "col": 5,
+              "message": "use of undeclared identifier 'key'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 85,
+              "col": 5,
+              "message": "use of undeclared identifier 'set_hdl_path'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 92,
+              "col": 14,
+              "message": "use of undeclared identifier 'UVM_HDL_POLL_OK'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 98,
+              "col": 14,
+              "message": "use of undeclared identifier 'UVM_HDL_POLL_OK'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s1/tests/tests/uvm-systemc/unit_tests/00basic/13hdl_polling/test.cpp",
+              "line": 106,
+              "col": 27,
+              "message": "expected class name"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 5 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

@@ -1,0 +1,50 @@
+{
+  "task": "fc4sc:xml-escape-names-comments",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "fc4sc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 24.6,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 24.7,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "xml_escape.file_names_and_control_characters",
+          "xml_escape.names_and_comments"
+        ],
+        "seconds": 0.1,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 2
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 28 insertions(+), 15 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

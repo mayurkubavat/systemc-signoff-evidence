@@ -1,0 +1,59 @@
+{
+  "task": "fc4sc:cross-all-hit-bins",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 6,
+      "manage_task": 27,
+      "read_file": 12,
+      "run_command": 11,
+      "write_file": 1
+    },
+    "tool_calls_total": 57,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 395594,
+      "output_tokens": 9249,
+      "thinking_tokens": 3553,
+      "cache_read_input_tokens": 3254272
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 149.3,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "cross_all_hit_bins.overlapping_bins",
+          "cross_all_hit_bins.value_and_transition_bin"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 50,
+          "failed": 1,
+          "total": 2
+        },
+        "failed": [
+          "cross_all_hit_bins.value_and_transition_bin"
+        ],
+        "log_tail": "    Which is: { ({ 1, 0 }, 1) }\n  (cross_bins_t{{key(x, t, \"two\", b, \"small\"), 1}, {key(x, t, \"up\", b, \"small\"), 1}})\n    Which is: { ({ 1, 0 }, 1), ({ 1, 1 }, 1) }\n\n<worktree>/fc4sc__cross-all-hit-bins__shell__s0/test/fc4sc/cross_all_hit_bins_test.cpp:136: Failure\nExpected equality of these values:\n  x.get_cross_bins()\n    Which is: { ({ 0, 0 }, 1), ({ 1, 0 }, 2) }\n  (cross_bins_t{{key(x, t, \"two\", b, \"one\"), 1}, {key(x, t, \"two\", b, \"small\"), 2}, {key(x, t, \"up\", b, \"small\"), 1}})\n    Which is: { ({ 0, 0 }, 1), ({ 1, 0 }, 2), ({ 1, 1 }, 1) }\n\n[  FAILED  ] cross_all_hit_bins.value_and_transition_bin (0 ms)\n[----------] 1 test from cross_all_hit_bins (0 ms total)\n\n[----------] Global test environment tear-down\n[==========] 1 test from 1 test suite ran. (0 ms total)\n[  PASSED  ] 0 tests.\n[  FAILED  ] 1 test, listed below:\n[  FAILED  ] cross_all_hit_bins.value_and_transition_bin\n\n 1 FAILED TEST\n\n\n50% tests passed, 1 tests failed out of 2\n\nTotal Test time (real) =   0.02 sec\n\nThe following tests FAILED:\n\t 22 - cross_all_hit_bins.value_and_transition_bin (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 45 insertions(+), 5 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

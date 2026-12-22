@@ -1,0 +1,100 @@
+{
+  "task": "uvm-systemc:reg-transaction-order-policy",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 11,
+      "mcp__scbench__build": 3,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 15,
+      "run_command": 13,
+      "write_file": 1
+    },
+    "tool_calls_total": 44,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 226529,
+      "output_tokens": 14762,
+      "thinking_tokens": 6289,
+      "cache_read_input_tokens": 3164160
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 137.9,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/40order_policy",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 2,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s1/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.log",
+        "golden_diff": [
+          "--- 40order_policy/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -7,39 +7,26 @@",
+          "   bus write 0x12 data 0x22",
+          "   bus write 0x13 data 0x11",
+          " read",
+          "-  bus read  0x10 data 0x44",
+          "-  bus read  0x11 data 0x33",
+          "-  bus read  0x12 data 0x22",
+          "-  bus read  0x13 data 0x11",
+          "-read back 0x11223344",
+          "+read back 0x0",
+          " policy set: 1",
+          " write 0xa1b2c3d4",
+          "+  bus write 0x10 data 0xd4",
+          "+  bus write 0x11 data 0xc3",
+          "+  bus write 0x12 data 0xb2",
+          "   bus write 0x13 data 0xa1",
+          "-  bus write 0x12 data 0xb2",
+          "-  bus write 0x11 data 0xc3",
+          "-  bus write 0x10 data 0xd4",
+          " read",
+          "-  bus read  0x13 data 0xa1",
+          "-  bus read  0x12 data 0xb2",
+          "-  bus read  0x11 data 0xc3",
+          "-  bus read  0x10 data 0xd4",
+          "-read back 0xa1b2c3d4",
+          "-caught: The transaction order policy of map 'model.map' returned a read at address 0x20, which is not one of the addresses of the access; its data is not used",
+          "-  bus read  0x10 data 0xd4",
+          "-  bus read  0x11 data 0xc3",
+          "-  bus read  0x12 data 0xb2",
+          "-  bus read  0x20 data 0x0",
+          "-read with a bad policy: 0xb2c3d4, errors 1",
+          "-TEST PASSED",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 20 ns: reporter [UVM/REPORT/CATCHER]",
+          "+read back 0x0",
+          "+read with a bad policy: 0x0, errors 0",
+          "+TEST FAILED",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 8 ns: reporter [UVM/REPORT/CATCHER]",
+          " --- UVM Report catcher Summary ---",
+          "... (diff truncated)"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 45 insertions(+), 84 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

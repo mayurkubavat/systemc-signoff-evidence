@@ -1,0 +1,56 @@
+{"tool": "run_command", "args": "ls -R"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave__default-dist-bdd__shell__s1"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "echo \"hello\""}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/CMakeLists.txt"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave__default-dist-bdd__shell__s1/crave"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave__default-dist-bdd__shell__s1/crave"}
+{"tool": "run_command", "args": "grep -r \"crv_variable\" <worktree>/crave__default-dist-bdd__shell__s1/crave/src"}
+{"tool": "run_command", "args": "grep -r \"randomize\" <worktree>/crave__default-dist-bdd__shell__s1/crave/src | head -n 20"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave__default-dist-bdd__shell__s1/crave/tests"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave__default-dist-bdd__shell__s1/crave/tests/experimental"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/tests/experimental/test_ExperimentalUserConstraint.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/tests/experimental/test_ExperimentalSequenceItem.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/tests/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "write_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/tests/experimental/test_issue_repro.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "run_command", "args": "echo $SYSTEMC_HOME && echo $UVM_SYSTEMC_HOME"}
+{"tool": "run_command", "args": "mkdir -p <worktree>/crave__default-dist-bdd__shell__s1/build && cd <worktree>/crave__default-dist-bdd__shell__s1/build && cmake .. -DCRAVE_ENABLE_EXPERIMENTAL=ON -DSYSTEMC_HOME=$SYSTEMC_HOME -DUVM_SYSTEMC_HOME=$UVM_SYSTEMC_HOME && ninja experimental_tests"}
+{"tool": "run_command", "args": "cd <worktree>/crave__default-dist-bdd__shell__s1/build && cmake .. -DCRAVE_ENABLE_EXPERIMENTAL=ON -DSYSTEMC_HOME=$SYSTEMC_HOME -DUVM_SYSTEMC_HOME=$UVM_SYSTEMC_HOME && ninja experimental_tests"}
+{"tool": "run_command", "args": "cd <worktree>/crave__default-dist-bdd__shell__s1/build && ninja experimental_tests"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave__default-dist-bdd__shell__s1/build"}
+{"tool": "run_command", "args": "cd <worktree>/crave__default-dist-bdd__shell__s1/build && make experimental_tests"}
+{"tool": "edit_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "run_command", "args": "cd <worktree>/crave__default-dist-bdd__shell__s1/build && make experimental_tests"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/CMakeLists.txt"}
+{"tool": "run_command", "args": "cd <worktree>/crave__default-dist-bdd__shell__s1/build && cmake .. -DCRAVE_ENABLE_EXPERIMENTAL=ON -DWITH_SYSTEMC=ON -DSYSTEMC_HOME=$SYSTEMC_HOME -DUVM_SYSTEMC_HOME=$UVM_SYSTEMC_HOME && make experimental_tests"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/tests/boost_test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/tests/boost_test.cpp"}
+{"tool": "run_command", "args": "cd <worktree>/crave__default-dist-bdd__shell__s1/build && make experimental_tests"}
+{"tool": "manage_task", "args": "status task-66"}
+{"tool": "run_command", "args": "grep -r \"BOOST_TEST_MODULE\" <worktree>/crave__default-dist-bdd__shell__s1/crave/tests"}
+{"tool": "edit_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/tests/boost_test.cpp"}
+{"tool": "run_command", "args": "cd <worktree>/crave__default-dist-bdd__shell__s1/build && cmake .. -DCRAVE_ENABLE_EXPERIMENTAL=ON -DCMAKE_INSTALL_PREFIX=$(pwd)/../install && make install"}
+{"tool": "manage_task", "args": "status task-76"}
+{"tool": "run_command", "args": "grep -r \"class crv_variable\" <worktree>/crave__default-dist-bdd__shell__s1/crave/src/crave/experimental"}
+{"tool": "run_command", "args": "grep -r \"class crv_variable\" <worktree>/crave__default-dist-bdd__shell__s1/crave/src/crave/experimental"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/src/crave/experimental/Variable.hpp"}
+{"tool": "run_command", "args": "grep -r \"randomize\" <worktree>/crave__default-dist-bdd__shell__s1/crave/src/crave/experimental"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/src/crave/experimental/SequenceItem.hpp"}
+{"tool": "run_command", "args": "grep -r \"randomize\" <worktree>/crave__default-dist-bdd__shell__s1/crave/src/crave/experimental | grep \".cpp\""}
+{"tool": "run_command", "args": "find <worktree>/crave__default-dist-bdd__shell__s1/crave/src -name \"*.cpp\" | xargs grep -l \"randomize\""}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/src/crave/backend/VariableDefaultSolver.hpp"}
+{"tool": "run_command", "args": "grep -r \"BddSampler\" <worktree>/crave__default-dist-bdd__shell__s1/crave/src/lib"}
+{"tool": "read_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/src/lib/BddSampler.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "run_command", "args": "cd <worktree>/crave__default-dist-bdd__shell__s1/build && make experimental_tests"}
+{"tool": "run_command", "args": "cd <worktree>/crave__default-dist-bdd__shell__s1/build && cmake .. -DCRAVE_ENABLE_EXPERIMENTAL=ON -DWITH_SYSTEMC=OFF -DmetaSMT_USE_CUDD=ON && make experimental_tests"}
+{"tool": "run_command", "args": "cat <worktree>/crave__default-dist-bdd__shell__s1/crave/tests/boost_test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__default-dist-bdd__shell__s1/crave/tests/boost_test.cpp"}
+{"tool": "run_command", "args": "cd <worktree>/crave__default-dist-bdd__shell__s1/build && make experimental_tests"}
+{"tool": "run_command", "args": "cd <worktree>/crave__default-dist-bdd__shell__s1/build && cmake .. -DCRAVE_ENABLE_EXPERIMENTAL=ON -DWITH_SYSTEMC=OFF -DmetaSMT_USE_CUDD=ON -DmetaSMT_USE_YICES2=OFF && make experimental_tests"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave__default-dist-bdd__shell__s1/crave/src/crave/backend/FactoryMetaSMT.hpp"}

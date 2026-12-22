@@ -1,0 +1,112 @@
+{
+  "task": "crave:array-reductions",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 182,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "read_file": 9,
+      "run_command": 49
+    },
+    "tool_calls_total": 58,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 261415,
+      "output_tokens": 18487,
+      "thinking_tokens": 13593,
+      "cache_read_input_tokens": 2932023
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 217.1,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "array_bitwise_t1",
+          "array_bool_t1",
+          "array_product_t1",
+          "array_product_t2"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 74.8,
+          "errors": [
+            {
+              "file": "<worktree>/crave__array-reductions__shell__s0/crave/tests/experimental/test_ExperimentalOperators.cpp",
+              "line": 613,
+              "col": 29,
+              "message": "no member named 'product' in 'crave::crv_array<unsigned int, 3>'"
+            },
+            {
+              "file": "<worktree>/crave__array-reductions__shell__s0/crave/tests/experimental/test_ExperimentalOperators.cpp",
+              "line": 633,
+              "col": 29,
+              "message": "no member named 'product' in 'crave::crv_array<unsigned char, 3>'"
+            },
+            {
+              "file": "<worktree>/crave__array-reductions__shell__s0/crave/tests/experimental/test_ExperimentalOperators.cpp",
+              "line": 651,
+              "col": 29,
+              "message": "no member named 'and_' in 'crave::crv_array<unsigned char, 3>'"
+            },
+            {
+              "file": "<worktree>/crave__array-reductions__shell__s0/crave/tests/experimental/test_ExperimentalOperators.cpp",
+              "line": 651,
+              "col": 50,
+              "message": "no member named 'or_' in 'crave::crv_array<unsigned char, 3>'"
+            },
+            {
+              "file": "<worktree>/crave__array-reductions__shell__s0/crave/tests/experimental/test_ExperimentalOperators.cpp",
+              "line": 651,
+              "col": 70,
+              "message": "no member named 'xor_' in 'crave::crv_array<unsigned char, 3>'"
+            },
+            {
+              "file": "<worktree>/crave__array-reductions__shell__s0/crave/tests/experimental/test_ExperimentalOperators.cpp",
+              "line": 669,
+              "col": 29,
+              "message": "no member named 'and_' in 'crave::crv_array<bool, 3>'"
+            },
+            {
+              "file": "<worktree>/crave__array-reductions__shell__s0/crave/tests/experimental/test_ExperimentalOperators.cpp",
+              "line": 669,
+              "col": 50,
+              "message": "no member named 'or_' in 'crave::crv_array<bool, 3>'"
+            },
+            {
+              "file": "<worktree>/crave__array-reductions__shell__s0/crave/tests/experimental/test_ExperimentalOperators.cpp",
+              "line": 669,
+              "col": 69,
+              "message": "no member named 'xor_' in 'crave::crv_array<bool, 3>'"
+            },
+            {
+              "file": "<worktree>/crave__array-reductions__shell__s0/crave/tests/experimental/test_ExperimentalOperators.cpp",
+              "line": 675,
+              "col": 29,
+              "message": "no member named 'product' in 'crave::crv_array<bool, 3>'"
+            }
+          ],
+          "error_count": 9,
+          "warning_count": 156,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

@@ -1,0 +1,67 @@
+{
+  "task": "uvm-systemc:cmdline-objection-trace",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 184,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 4,
+      "read_file": 18,
+      "run_command": 27
+    },
+    "tool_calls_total": 49,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 299987,
+      "output_tokens": 8908,
+      "thinking_tokens": 3685,
+      "cache_read_input_tokens": 2934784
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 181.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/05cmdline/05objection_trace",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 14,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/build-grade/tests/Testing/uvm-systemc/unit_tests/05cmdline/05objection_trace/test.log",
+        "golden_diff": [
+          "--- 05objection_trace/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -4,7 +4,7 @@",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [OBJTN_TRC] Object test added 1 objection(s) to its total (raised from source object test.c1, comp is busy): count = 0 total = 1",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [OBJTN_TRC] Object uvm_top added 1 objection(s) to its total (raised from source object test.c1, comp is busy): count = 0 total = 1",
+          " trace mode of my_objection = 1",
+          "-trace mode of early_objection = 1",
+          "+trace mode of early_objection = 0",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [OBJTN_TRC] Object test raised 1 objection(s)  count = 1 total = 2",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [OBJTN_TRC] Object uvm_top added 1 objection(s) to its total (raised from source object test): count = 0 total = 2",
+          " UVM_INFO <removed by verify-uvm.pl> @ 10 ns: reporter [OBJTN_TRC] Object test.c1 dropped 1 objection(s)  (comp is done) count = 0 total = 0"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 3 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "fail"
+}

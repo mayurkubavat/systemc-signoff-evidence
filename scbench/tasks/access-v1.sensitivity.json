@@ -1,0 +1,113 @@
+{
+  "tasks_file": "tasks/access-v1.json",
+  "tasks_sha256": "b9086cc5b0deed4956d2f9531e0a2f75ed845ac13f3761f18497174740c72632",
+  "uvm_reference_served": "Accellera uvm-core 2020.3.1 (IEEE 1800.2-2020)",
+  "tasks": {
+    "uvm-systemc:uvm-pool": {
+      "source": "pilot.json",
+      "tags": {
+        "defers_texts": [
+          "Warnings (id POOLDEL), their texts and the print format follow the UVM 1.2 reference."
+        ],
+        "cites_uvm12": [
+          "Required public API (namespace uvm, available through #include <uvm>), following UVM 1.2:",
+          "Warnings (id POOLDEL), their texts and the print format follow the UVM 1.2 reference."
+        ]
+      }
+    },
+    "uvm-systemc:uvm-heartbeat": {
+      "source": "pilot.json",
+      "tags": {
+        "defers_texts": [
+          "The reports (HBFAIL, NOEVNT, ILHBVNT) and their texts follow the UVM 1.2 reference."
+        ],
+        "cites_uvm12": [
+          "The reports (HBFAIL, NOEVNT, ILHBVNT) and their texts follow the UVM 1.2 reference."
+        ]
+      }
+    },
+    "uvm-systemc:uvm-sequence-library": {
+      "source": "pilot.json",
+      "tags": {
+        "defers_texts": [
+          "Reports (SEQLIB/...), their texts and the print format follow the UVM 1.2 reference."
+        ],
+        "cites_uvm12": [
+          "Required public API (namespace uvm, available through #include <uvm>), following UVM 1.2:",
+          "Reports (SEQLIB/...), their texts and the print format follow the UVM 1.2 reference."
+        ],
+        "random_golden": [
+          "golden log prints the reference RNG's sequence order (pilot finding)"
+        ]
+      }
+    },
+    "uvm-systemc:objection-callbacks": {
+      "source": "pilot.json",
+      "tags": {
+        "defers_behaviour": [
+          "The callbacks are called with the same arguments and in the same places (each level of the hierarchy) as in the UVM 1.2 reference."
+        ],
+        "cites_uvm12": [
+          "Required public API (namespace uvm, available through #include <uvm>), following UVM 1.2:",
+          "The callbacks are called with the same arguments and in the same places (each level of the hierarchy) as in the UVM 1.2 reference."
+        ]
+      }
+    },
+    "uvm-systemc:algorithmic-comparator": {
+      "source": "candidates-access.json",
+      "tags": {
+        "defers_behaviour": [
+          "As in the UVM 1.2 reference, the comparison is made by a child in-order class comparator named \"comp\", so its reports (Comparator Match, Comparator Mismatch) come from <name>.comp, and get_type_name() returns \"uvm_algorithmic_comparator #(BEFORE,AFTER,TRANSFORMER)\"."
+        ],
+        "cites_uvm12": [
+          "Required public API (namespace uvm, available through #include <uvm>), following UVM 1.2:",
+          "As in the UVM 1.2 reference, the comparison is made by a child in-order class comparator named \"comp\", so its reports (Comparator Match, Comparator Mismatch) come from <name>.comp, and get_type_name() returns \"uvm_algorithmic_comparator #(BEFORE,AFTER,TRANSFORMER)\".",
+          "- As in UVM 1.2, the transformed item goes to the before side of the child comparator and after_export to its after side."
+        ]
+      }
+    },
+    "uvm-systemc:cmdline-processor": {
+      "source": "candidates-access.json",
+      "tags": {
+        "defers_texts": [
+          "The built-in arguments behave as in the SystemVerilog reference implementation, with the same report ids and texts:"
+        ],
+        "cites_uvm12": [
+          "Required public API (namespace uvm, available through #include <uvm>), following IEEE 1800.2 / UVM 1.2:"
+        ]
+      }
+    },
+    "uvm-systemc:push-driver-sequencer": {
+      "source": "candidates-access.json",
+      "tags": {
+        "defers_texts": [
+          "Type names and reports follow the UVM 1.2 reference."
+        ],
+        "cites_uvm12": [
+          "Required public API (namespace uvm, available through #include <uvm>), following UVM 1.2:",
+          "Type names and reports follow the UVM 1.2 reference."
+        ]
+      }
+    },
+    "uvm-systemc:reg-transaction-order-policy": {
+      "source": "candidates-access.json",
+      "tags": {
+        "cites_uvm12": [
+          "Required public API (namespace uvm, available through #include <uvm>), following UVM 1.2:"
+        ]
+      }
+    },
+    "uvm-systemc:uvm-barrier": {
+      "source": "candidates-access.json",
+      "tags": {
+        "defers_texts": [
+          "Behaviour, reports and print format follow the UVM 1.2 reference."
+        ],
+        "cites_uvm12": [
+          "Required public API (namespace uvm, available through #include <uvm>), following UVM 1.2:",
+          "Behaviour, reports and print format follow the UVM 1.2 reference."
+        ]
+      }
+    }
+  }
+}

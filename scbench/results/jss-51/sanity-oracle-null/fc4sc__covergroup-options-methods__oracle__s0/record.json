@@ -1,0 +1,57 @@
+{
+  "task": "fc4sc:covergroup-options-methods",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "fc4sc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 4.3,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 4.4,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "cvp_get_coverage.across_instances",
+          "cvp_get_coverage.covergroup_type_coverage_agrees",
+          "cvp_get_coverage.single_instance_equals_inst_coverage",
+          "detect_overlap.silent_by_default",
+          "detect_overlap.warns_for_overlapping_bins",
+          "detect_overlap.warns_when_set_after_sampling",
+          "detect_overlap.warns_when_stopped",
+          "set_inst_name.renames_instance",
+          "set_inst_name.renames_instance_in_scope"
+        ],
+        "seconds": 0.1,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 9
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 6 files changed, 210 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "pass"
+}

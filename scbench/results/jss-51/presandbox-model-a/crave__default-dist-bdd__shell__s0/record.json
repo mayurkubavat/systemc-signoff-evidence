@@ -1,0 +1,63 @@
+{
+  "task": "crave:default-dist-bdd",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 183,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 2,
+      "read_file": 12,
+      "run_command": 44
+    },
+    "tool_calls_total": 58,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 250382,
+      "output_tokens": 14554,
+      "thinking_tokens": 10207,
+      "cache_read_input_tokens": 2211444
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 203.8,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "complex_constraint_by_constant",
+          "complex_constraint_spread",
+          "constrained_variable_spread",
+          "constrained_variable_spread_64_bits",
+          "constrained_variable_spread_randomize_with",
+          "constrained_variable_user_dist",
+          "constrained_variable_user_dist_randomize_with",
+          "many_items_share_samplers"
+        ],
+        "seconds": 2.1,
+        "summary": {
+          "passed_pct": 63,
+          "failed": 3,
+          "total": 8
+        },
+        "failed": [
+          "experimental_tests/Distribution_t/constrained_variable_spread",
+          "experimental_tests/Distribution_t/constrained_variable_spread_randomize_with",
+          "experimental_tests/Distribution_t/constrained_variable_user_dist_randomize_with"
+        ],
+        "log_tail": "New constraint item.hard_cstr#0 in set 1000\nNew constraint constraint_3000 in set 1000\nMerge set 1000 with set(s)\nPartition results of set(s)\n 1000\n: \n  0 vector constraint(s):\n  1 constraint partition(s):\n    #1: [ constraint_3000 item.hard_cstr#0 item.var.hard_cstr#0 ]\nCreate solver for partition [ constraint_3000 item.hard_cstr#0 item.var.hard_cstr#0 ]\nPartition is solvable with 0 soft constraint(s) deactivated:\nGet BDD samplers for constraints involving single variable\n  Skip var #2 due to existing distribution constraints\nCreate coverage solver for partition [ constraint_3000 item.hard_cstr#0 item.var.hard_cstr#0 ]\nSolve constraints in partition [ constraint_3000 item.hard_cstr#0 item.var.hard_cstr#0 ]\nDone solving partition [ constraint_3000 item.hard_cstr#0 item.var.hard_cstr#0 ]<worktree>/crave__default-dist-bdd__shell__s0/crave/tests/experimental/test_ExperimentalDistribution.cpp:329: \u001b[4;31;49mfatal error: in \"Distribution_t/constrained_variable_user_dist_randomize_with\": critical check values[v] < total * 3 / 10 has failed [569 >= 300]\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"experimental\"\n\u001b[0;39;49m\n\n\n63% tests passed, 3 tests failed out of 8\n\nTotal Test time (real) =   2.10 sec\n\nThe following tests FAILED:\n\t121 - experimental_tests/Distribution_t/constrained_variable_spread (Failed)\n\t122 - experimental_tests/Distribution_t/constrained_variable_spread_randomize_with (Failed)\n\t128 - experimental_tests/Distribution_t/constrained_variable_user_dist_randomize_with (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

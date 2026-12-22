@@ -1,0 +1,43 @@
+{
+  "task": "crave:bool-integer-promotion",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "crave",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "bool_integer_operands",
+          "bool_integer_promotion_width",
+          "if_then_else_mixed_t1"
+        ],
+        "seconds": 0.4,
+        "summary": {
+          "passed_pct": 0,
+          "failed": 3,
+          "total": 3
+        },
+        "failed": [
+          "experimental_tests/Ex_Operators_t/if_then_else_mixed_t1",
+          "use_Z3/Operators_t/bool_integer_operands",
+          "use_Z3/Operators_t/bool_integer_promotion_width"
+        ],
+        "log_tail": "Running 1 test case...\n\nNew constraint constraint_1 in set 1\nNew constraint constraint_2 in set 1\nNew constraint constraint_3 in set 1\nNew constraint constraint_4 in set 1\nNew constraint constraint_5 in set 1\nMerge set 1 with set(s)\nPartition results of set(s)\n 1\n: \n  0 vector constraint(s):\n  1 constraint partition(s):\n    #1: [ constraint_5 constraint_4 constraint_3 constraint_2 constraint_1 ]\nCreate solver for partition [ constraint_5 constraint_4 constraint_3 constraint_2 constraint_1 ]unknown location:0: \u001b[4;31;49mfatal error: in \"Operators_t/bool_integer_promotion_width\": memory access violation at address: 0x4: invalid permissions\u001b[0;39;49m\n<worktree>/crave__bool-integer-promotion__null__s0/crave/tests/core/test_Operators.cpp:709: \u001b[1;36;49mlast checkpoint\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"Z3\"\n\u001b[0;39;49m\n\n\n0% tests passed, 3 tests failed out of 3\n\nTotal Test time (real) =   0.44 sec\n\nThe following tests FAILED:\n\t 56 - experimental_tests/Ex_Operators_t/if_then_else_mixed_t1 (Failed)\n\t213 - use_Z3/Operators_t/bool_integer_operands (Failed)\n\t214 - use_Z3/Operators_t/bool_integer_promotion_width (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

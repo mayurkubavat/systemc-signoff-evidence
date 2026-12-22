@@ -1,0 +1,57 @@
+{"tool": "run_command", "args": "find . -maxdepth 3 -not -path '*/.*'"}
+{"tool": "run_command", "args": "find . -maxdepth 3 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls src/uvmsc/seq"}
+{"tool": "run_command", "args": "ls -d <worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/seq/uvm_sequence.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/seq/uvm_sequence.h"}
+{"tool": "run_command", "args": "ls src/uvmsc/base"}
+{"tool": "run_command", "args": "grep -r \"uvm_object_wrapper\" src/uvmsc"}
+{"tool": "run_command", "args": "ls src/uvmsc/macros"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/macros/uvm_sequence_defines.h"}
+{"tool": "run_command", "args": "cat <<EOF > <worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/seq/uvm_sequence_library.h\n#ifndef UVM_SEQUENCE_LIBRARY_H_\n#define UVM_SEQUENCE_LIBRARY_H_\n\n#include \"uvmsc/seq/uvm_sequence.h\"\n#include \"uvmsc/factory/uvm_object_wrapper.h\"\n#include <map>\n#include <string>\n#include <vector>\n\nnamespace uvm {\n\nenum uvm_sequence_lib_mode { UVM_SEQ_LIB_RAND, UVM_SEQ_LIB_RANDC, UVM_SEQ_LIB_ITEM, UVM_SEQ_LIB_USER };\n\nclass uvm_sequence_library_cfg : public uvm_object {\n\u2026"}
+{"tool": "run_command", "args": "ls src/uvmsc/macros/uvm_object_defines.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/macros/uvm_object_defines.h"}
+{"tool": "run_command", "args": "cat <<EOF > <worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/seq/uvm_sequence_library.cpp\n#include \"uvmsc/seq/uvm_sequence_library.h\"\n\nnamespace uvm {\n\ntemplate <typename REQ, typename RSP>\nunsigned int uvm_sequence_library<REQ, RSP>::select_sequence(unsigned int max) {\n    return 0; // Placeholder\n}\n\ntemplate <typename REQ, typename RSP>\nvoid uvm_sequence_library<REQ, RSP>::add_typewide_sequence(uvm_object_wrapper* seq_type) {\n}\n\ntemplate <typename REQ, typ\u2026"}
+{"tool": "run_command", "args": "cat <<EOF > <worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/macros/uvm_sequence_library_defines.h\n#ifndef UVM_SEQUENCE_LIBRARY_DEFINES_H_\n#define UVM_SEQUENCE_LIBRARY_DEFINES_H_\n\n#define UVM_SEQUENCE_LIBRARY_UTILS(TYPE) \\\n    typedef ::uvm::uvm_object_registry<TYPE> type_id; \\\n    static type_id* get_type() { return type_id::get(); } \\\n    virtual const std::string get_type_name() const { return #TYPE; }\n\n#define UVM_ADD_TO_SEQ_LIB(TYPE, LIBTYPE) \\\n    /* I\u2026"}
+{"tool": "run_command", "args": "ls <worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvm.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvm.h"}
+{"tool": "run_command", "args": "ls <worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvm"}
+{"tool": "run_command", "args": "ls -l <worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvm"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvm"}
+{"tool": "run_command", "args": "cat <<EOF >> <worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvm\n#include \"uvmsc/seq/uvm_sequence_library.h\"\n#include \"uvmsc/macros/uvm_sequence_library_defines.h\"\nEOF\n"}
+{"tool": "run_command", "args": "grep -r \"uvm_sequence_library\" ."}
+{"tool": "run_command", "args": "grep -r \"uvm_sequence_base.h\" src/uvmsc/seq/"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/seq/uvm_seq.h"}
+{"tool": "run_command", "args": "cat <<EOF >> <worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/seq/uvm_seq.h\n#include \"uvmsc/seq/uvm_sequence_library.h\"\nEOF\n"}
+{"tool": "run_command", "args": "grep -r \"uvm_config_db\" src/uvmsc/seq/"}
+{"tool": "run_command", "args": "/usr/bin/python3 -m scbench build"}
+{"tool": "run_command", "args": "./configure && make -j4"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "cmake . && make -j4"}
+{"tool": "manage_task", "args": "status <id>/task-60"}
+{"tool": "manage_task", "args": "status <id>/task-60"}
+{"tool": "manage_task", "args": "status <id>/task-60"}
+{"tool": "manage_task", "args": "status <id>/task-60"}
+{"tool": "manage_task", "args": "status <id>/task-60"}
+{"tool": "run_command", "args": "ls -l src/uvmsc/seq/uvm_sequence_library.cpp"}
+{"tool": "run_command", "args": "cat src/uvmsc/seq/files.am"}
+{"tool": "run_command", "args": "edit_file --path src/uvmsc/seq/files.am --target 'seq/uvm_sequencer_param_base.h' --replacement 'seq/uvm_sequencer_param_base.h \\\n\tseq/uvm_sequence_library.h'"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/seq/files.am"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/seq/files.am"}
+{"tool": "run_command", "args": "cat src/uvmsc/seq/CMakeLists.txt"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/seq/CMakeLists.txt"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src/uvmsc/seq/CMakeLists.txt"}
+{"tool": "run_command", "args": "mkdir -p tests/uvm-systemc/seq_lib && cat <<EOF > tests/uvm-systemc/seq_lib/test.cpp\n#include <uvm>\n#include <iostream>\n\nusing namespace uvm;\n\nclass my_seq : public uvm_sequence<> {\npublic:\n    my_seq(const std::string& name = \"my_seq\") : uvm_sequence<>(name) {}\n    UVM_OBJECT_UTILS(my_seq)\n};\n\nint sc_main(int argc, char* argv[]) {\n    uvm_sequence_library<>* lib = new uvm_sequence_library<>(\"my_lib\");\n    std::cout << \"Library created: \" << lib->get_name() << std::endl;\n    return 0;\n}\nEOF\n"}
+{"tool": "run_command", "args": "cat <<EOF > tests/uvm-systemc/seq_lib/CMakeLists.txt\nadd_executable(seq_lib_test test.cpp)\ntarget_link_libraries(seq_lib_test uvm-systemc)\nEOF\n"}
+{"tool": "run_command", "args": "edit_file --path tests/CMakeLists.txt --target 'add_subdirectory(tests)' --replacement 'add_subdirectory(tests)\nadd_subdirectory(uvm-systemc/seq_lib)'"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/tests/CMakeLists.txt"}
+{"tool": "run_command", "args": "rm -rf build && mkdir build && cd build && cmake .. && make -j4 && cd .."}
+{"tool": "run_command", "args": "cmake -DENABLE_REGRESSION=ON . && make -j4"}
+{"tool": "run_command", "args": "cd tests/uvm-systemc/seq_lib && cmake . && make"}
+{"tool": "run_command", "args": "edit_file --path tests/uvm-systemc/seq_lib/CMakeLists.txt --target 'target_link_libraries(seq_lib_test uvm-systemc)' --replacement 'include_directories(${PROJECT_SOURCE_DIR}/src)\ntarget_link_libraries(seq_lib_test uvm-systemc)'"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/tests/uvm-systemc/seq_lib/CMakeLists.txt"}
+{"tool": "run_command", "args": "cd tests/uvm-systemc/seq_lib && cmake . && make"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__uvm-sequence-library__tools__s1/src -name uvm"}
+{"tool": "run_command", "args": "edit_file --path tests/uvm-systemc/seq_lib/test.cpp --target '#include <uvm>' --replacement '#include \"../../src/uvm\"'"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__uvm-sequence-library__tools__s1/tests/uvm-systemc/seq_lib/test.cpp"}
+{"tool": "run_command", "args": "cd tests/uvm-systemc/seq_lib && cmake . && make"}
+{"tool": "run_command", "args": "cat src/uvmsc/seq/uvm_sequence_library.h"}

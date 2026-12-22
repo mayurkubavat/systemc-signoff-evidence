@@ -1,0 +1,180 @@
+{
+  "task": "crave:if-then-else-integer-operands",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 5,
+      "read_file": 14,
+      "run_command": 38
+    },
+    "tool_calls_total": 57,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 259278,
+      "output_tokens": 7472,
+      "thinking_tokens": 2525,
+      "cache_read_input_tokens": 3353807
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 287.7,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "if_then_else_int_t1",
+          "if_then_else_mixed_branches",
+          "if_then_int_t1"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 231.6,
+          "errors": [
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 45,
+              "col": 75,
+              "message": "call to 'isBoolean' is ambiguous"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 46,
+              "col": 78,
+              "message": "call to 'isBoolean' is ambiguous"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 50,
+              "col": 23,
+              "message": "cannot define or redeclare 'pop' here because namespace 'crave' does not enclose namespace 'FixWidthVisitor'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 52,
+              "col": 3,
+              "message": "use of undeclared identifier 'fst'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 52,
+              "col": 9,
+              "message": "use of undeclared identifier 'exprStack_'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 53,
+              "col": 3,
+              "message": "use of undeclared identifier 'exprStack_'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 56,
+              "col": 23,
+              "message": "cannot define or redeclare 'pop2' here because namespace 'crave' does not enclose namespace 'FixWidthVisitor'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 58,
+              "col": 3,
+              "message": "use of undeclared identifier 'fst'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 58,
+              "col": 9,
+              "message": "use of undeclared identifier 'exprStack_'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 59,
+              "col": 3,
+              "message": "use of undeclared identifier 'exprStack_'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 60,
+              "col": 3,
+              "message": "use of undeclared identifier 'snd'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 60,
+              "col": 9,
+              "message": "use of undeclared identifier 'exprStack_'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 61,
+              "col": 3,
+              "message": "use of undeclared identifier 'exprStack_'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 64,
+              "col": 23,
+              "message": "cannot define or redeclare 'pop3' here because namespace 'crave' does not enclose namespace 'FixWidthVisitor'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 66,
+              "col": 3,
+              "message": "use of undeclared identifier 'fst'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 66,
+              "col": 9,
+              "message": "use of undeclared identifier 'exprStack_'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 67,
+              "col": 3,
+              "message": "use of undeclared identifier 'exprStack_'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 68,
+              "col": 3,
+              "message": "use of undeclared identifier 'snd'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/FixWidthVisitor.cpp",
+              "line": 68,
+              "col": 9,
+              "message": "use of undeclared identifier 'exprStack_'"
+            },
+            {
+              "file": "<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/src/lib/../crave/utils/../ir/Context.hpp",
+              "line": 197,
+              "col": 60,
+              "message": "no member named 'bitsize' in 'crave::Node'"
+            }
+          ],
+          "error_count": 59,
+          "warning_count": 123,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 36 insertions(+), 6 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

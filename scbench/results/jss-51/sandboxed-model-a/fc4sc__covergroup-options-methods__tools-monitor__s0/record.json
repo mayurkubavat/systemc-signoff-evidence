@@ -1,0 +1,86 @@
+{
+  "task": "fc4sc:covergroup-options-methods",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 205,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 16,
+      "mcp__scbench__build": 4,
+      "mcp__scbench__list_tests": 2,
+      "mcp__scbench__run_regression": 2,
+      "mcp__scbench__run_test": 2,
+      "read_file": 15,
+      "run_command": 7
+    },
+    "tool_calls_total": 48,
+    "num_turns": 56,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 215845,
+      "output_tokens": 19353,
+      "thinking_tokens": 5233,
+      "cache_read_input_tokens": 3701399
+    },
+    "duration_ms": 144446,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 17,
+      "nudged_at": null,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 17,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 147.6,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "cvp_get_coverage.across_instances",
+          "cvp_get_coverage.covergroup_type_coverage_agrees",
+          "cvp_get_coverage.single_instance_equals_inst_coverage",
+          "detect_overlap.silent_by_default",
+          "detect_overlap.warns_for_overlapping_bins",
+          "detect_overlap.warns_when_set_after_sampling",
+          "detect_overlap.warns_when_stopped",
+          "set_inst_name.renames_instance",
+          "set_inst_name.renames_instance_in_scope"
+        ],
+        "seconds": 0.1,
+        "summary": {
+          "passed_pct": 56,
+          "failed": 4,
+          "total": 9
+        },
+        "failed": [
+          "cvp_get_coverage.single_instance_equals_inst_coverage",
+          "cvp_get_coverage.across_instances",
+          "cvp_get_coverage.covergroup_type_coverage_agrees",
+          "set_inst_name.renames_instance"
+        ],
+        "log_tail": "  0u\n    Which is: 0\n\nunknown file: Failure\nC++ exception with description \"unordered_map::at: key not found\" thrown in the test body.\n\n[  FAILED  ] set_inst_name.renames_instance (0 ms)\n[----------] 1 test from set_inst_name (0 ms total)\n\n[----------] Global test environment tear-down\n[==========] 1 test from 1 test suite ran. (0 ms total)\n[  PASSED  ] 0 tests.\n[  FAILED  ] 1 test, listed below:\n[  FAILED  ] set_inst_name.renames_instance\n\n 1 FAILED TEST\n\n    Start 63: set_inst_name.renames_instance_in_scope\n9/9 Test #63: set_inst_name.renames_instance_in_scope .................   Passed    0.01 sec\n\n56% tests passed, 4 tests failed out of 9\n\nTotal Test time (real) =   0.07 sec\n\nThe following tests FAILED:\n\t 25 - cvp_get_coverage.single_instance_equals_inst_coverage (Failed)\n\t 26 - cvp_get_coverage.across_instances (Failed)\n\t 27 - cvp_get_coverage.covergroup_type_coverage_agrees (Failed)\n\t 62 - set_inst_name.renames_instance (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 124 insertions(+), 4 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

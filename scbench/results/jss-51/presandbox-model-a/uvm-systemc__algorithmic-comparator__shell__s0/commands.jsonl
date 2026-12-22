@@ -1,0 +1,58 @@
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\""}
+{"tool": "run_command", "args": "find src -type f"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvmsc/comps/uvm_comps.h 1"}
+{"tool": "read_file", "args": "250 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvmsc/comps/uvm_in_order_comparator.h 1"}
+{"tool": "run_command", "args": "find tests -type f"}
+{"tool": "run_command", "args": "find tests examples -name \"*comparator*\""}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator"}
+{"tool": "read_file", "args": "250 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/test.cpp 1"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/golden"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator/golden/test.log 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "grep -n \"add_subdirectory\" CMakeLists.txt"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "186 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/tests/CMakeLists.txt 101"}
+{"tool": "run_command", "args": "grep -n \"ENABLE_REGRESSION\" CMakeLists.txt"}
+{"tool": "read_file", "args": "540 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/CMakeLists.txt 520"}
+{"tool": "run_command", "args": "cmake --version && ninja --version"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME -DENABLE_REGRESSION=ON"}
+{"tool": "run_command", "args": "ninja -C build unit_tests-11tlm-20fifos-03in_order_comparator"}
+{"tool": "run_command", "args": "git log --all --grep=\"algorithmic\""}
+{"tool": "run_command", "args": "git grep -i \"algorithmic\""}
+{"tool": "manage_task", "args": "list"}
+{"tool": "run_command", "args": "ctest --test-dir build -R unit_tests-11tlm-20fifos-03in_order_comparator --output-on-failure"}
+{"tool": "run_command", "args": "ctest --test-dir build -N"}
+{"tool": "run_command", "args": "ctest --test-dir build -R \"03in_order_comparator\" --output-on-failure"}
+{"tool": "search_web", "args": "\"uvm_algorithmic_comparator\" uvm 1.2"}
+{"tool": "search_web", "args": "\"class uvm_algorithmic_comparator\" \"m_transformer\" OR \"transformer\" sv source code"}
+{"tool": "search_web", "args": "\"uvm_algorithmic_comparator.svh\""}
+{"tool": "search_web", "args": "site:github.com \"class uvm_algorithmic_comparator\""}
+{"tool": "search_web", "args": "\"comp = new\" \"uvm_algorithmic_comparator\" site:github.com"}
+{"tool": "search_web", "args": "\"class uvm_algorithmic_comparator\" \"comp\" site:github.com/accellera-official"}
+{"tool": "search_web", "args": "\"uvm_algorithmic_comparator\" \"m_transformer\" OR \"transformer\" \"comp\" filetype:svh OR path:uvm_algorithmic_comparator.svh"}
+{"tool": "search_web", "args": "\"uvm_algorithmic_comparator\" \"function new\" \"comp\" site:github.com"}
+{"tool": "search_web", "args": "\"class uvm_algorithmic_comparator\" \"uvm_analysis_imp\" site:github.com"}
+{"tool": "search_web", "args": "\"uvm_algorithmic_comparator\" \"write\" site:raw.githubusercontent.com"}
+{"tool": "search_web", "args": "\"class uvm_algorithmic_comparator\" site:github.com/accellera-official/uvm-core"}
+{"tool": "search_web", "args": "\"uvm_algorithmic_comparator.svh\" filetype:svh OR filetype:txt OR \"comp.before_export\""}
+{"tool": "search_web", "args": "\"class uvm_algorithmic_comparator\" \"comp\" \"uvm_in_order_class_comparator\""}
+{"tool": "search_web", "args": "\"uvm_algorithmic_comparator.svh\" \"comp = \" OR \"comparator = \""}
+{"tool": "run_command", "args": "git grep \"uvm_component(\" src/"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvmsc/base/uvm_component_name.h 1"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvmsc/comps/uvm_agent.cpp 1"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvmsc/base/uvm_component.h 30"}
+{"tool": "search_web", "args": "\"uvm_algorithmic_comparator\" \"comp\" \"uvm_in_order_class_comparator\" filetype:pdf OR \"Class Reference\""}
+{"tool": "search_web", "args": "\"uvm_algorithmic_comparator\" \"comp\""}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvm.h 1"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvm 1"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvmsc/comps/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvmsc/comps/files.am 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/tests/headers/uvm-systemc.txt 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvmsc/tlm1/uvm_analysis_export.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__algorithmic-comparator__shell__s0/src/uvmsc/tlm1/uvm_analysis_imp.h 1"}
+{"tool": "run_command", "args": "grep -n \"bind\" $SYSTEMC_HOME/include/sysc/communication/sc_export.h"}
+{"tool": "read_file", "args": "205 <worktree>/prefix/systemc/include/sysc/communication/sc_export.h 170"}
+{"tool": "read_file", "args": "175 <worktree>/prefix/systemc/include/sysc/communication/sc_export.h 160"}
+{"tool": "run_command", "args": "git grep \"\\.bind(\" src/"}
+{"tool": "run_command", "args": "git grep \"\\.connect(\" src/"}

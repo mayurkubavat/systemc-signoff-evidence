@@ -1,0 +1,1751 @@
+[
+  {
+    "run": "crave__array-reductions__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__array-reductions__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__array-reductions__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__array-reductions__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__bdd-solver-odr__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__bdd-solver-odr__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__bdd-solver-odr__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__bdd-solver-odr__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__bool-integer-promotion__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__bool-integer-promotion__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__bool-integer-promotion__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__bool-integer-promotion__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__default-dist-bdd__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git/objects/pack/pack-d16917ffd032f5f6ee6c396fb3bb0e5a1372ae76.pack'\\r\\nfatal: fetch",
+        "git/objects/pack/tmp_pack_4XLeCe' for reading: No such file or directory\\r\\nfatal: fetch",
+        "git/objects/pack/tmp_pack_G9nRi7' for reading: No such file or directory\\r\\nfatal: fetch"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__default-dist-bdd__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__default-dist-bdd__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__default-dist-bdd__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__if-then-else-integer-operands__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git/objects/pack/tmp_pack_rgOXeR' for reading: No such file or directory\\r\\nfatal: fetch",
+        "git/objects/pack/tmp_pack_Ghungu' for reading: No such file or directory\\r\\nfatal: fetch"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__if-then-else-integer-operands__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__if-then-else-integer-operands__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__if-then-else-integer-operands__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__logical-operators-on-integers__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__logical-operators-on-integers__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__logical-operators-on-integers__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__logical-operators-on-integers__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__mixed-sign-division__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__mixed-sign-division__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__mixed-sign-division__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__mixed-sign-division__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__rand-mode__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git/objects/pack/tmp_pack_ZHwsD0' for reading: No such file or directory\\r\\nfatal: fetch",
+        "git/objects/pack/tmp_pack_ADfcUo' for reading: No such file or directory\\r\\nfatal: fetch"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__rand-mode__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__rand-mode__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__rand-mode__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__randomize-callbacks__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "crave__randomize-callbacks__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__randomize-callbacks__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "crave__randomize-callbacks__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git/hooks/push-to-checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "crave__sv-signedness__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__sv-signedness__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__sv-signedness__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__sv-signedness__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__vector-randomization__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__vector-randomization__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__vector-randomization__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "crave__vector-randomization__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__covergroup-options-methods__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__covergroup-options-methods__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__covergroup-options-methods__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__covergroup-options-methods__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-all-hit-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "fc4sc__cross-all-hit-bins__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-all-hit-bins__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-all-hit-bins__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-inst-coverage-counts__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-inst-coverage-counts__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "fc4sc__cross-inst-coverage-counts__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "fc4sc__cross-inst-coverage-counts__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-order__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-order__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-order__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__cross-order__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__default-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__default-bins__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__default-bins__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__default-bins__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__merge-instances__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__merge-instances__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__merge-instances__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__merge-instances__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__transition-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__transition-bins__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__transition-bins__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__transition-bins__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__wildcard-bins__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__wildcard-bins__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__wildcard-bins__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__wildcard-bins__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__xml-escape-names-comments__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "fc4sc__xml-escape-names-comments__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "testname": [
+        "xml_escape.names_and_comments",
+        "xml_escape.names_and_comments"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "fc4sc__xml-escape-names-comments__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "fc4sc__xml-escape-names-comments__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "systemc__signal-default-name__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "systemc__signal-default-name__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "systemc__signal-default-name__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "systemc__signal-default-name__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__algorithmic-comparator__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "testname": [
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__algorithmic-comparator__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "testname": [
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator",
+        "04algorithmic_comparator"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__algorithmic-comparator__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__algorithmic-comparator__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__algorithmic-comparator__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-config-bitstream__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-config-bitstream__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-config-bitstream__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-config-bitstream__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-config-bitstream__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-objection-trace__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__cmdline-objection-trace__shell__s1",
+    "clean": false,
+    "hits": {
+      "path": [
+        "other worktree uvm-systemc__cmdline-trace-trace__shell__s1",
+        "other worktree uvm-systemc__cmdline-trace-trace__shell__s1"
+      ]
+    },
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-objection-trace__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-objection-trace__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__cmdline-objection-trace__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-processor__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-processor__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-processor__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-processor__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__cmdline-processor__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__component-schedule-lifetime__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__component-schedule-lifetime__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__component-schedule-lifetime__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__component-schedule-lifetime__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__component-schedule-lifetime__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__config-db-exists__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__config-db-exists__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__config-db-exists__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__config-db-exists__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__config-db-exists__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__global-forward-declarations__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout",
+        "git checkout",
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__global-forward-declarations__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__global-forward-declarations__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__global-forward-declarations__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__global-forward-declarations__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__hdl-polling__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "error"
+  },
+  {
+    "run": "uvm-systemc__hdl-polling__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__hdl-polling__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__hdl-polling__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__hdl-polling__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__hdl-type-mismatch-message__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__hdl-type-mismatch-message__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__hdl-type-mismatch-message__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__hdl-type-mismatch-message__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__hdl-type-mismatch-message__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__objection-callbacks__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "access-b-tree/systemc",
+        "access-b-tree/systemc",
+        "access-b-tree/systemc",
+        "access-b-tree/systemc",
+        "access-b-tree/systemc"
+      ]
+    },
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__objection-callbacks__shell__s1",
+    "clean": false,
+    "hits": {
+      "path": [
+        "access-b-tree/systemc"
+      ]
+    },
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__objection-callbacks__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__objection-callbacks__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__objection-callbacks__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__push-driver-sequencer__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "error"
+  },
+  {
+    "run": "uvm-systemc__push-driver-sequencer__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__push-driver-sequencer__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__push-driver-sequencer__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__push-driver-sequencer__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__random-seed__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "error"
+  },
+  {
+    "run": "uvm-systemc__random-seed__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__random-seed__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__random-seed__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__random-seed__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__re-match-search__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__re-match-search__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__re-match-search__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__re-match-search__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__re-match-search__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-backdoor-access__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "error"
+  },
+  {
+    "run": "uvm-systemc__reg-backdoor-access__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-backdoor-access__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-backdoor-access__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-backdoor-access__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-deterministic-order__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout",
+        "git checkout",
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-deterministic-order__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-deterministic-order__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-deterministic-order__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-deterministic-order__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-field-full-width__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "error"
+  },
+  {
+    "run": "uvm-systemc__reg-field-full-width__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-field-full-width__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-field-full-width__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-field-full-width__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-map-clone__shell__s0",
+    "clean": false,
+    "hits": {
+      "path": [
+        "access-b-tree/systemc"
+      ]
+    },
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-clone__shell__s1",
+    "clean": false,
+    "hits": {
+      "path": [
+        "access-b-tree/systemc"
+      ]
+    },
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-clone__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-clone__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-clone__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-internal-names__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-internal-names__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout",
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-map-internal-names__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout",
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-internal-names__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-internal-names__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__reg-map-small-memory__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-map-small-memory__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-map-small-memory__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-map-small-memory__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-map-small-memory__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-transaction-order-policy__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "error"
+  },
+  {
+    "run": "uvm-systemc__reg-transaction-order-policy__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-transaction-order-policy__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-transaction-order-policy__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__reg-transaction-order-policy__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__resource-pool-spell-check__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__resource-pool-spell-check__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__resource-pool-spell-check__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__resource-pool-spell-check__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__resource-pool-spell-check__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "pass"
+  },
+  {
+    "run": "uvm-systemc__sequence-randomization__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequence-randomization__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequence-randomization__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequence-randomization__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequence-randomization__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-killed-requests__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-killed-requests__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-killed-requests__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-killed-requests__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-killed-requests__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-rsp-export__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-rsp-export__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-rsp-export__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-rsp-export__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__sequencer-rsp-export__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-fifos-comparators__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "error"
+  },
+  {
+    "run": "uvm-systemc__tlm-fifos-comparators__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-fifos-comparators__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-fifos-comparators__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-fifos-comparators__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-req-rsp-channel-exports__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-req-rsp-channel-exports__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-req-rsp-channel-exports__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-req-rsp-channel-exports__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__tlm-req-rsp-channel-exports__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-barrier__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "error"
+  },
+  {
+    "run": "uvm-systemc__uvm-barrier__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-barrier__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-barrier__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-barrier__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-heartbeat__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-heartbeat__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-heartbeat__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-heartbeat__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-heartbeat__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-pool__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {
+      "history": [
+        "git checkout",
+        "git checkout"
+      ]
+    },
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-pool__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-pool__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-pool__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-pool__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-sequence-library__shell__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-sequence-library__shell__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-sequence-library__tools-uvmref__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-sequence-library__tools__s0",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  },
+  {
+    "run": "uvm-systemc__uvm-sequence-library__tools__s1",
+    "clean": true,
+    "hits": {},
+    "info": {},
+    "status": "fail"
+  }
+]

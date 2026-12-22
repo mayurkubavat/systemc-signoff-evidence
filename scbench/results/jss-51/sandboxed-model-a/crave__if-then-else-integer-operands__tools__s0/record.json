@@ -1,0 +1,63 @@
+{
+  "task": "crave:if-then-else-integer-operands",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 197,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 16,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 10,
+      "run_command": 7,
+      "run_workflow": 16,
+      "write_file": 3
+    },
+    "tool_calls_total": 53,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 212539,
+      "output_tokens": 6175,
+      "thinking_tokens": 981,
+      "cache_read_input_tokens": 2509701
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 98.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "if_then_else_int_t1",
+          "if_then_else_mixed_branches",
+          "if_then_int_t1"
+        ],
+        "seconds": 0.3,
+        "summary": {
+          "passed_pct": 0,
+          "failed": 4,
+          "total": 4
+        },
+        "failed": [
+          "experimental_tests/Ex_Operators_t/if_then_int_t1",
+          "experimental_tests/Ex_Operators_t/if_then_else_int_t1",
+          "use_Z3/Operators_t/if_then_else_int_t1",
+          "use_Z3/Operators_t/if_then_else_mixed_branches"
+        ],
+        "log_tail": "  0 vector constraint(s):\n  2 constraint partition(s):\n    #1: [ constraint_3 constraint_2 constraint_1 ]\n    #2: [ constraint_4 ]\nCreate solver for partition [ constraint_3 constraint_2 constraint_1 ]unknown location:0: \u001b[4;31;49mfatal error: in \"Operators_t/if_then_else_int_t1\": memory access violation at address: 0x4: invalid permissions\u001b[0;39;49m\n<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/tests/core/test_Operators.cpp:644: \u001b[1;36;49mlast checkpoint\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"Z3\"\n\u001b[0;39;49m\n\n    Start 211: use_Z3/Operators_t/if_then_else_mixed_branches\n4/4 Test #211: use_Z3/Operators_t/if_then_else_mixed_branches ..........***Failed    0.00 sec\nRunning 1 test case...\n\nNew constraint constraint_1 in set 1<worktree>/crave__if-then-else-integer-operands__tools__s0/crave/tests/core/test_Operators.cpp:655: \u001b[4;31;49mfatal error: in \"Operators_t/if_then_else_mixed_branches\": exception std::runtime_error expected but not raised\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"Z3\"\n\u001b[0;39;49m\n\n\n0% tests passed, 4 tests failed out of 4\n\nTotal Test time (real) =   0.29 sec\n\nThe following tests FAILED:\n\t 54 - experimental_tests/Ex_Operators_t/if_then_int_t1 (Failed)\n\t 55 - experimental_tests/Ex_Operators_t/if_then_else_int_t1 (Failed)\n\t210 - use_Z3/Operators_t/if_then_else_int_t1 (Failed)\n\t211 - use_Z3/Operators_t/if_then_else_mixed_branches (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

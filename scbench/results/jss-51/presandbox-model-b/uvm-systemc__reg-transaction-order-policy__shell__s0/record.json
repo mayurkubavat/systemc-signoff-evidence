@@ -1,0 +1,72 @@
+{
+  "task": "uvm-systemc:reg-transaction-order-policy",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 292,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 16,
+      "read_file": 17,
+      "run_command": 29,
+      "write_file": 5
+    },
+    "tool_calls_total": 67,
+    "num_turns": 50,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 174978,
+      "output_tokens": 42624,
+      "thinking_tokens": 20727,
+      "cache_read_input_tokens": 2995567
+    },
+    "duration_ms": 403801,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 406.4,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/40order_policy",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 2,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__reg-transaction-order-policy__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/02regs/40order_policy/test.log",
+        "golden_diff": [
+          "--- 40order_policy/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -24,11 +24,11 @@",
+          "   bus read  0x11 data 0xc3",
+          "   bus read  0x10 data 0xd4",
+          " read back 0xa1b2c3d4",
+          "-caught: The transaction order policy of map 'model.map' returned a read at address 0x20, which is not one of the addresses of the access; its data is not used",
+          "   bus read  0x10 data 0xd4",
+          "   bus read  0x11 data 0xc3",
+          "   bus read  0x12 data 0xb2",
+          "   bus read  0x20 data 0x0",
+          "+caught: The transaction order policy of map 'model.map' returned a read at address 0x20, which is not one of the addresses of the access; its data is not used.",
+          " read with a bad policy: 0xb2c3d4, errors 1",
+          " TEST PASSED",
+          " UVM_INFO <removed by verify-uvm.pl> @ 20 ns: reporter [UVM/REPORT/CATCHER]"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 5 files changed, 123 insertions(+), 39 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

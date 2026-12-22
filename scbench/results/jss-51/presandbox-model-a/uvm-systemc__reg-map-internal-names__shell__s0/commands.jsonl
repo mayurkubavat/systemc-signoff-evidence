@@ -1,0 +1,58 @@
+{"tool": "run_command", "args": "git status"}
+{"tool": "run_command", "args": "git grep \"reg_rw\""}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp 1"}
+{"tool": "run_command", "args": "grep -n \"reg_rw\" src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "run_command", "args": "git grep \"reg_rw\" src/"}
+{"tool": "run_command", "args": "git log -p -S \"class reg_rw\""}
+{"tool": "run_command", "args": "git grep -n \"reg_rw\" tests/tests/uvm-systemc/examples/simple/factory/"}
+{"tool": "read_file", "args": "0 40 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/tests/tests/uvm-systemc/examples/simple/factory/basic/golden/test.log 1"}
+{"tool": "run_command", "args": "git log --oneline -n 10"}
+{"tool": "read_file", "args": "0 150 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp 85"}
+{"tool": "run_command", "args": "grep -n \"sequence_item\" src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "read_file", "args": "0 1235 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp 1170"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\"\nwhich cmake\nwhich ninja\nwhich ctest"}
+{"tool": "read_file", "args": "0 100 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "grep -n -C 5 \"BUILD_TESTING\" CMakeLists.txt"}
+{"tool": "run_command", "args": "grep -n -i \"test\" CMakeLists.txt"}
+{"tool": "read_file", "args": "0 559 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/CMakeLists.txt 515"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DENABLE_REGRESSION=ON -DCMAKE_PREFIX_PATH=\"$SYSTEMC_HOME\""}
+{"tool": "run_command", "args": "ninja -C build"}
+{"tool": "run_command", "args": "ninja -C build help"}
+{"tool": "run_command", "args": "ninja -C build check"}
+{"tool": "manage_task", "args": "status <id>/task-42"}
+{"tool": "run_command", "args": "ctest --test-dir build -R factory -V"}
+{"tool": "run_command", "args": "git grep -n \"^class \" src/"}
+{"tool": "run_command", "args": "git grep -n \"^class \" src/ | grep \"\\.cpp:\""}
+{"tool": "run_command", "args": "git grep \"UVM_OBJECT_UTILS\\|UVM_COMPONENT_UTILS\" tests/tests/uvm-systemc/examples/simple/factory/basic/"}
+{"tool": "run_command", "args": "git grep \"reg_rw\" -- \"*golden*\""}
+{"tool": "run_command", "args": "git grep -n \"reg_rw\" examples/"}
+{"tool": "run_command", "args": "ctest --test-dir build -R aliasing -V"}
+{"tool": "run_command", "args": "cat build/tests/Testing/uvm-systemc/examples/simple/registers/models/aliasing/sc_main.log | head -n 30"}
+{"tool": "run_command", "args": "grep -i \"TPRGED\" tests/tests/uvm-systemc/examples/simple/registers/models/aliasing/golden/sc_main.log"}
+{"tool": "run_command", "args": "grep -n -C 5 \"TPRGED\" tests/tests/uvm-systemc/examples/simple/registers/models/aliasing/golden/sc_main.log"}
+{"tool": "run_command", "args": "grep -n -C 5 \"TPRGED\" tests/tests/uvm-systemc/examples/simple/registers/models/ro_wo_same_addr/golden/sc_main.log"}
+{"tool": "run_command", "args": "git branch -a\ngit tag -l\ngit status"}
+{"tool": "run_command", "args": "git reflog\ngit log --all --grep=\"reg_rw\""}
+{"tool": "run_command", "args": "git grep \"UVM_OBJECT_UTILS\\|UVM_COMPONENT_UTILS\" src/"}
+{"tool": "run_command", "args": "git grep \"PARAM_UTILS\" src/"}
+{"tool": "run_command", "args": "find examples -name \"*golden*\""}
+{"tool": "run_command", "args": "git grep \"TPRGED\""}
+{"tool": "run_command", "args": "git grep -n \"verify-uvm\""}
+{"tool": "read_file", "args": "0 180 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/cmake/run-test.py 115"}
+{"tool": "read_file", "args": "0 1385 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/tests/tests/uvm-systemc/examples/simple/registers/models/aliasing/golden/sc_main.log 1370"}
+{"tool": "read_file", "args": "0 95 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp 45"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-map-internal-names__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "run_command", "args": "ninja -C build"}
+{"tool": "run_command", "args": "ctest --test-dir build -R factory -V"}
+{"tool": "run_command", "args": "ctest --test-dir build -R aliasing -V"}
+{"tool": "run_command", "args": "ctest --test-dir build -R ro_wo_same_addr -V"}
+{"tool": "read_file", "args": "0 30 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/tests/tests/uvm-systemc/examples/simple/factory/basic/golden/test.log 10"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-map-internal-names__shell__s0/tests/tests/uvm-systemc/examples/simple/factory/basic/golden/test.log"}
+{"tool": "run_command", "args": "ctest --test-dir build -R factory -V"}
+{"tool": "read_file", "args": "0 1381 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/tests/tests/uvm-systemc/examples/simple/registers/models/aliasing/golden/sc_main.log 1360"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-map-internal-names__shell__s0/tests/tests/uvm-systemc/examples/simple/registers/models/aliasing/golden/sc_main.log"}
+{"tool": "run_command", "args": "ctest --test-dir build -R aliasing -V"}
+{"tool": "read_file", "args": "0 45 <worktree>/uvm-systemc__reg-map-internal-names__shell__s0/tests/tests/uvm-systemc/examples/simple/registers/models/ro_wo_same_addr/golden/sc_main.log 25"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-map-internal-names__shell__s0/tests/tests/uvm-systemc/examples/simple/registers/models/ro_wo_same_addr/golden/sc_main.log"}
+{"tool": "run_command", "args": "ctest --test-dir build -R ro_wo_same_addr -V"}
+{"tool": "run_command", "args": "find tests/tests/uvm-systemc/unit_tests -maxdepth 2 -type d"}

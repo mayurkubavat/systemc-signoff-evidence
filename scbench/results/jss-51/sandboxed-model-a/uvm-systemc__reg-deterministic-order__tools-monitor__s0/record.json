@@ -1,0 +1,54 @@
+{
+  "task": "uvm-systemc:reg-deterministic-order",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 144,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "mcp__scbench__list_tests": 2,
+      "read_file": 3,
+      "run_command": 9
+    },
+    "tool_calls_total": 14,
+    "num_turns": 41,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 118634,
+      "output_tokens": 6742,
+      "thinking_tokens": 4238,
+      "cache_read_input_tokens": 599801
+    },
+    "terminal_reason": "monitor_stop",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": null,
+      "nudged_at": 20,
+      "stopped_at": 40,
+      "events": [
+        {
+          "turn": 20,
+          "event": "nudge",
+          "at": "turn",
+          "text": "Progress check (turn 20): no source file in the checkout has changed yet. Make your change to the library source now, then build and run the relevant test. The run is stopped at turn 40 if the source is still unchanged."
+        },
+        {
+          "turn": 40,
+          "event": "stop",
+          "reason": "monitor stop"
+        }
+      ]
+    },
+    "wall_s": 62.3,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "status": "fail",
+  "fail_reason": "monitor stop"
+}

@@ -1,0 +1,112 @@
+{
+  "task": "fc4sc:default-bins",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "fc4sc",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "default_bin.array",
+          "default_bin.constructor",
+          "default_bin.not_crossed",
+          "default_bin.single",
+          "default_bin.wide_types_written_to_ucis_xml",
+          "default_bin.written_to_ucis_xml"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 4.8,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__default-bins__null__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 47,
+              "col": 5,
+              "message": "use of undeclared identifier 'default_bin'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__null__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 52,
+              "col": 5,
+              "message": "use of undeclared identifier 'default_bin_array'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__null__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 66,
+              "col": 5,
+              "message": "use of undeclared identifier 'default_bin'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__null__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 76,
+              "col": 32,
+              "message": "no member named 'get_default_bins_base' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__null__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 79,
+              "col": 40,
+              "message": "no member named 'default_bin_' in 'fc4sc::bin_t'; did you mean 'default_bin_cvg'?"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__null__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 110,
+              "col": 31,
+              "message": "no member named 'get_default_bins_base' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__null__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 122,
+              "col": 36,
+              "message": "no template named 'default_bin_data_model' in namespace 'fc4sc'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__null__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 122,
+              "col": 76,
+              "message": "no member named 'default_bins_data' in 'fc4sc::coverpoint_base_data_model'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__null__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 140,
+              "col": 31,
+              "message": "no member named 'get_default_bins_base' in 'fc4sc::coverpoint<int>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__null__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 209,
+              "col": 5,
+              "message": "use of undeclared identifier 'default_bin'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__null__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 214,
+              "col": 5,
+              "message": "use of undeclared identifier 'default_bin_array'"
+            }
+          ],
+          "error_count": 11,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

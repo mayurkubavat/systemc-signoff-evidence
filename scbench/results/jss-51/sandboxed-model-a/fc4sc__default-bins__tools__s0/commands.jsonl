@@ -1,0 +1,42 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls -1"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "run_command", "args": "ls -d <worktree>/fc4sc__default-bins__tools__s0/*"}
+{"tool": "run_command", "args": "grep -r \"coverpoint\" ."}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__default-bins__tools__s0/"}
+{"tool": "call_mcp_tool", "args": "{'test': 'foo'} scbench run_test"}
+{"tool": "run_command", "args": "cat <worktree>/fc4sc__default-bins__tools__s0/tests/dynamic_bin.basic_test.cpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_base.hpp"}
+{"tool": "run_command", "args": "grep -r \"bin_t::default_\" ."}
+{"tool": "run_command", "args": "grep -r \"bin_t::default_\" <worktree>/fc4sc__default-bins__tools__s0/includes/"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_base.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_coverpoint.hpp"}
+{"tool": "read_file", "args": "999 <worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_coverpoint.hpp 801"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_base.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_base.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_coverpoint.hpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_coverpoint.hpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_coverpoint.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/xml_printer.hpp 440"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/xml_printer.hpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "read_file", "args": "1200 <worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp 1150"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp"}
+{"tool": "read_file", "args": "1200 <worktree>/fc4sc__default-bins__tools__s0/includes/fc4sc_bin.hpp 1150"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "run_command", "args": "cat <worktree>/fc4sc__default-bins__tools__s0/test/fc4sc/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/test/fc4sc/CMakeLists.txt"}
+{"tool": "write_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/test/fc4sc/default_bin_test.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/test/fc4sc/dynamic_bin_test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/fc4sc__default-bins__tools__s0/test/fc4sc/default_bin_test.cpp"}

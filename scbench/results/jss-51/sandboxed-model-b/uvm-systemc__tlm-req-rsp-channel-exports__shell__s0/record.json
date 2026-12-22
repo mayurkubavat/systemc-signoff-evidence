@@ -1,0 +1,174 @@
+{
+  "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 3,
+      "manage_task": 2,
+      "read_file": 4,
+      "run_command": 37,
+      "schedule": 2
+    },
+    "tool_calls_total": 48,
+    "num_turns": 53,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 177238,
+      "output_tokens": 11488,
+      "thinking_tokens": 4015,
+      "cache_read_input_tokens": 1165312
+    },
+    "duration_ms": 223154,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 225.8,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-10tlm1-req_rsp_channel",
+          "seconds": 15.1,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 101,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 102,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 103,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 104,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 105,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 106,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 107,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 108,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 114,
+              "col": 2,
+              "message": "expected ';' after class"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_INFO' in namespace 'uvm::uvm'; did you mean simply 'UVM_INFO'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_INFO' in namespace 'uvm::uvm'; did you mean simply 'UVM_INFO'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_MEDIUM' in namespace 'uvm::uvm'; did you mean simply 'UVM_MEDIUM'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_NONE' in namespace 'uvm::uvm'; did you mean simply 'UVM_NONE'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_MEDIUM' in namespace 'uvm::uvm'; did you mean simply 'UVM_MEDIUM'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_NONE' in namespace 'uvm::uvm'; did you mean simply 'UVM_NONE'?"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 55 insertions(+), 6 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

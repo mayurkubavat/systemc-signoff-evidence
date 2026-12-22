@@ -1,0 +1,139 @@
+{
+  "task": "uvm-systemc:reg-backdoor-access",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 3,
+      "read_file": 15,
+      "run_command": 34
+    },
+    "tool_calls_total": 52,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 233311,
+      "output_tokens": 19268,
+      "thinking_tokens": 3837,
+      "cache_read_input_tokens": 3979264
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 224.3,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 5,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 1,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR @ 0 s: reporter [HDL_READ] Object testm.dut.myreg is not of type uvm_sc_if or sc_signal.",
+        "sim_log": "<worktree>/uvm-systemc__reg-backdoor-access__shell__s1/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/test.log",
+        "golden_diff": [
+          "--- 20compare_mismatch/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -99,21 +99,18 @@",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter@@test_seq [TEST_SEQ]   Starting Test Sequence",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter@@test_seq [TEST_SEQ] <><><><><><><><><><><><><><><><><><><><><><><>",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter@@test_seq [TEST_SEQ] Backdoor mirror the shadow. Expect mismatch errors",
+          "-UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Register 'model.rfile0.ureg0' value read from DUT (0x12345678) does not match mirrored value (0xabcd)",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Field destination (model.rfile0.ureg0[13:0]) mismatch read = 0x1678(size: 14) mirrored = 0x2bcd(size: 14)",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Field frame_kind (model.rfile0.ureg0[15:14]) mismatch read = 0x1(size: 2) mirrored = 0x2(size: 2)",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Field rsvd (model.rfile0.ureg0[31:16]) mismatch read = 0x1234(size: 16) mirrored = 0x0(size: 16)",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object testm.dut.myreg is not of type uvm_sc_if or sc_signal.",
+          " ** UVM TEST PASSED **",
+          " UVM TEST EXPECT 1 UVM_ERROR",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [UVM/REPORT/SERVER]",
+          " --- UVM Report Summary ---",
+          " ** Report counts by severity",
+          "-UVM_INFO      :   8",
+          "+UVM_INFO      :   5",
+          " UVM_WARNING   :   0",
+          " UVM_ERROR     :   1",
+          " UVM_FATAL     :   0",
+          " ** Report counts by id",
+          "+[HDL_READ]              1",
+          " [RNTST]                 1",
+          "-[RegModel]              4",
+          " [TEST_SEQ]              4",
+          " UVM_INFO @ 0 s: reporter [FINISH] UVM-SystemC phasing completed; simulation finished"
+        ]
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/30bkdr/20reg_access",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 4,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 22,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.ctrl is not of type uvm_sc_if or sc_signal.",
+        "sim_log": "<worktree>/uvm-systemc__reg-backdoor-access__shell__s1/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access/test.log",
+        "golden_diff": [
+          "--- 20reg_access/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,47 +1,63 @@",
+          " SystemC Simulation",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test test...",
+          " poke ctrl, design has: status UVM_IS_OK, value 0xa5a5",
+          "-peek ctrl: status UVM_IS_OK, value 0x1234",
+          "-mirror of ctrl: status UVM_IS_OK, value 0x1234",
+          "-backdoor write ctrl, design has: status UVM_IS_OK, value 0xff0",
+          "-backdoor read ctrl: status UVM_IS_OK, value 0x4321",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.ctrl is not of type uvm_sc_if or sc_signal.",
+          "+peek ctrl: status UVM_NOT_OK, value 0x0",
+          "+mirror of ctrl: status UVM_NOT_OK, value 0x0",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.ctrl is not of type uvm_sc_if or sc_signal.",
+          "+backdoor write ctrl, design has: status UVM_NOT_OK, value 0x1234",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.ctrl is not of type uvm_sc_if or sc_signal.",
+          "+backdoor read ctrl: status UVM_NOT_OK, value 0x0",
+          " poke stat, design has stat_lo: status UVM_IS_OK, value 0xef",
+          " poke stat, design has stat_hi: status UVM_IS_OK, value 0xbe",
+          " peek stat: status UVM_IS_OK, value 0x1234",
+          " poke id, design has id_a: status UVM_IS_OK, value 0xc0",
+          " poke id, design has id_b: status UVM_IS_OK, value 0xc0",
+          "-peek id: status UVM_IS_OK, value 0xc0",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.id_a is not of type uvm_sc_if or sc_signal.",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.id_b is not of type uvm_sc_if or sc_signal.",
+          "+peek id: status UVM_NOT_OK, value 0x0",
+          " the copies differ, an error is expected",
+          "-UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Backdoor read of register model.id with multiple HDL copies: values are not the same: 0xc0 at path 'top.id_a', and 0xc1 at path 'top.id_b'. Returning first value.",
+          "-peek id: status UVM_NOT_OK, value 0xc0",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.id_a is not of type uvm_sc_if or sc_signal.",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.id_b is not of type uvm_sc_if or sc_signal.",
+          "+peek id: status UVM_NOT_OK, value 0x0",
+          " the mirror differs from the design, an error is expected",
+          "-UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Register 'model.ctrl' value read from DUT (0x4321) does not match mirrored value (0xabcd)",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Field data (model.ctrl[15:0]) mismatch read = 0x4321(size: 16) mirrored = 0xabcd(size: 16)",
+          "-mirror ctrl with check, mirror is: status UVM_IS_OK, value 0x4321",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.ctrl is not of type uvm_sc_if or sc_signal.",
+          "+mirror ctrl with check, mirror is: status UVM_NOT_OK, value 0xabcd",
+          " the register has no HDL path, errors are expected",
+          " UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] No backdoor access available to peek register 'model.nopath'",
+          "... (diff truncated)"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 34 insertions(+), 48 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

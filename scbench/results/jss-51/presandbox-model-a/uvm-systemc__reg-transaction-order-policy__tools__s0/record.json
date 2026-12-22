@@ -1,0 +1,119 @@
+{
+  "task": "uvm-systemc:reg-transaction-order-policy",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 11,
+      "mcp__scbench__build": 1,
+      "mcp__scbench__list_tests": 1,
+      "read_file": 17,
+      "run_command": 16,
+      "write_file": 1
+    },
+    "tool_calls_total": 47,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 212714,
+      "output_tokens": 17838,
+      "thinking_tokens": 3478,
+      "cache_read_input_tokens": 1682615
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 130.7,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/40order_policy",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-02regs-40order_policy",
+          "seconds": 9.6,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 259,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_bus_op'; did you mean 'uvm_reg_bd_cb'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 259,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_bus_op'; did you mean 'uvm_reg_bd_cb'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 259,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_bus_op'; did you mean 'uvm_reg_bd_cb'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 259,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_bus_op'; did you mean 'uvm_reg_bd_cb'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 259,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_bus_op'; did you mean 'uvm_reg_bd_cb'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 259,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_bus_op'; did you mean 'uvm_reg_bd_cb'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 259,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_bus_op'; did you mean 'uvm_reg_bd_cb'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 259,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_bus_op'; did you mean 'uvm_reg_bd_cb'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/reg/uvm_reg_map.h",
+              "line": 259,
+              "col": 37,
+              "message": "unknown type name 'uvm_reg_bus_op'; did you mean 'uvm_reg_bd_cb'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__reg-transaction-order-policy__tools__s0/src/uvmsc/factory/uvm_object_registry.h",
+              "line": 145,
+              "col": 15,
+              "message": "allocating an object of abstract class type 'uvm::uvm_reg_transaction_order_policy'"
+            }
+          ],
+          "error_count": 10,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 24 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

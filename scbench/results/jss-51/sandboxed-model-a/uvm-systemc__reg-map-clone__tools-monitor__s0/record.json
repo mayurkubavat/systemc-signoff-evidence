@@ -1,0 +1,71 @@
+{
+  "task": "uvm-systemc:reg-map-clone",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 159,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 1,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 3,
+      "run_command": 37
+    },
+    "tool_calls_total": 43,
+    "num_turns": 47,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 151351,
+      "output_tokens": 3973,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 1237246
+    },
+    "duration_ms": 140634,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 20,
+      "nudged_at": null,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 20,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 143.5,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/03maps/10clone",
+        "stage": "configure",
+        "build": {
+          "ok": false,
+          "stage": "configure",
+          "seconds": 0.3,
+          "cmake_errors": [
+            "CMake Error at CMakeLists.txt:4 (find_package):"
+          ],
+          "log_tail": "-- The C compiler identification is AppleClang 21.0.0.21000401\n-- The CXX compiler identification is AppleClang 21.0.0.21000401\n-- Detecting C compiler ABI info\n-- Detecting C compiler ABI info - done\n-- Check for working C compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/cc - skipped\n-- Detecting C compile features\n-- Detecting C compile features - done\n-- Detecting CXX compiler ABI info\n-- Detecting CXX compiler ABI info - done\n-- Check for working CXX compiler: /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ - skipped\n-- Detecting CXX compile features\n-- Detecting CXX compile features - done\n-- Configuring incomplete, errors occurred!\nCMake Error at CMakeLists.txt:4 (find_package):\n  By not providing \"FindSystemC.cmake\" in CMAKE_MODULE_PATH this project has\n  asked CMake to find a package configuration file provided by \"SystemC\", but\n  CMake did not find one.\n\n  Could not find a package configuration file provided by \"SystemC\" with any\n  of the following names:\n\n    SystemCConfig.cmake\n    systemc-config.cmake\n\n  Add the installation prefix of \"SystemC\" to CMAKE_PREFIX_PATH or set\n  \"SystemC_DIR\" to a directory containing one of the above files.  If\n  \"SystemC\" provides a separate development package or SDK, be sure it has\n  been installed.\n\n"
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 9 insertions(+), 561 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

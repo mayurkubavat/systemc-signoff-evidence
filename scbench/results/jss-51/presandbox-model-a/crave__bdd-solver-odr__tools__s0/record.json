@@ -1,0 +1,76 @@
+{
+  "task": "crave:bdd-solver-odr",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 185,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 15,
+      "read_file": 11,
+      "run_command": 16,
+      "write_file": 2
+    },
+    "tool_calls_total": 44,
+    "num_turns": 54,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 223459,
+      "output_tokens": 9498,
+      "thinking_tokens": 2144,
+      "cache_read_input_tokens": 1840095
+    },
+    "duration_ms": 425067,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 428.0,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "failed_shapes_depend_on_max_nodes",
+          "failed_shapes_do_not_displace_samplers",
+          "get_leaves_random_numbers_unchanged",
+          "many_objects_share_samplers",
+          "no_sampler_for_complex_constraints",
+          "samples_all_solutions",
+          "samples_wide_variable",
+          "shared_by_constraints_of_the_same_shape",
+          "single_variable_constraint_spread",
+          "single_variable_constraint_spread_64_bits",
+          "unused_samplers_are_released"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 258.3,
+          "errors": [
+            {
+              "file": "<worktree>/crave__bdd-solver-odr__tools__s0/crave/src/lib/VariableDefaultSolver.cpp",
+              "line": 74,
+              "col": 38,
+              "message": "no viable conversion from 'const mapped_type' (aka 'const std::list<std::shared_ptr<crave::UserConstraint>>') to 'const std::vector<NodePtr>' (aka 'const vector<intrusive_ptr<Node>>')"
+            }
+          ],
+          "error_count": 1,
+          "warning_count": 154,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 7 files changed, 43 insertions(+), 14 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

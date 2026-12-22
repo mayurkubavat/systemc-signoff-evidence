@@ -1,0 +1,49 @@
+{
+  "task": "uvm-systemc:sequencer-rsp-export",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "uvm-systemc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      }
+    ],
+    "seconds": 23.4,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 23.5,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/30seq/04rsp_export",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__sequencer-rsp-export__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/30seq/04rsp_export/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 31 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

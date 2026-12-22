@@ -1,0 +1,22 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -R"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "python3 -c \"import os; print(os.listdir('.'))\""}
+{"tool": "read_file", "args": "<worktree>/fc4sc__covergroup-options-methods__shell__s0/CMakeLists.txt"}
+{"tool": "run_command", "args": "ls -R <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes"}
+{"tool": "run_command", "args": "find <worktree>/fc4sc__covergroup-options-methods__shell__s0/includes -maxdepth 2"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_coverpoint.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_covergroup.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_base.hpp"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__covergroup-options-methods__shell__s0/includes/fc4sc_cross.hpp"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake -DFC4SC_BUILD_TESTS=ON .. && make"}
+{"tool": "run_command", "args": "mkdir test_dir"}
+{"tool": "run_command", "args": "make"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "ls -F build/"}
+{"tool": "run_command", "args": "ls -F <worktree>/fc4sc__covergroup-options-methods__shell__s0"}
+{"tool": "run_command", "args": "/bin/ls -F"}
+{"tool": "read_file", "args": "<worktree>/fc4sc__covergroup-options-methods__shell__s0/README.md"}
+{"tool": "run_command", "args": "echo hello"}

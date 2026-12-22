@@ -1,0 +1,118 @@
+{
+  "task": "uvm-systemc:reg-backdoor-access",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 6,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 4,
+      "read_file": 18,
+      "run_command": 25
+    },
+    "tool_calls_total": 54,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 222274,
+      "output_tokens": 11794,
+      "thinking_tokens": 3953,
+      "cache_read_input_tokens": 3352576
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 175.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-70regs-02regs-20compare_mismatch",
+          "seconds": 4.7,
+          "errors": [],
+          "error_count": 0,
+          "warning_count": 6,
+          "linker_errors": [
+            "Undefined symbols for architecture arm64:",
+            "ld: symbol(s) not found for architecture arm64"
+          ],
+          "log_tail": "  157 |   virtual void do_print( const uvm_printer& printer ) const;\n      |                ^\nIn file included from <worktree>/uvm-systemc__reg-backdoor-access__tools__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/test.cpp:25:\nIn file included from <worktree>/uvm-systemc__reg-backdoor-access__tools__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/uvc.h:26:\n<worktree>/uvm-systemc__reg-backdoor-access__tools__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/transaction.h:74:15: warning: 'transaction::convert2string' hides overloaded virtual function [-Woverloaded-virtual]\n   74 |   std::string convert2string()\n      |               ^\n<worktree>/uvm-systemc__reg-backdoor-access__tools__s0/src/uvmsc/base/uvm_object.h:132:23: note: hidden overloaded virtual function 'uvm::uvm_object::convert2string' declared here: different qualifiers ('const' vs unqualified)\n  132 |   virtual std::string convert2string() const;\n      |                       ^\nIn file included from <worktree>/uvm-systemc__reg-backdoor-access__tools__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/test.cpp:26:\n<worktree>/uvm-systemc__reg-backdoor-access__tools__s0/tests/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/dut.h:41:3: warning: 'sc_has_process_used' is deprecated: SC_HAS_PROCESS(user_module_name) is obsolete in IEEE 1666-2023, define SC_ALLOW_DEPRECATED_IEEE_API to suppress. [-Wdeprecated-declarations]\n   41 |   SC_HAS_PROCESS(dut);\n      |   ^\n<worktree>/prefix/systemc/include/sysc/kernel/sc_module.h:418:28: note: expanded from macro 'SC_HAS_PROCESS'\n  418 |     static_assert(sc_core::sc_has_process_used, \"no-op to avoid stray ';'\")\n      |                            ^\n<worktree>/prefix/systemc/include/sysc/kernel/sc_module.h:413:7: note: 'sc_has_process_used' has been explicitly marked deprecated here\n  413 |     [[deprecated(\"SC_HAS_PROCESS(user_module_name) is obsolete in IEEE 1666-2023, define SC_ALLOW_DEPRECATED_IEEE_API to suppress.\")]]\n      |       ^\n4 warnings generated.\n[78/79] Linking CXX executable tests/unit_tests-70regs-02regs-20compare_mismatch\nFAILED: tests/unit_tests-70regs-02regs-20compare_mismatch \n: && /Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -g -arch arm64 -isysroot /Applications/Xcode.app/Contents/Developer/Platforms/MacOSX.platform/Developer/SDKs/MacOSX27.2.sdk -Wl,-search_paths_first -Wl,-headerpad_max_install_names  tests/CMakeFiles/unit_tests-70regs-02regs-20compare_mismatch.dir/tests/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/test.cpp.o -o tests/unit_tests-70regs-02regs-20compare_mismatch  -Wl,-rpath,<worktree>/uvm-systemc__reg-backdoor-access__tools__s0/build-grade/src -Wl,-rpath,<worktree>/prefix/systemc/lib  src/libuvm-systemc.1.0.0.dylib  <worktree>/prefix/systemc/lib/libsystemc.3.0.2.dylib && :\nUndefined symbols for architecture arm64:\n  \"uvm::uvm_reg::include_coverage(std::__1::basic_string<char, std::__1::char_traits<char>, std::__1::allocator<char>> const&, int, uvm::uvm_object*)\", referenced from:\n      test::build_phase(uvm::uvm_phase&) in test.cpp.o\nld: symbol(s) not found for architecture arm64\nc++: error: linker command failed with exit code 1 (use -v to see invocation)\nninja: build stopped: subcommand failed."
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/30bkdr/20reg_access",
+        "seconds": 0.5,
+        "uvm_counts": {
+          "UVM_INFO": 4,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 26,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.ctrl is not of type uvm_sc_if or sc_signal.",
+        "sim_log": "<worktree>/uvm-systemc__reg-backdoor-access__tools__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access/test.log",
+        "golden_diff": [
+          "--- 20reg_access/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,23 +1,30 @@",
+          " SystemC Simulation",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test test...",
+          " poke ctrl, design has: status UVM_IS_OK, value 0xa5a5",
+          "-peek ctrl: status UVM_IS_OK, value 0x1234",
+          "-mirror of ctrl: status UVM_IS_OK, value 0x1234",
+          "-backdoor write ctrl, design has: status UVM_IS_OK, value 0xff0",
+          "-backdoor read ctrl: status UVM_IS_OK, value 0x4321",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.ctrl is not of type uvm_sc_if or sc_signal.",
+          "+peek ctrl: status UVM_NOT_OK, value 0x0",
+          "+mirror of ctrl: status UVM_NOT_OK, value 0x0",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.ctrl is not of type uvm_sc_if or sc_signal.",
+          "+backdoor write ctrl, design has: status UVM_NOT_OK, value 0x1234",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.ctrl is not of type uvm_sc_if or sc_signal.",
+          "+backdoor read ctrl: status UVM_NOT_OK, value 0x0",
+          " poke stat, design has stat_lo: status UVM_IS_OK, value 0xef",
+          " poke stat, design has stat_hi: status UVM_IS_OK, value 0xbe",
+          "-peek stat: status UVM_IS_OK, value 0x1234",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.stat_lo is not of type uvm_sc_if or sc_signal.",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.stat_hi is not of type uvm_sc_if or sc_signal.",
+          "+peek stat: status UVM_NOT_OK, value 0x0",
+          " poke id, design has id_a: status UVM_IS_OK, value 0xc0",
+          " poke id, design has id_b: status UVM_IS_OK, value 0xc0",
+          "-peek id: status UVM_IS_OK, value 0xc0",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.id_a is not of type uvm_sc_if or sc_signal.",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.id_b is not of type uvm_sc_if or sc_signal.",
+          "+peek id: status UVM_NOT_OK, value 0x0",
+          " the copies differ, an error is expected",
+          "-UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Backdoor read of register model.id with multiple HDL copies: values are not the same: 0xc0 at path 'top.id_a', and 0xc1 at path 'top.id_b'. Returning first value.",
+          "-peek id: status UVM_NOT_OK, value 0xc0",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.id_a is not of type uvm_sc_if or sc_signal.",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.id_b is not of type uvm_sc_if or sc_signal.",
+          "+peek id: status UVM_NOT_OK, value 0x0",
+          " the mirror differs from the design, an error is expected",
+          "-UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Register 'model.ctrl' value read from DUT (0x4321) does not match mirrored value (0xabcd)",
+          "-UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Field data (model.ctrl[15:0]) mismatch read = 0x4321(size: 16) mirrored = 0xabcd(size: 16)",
+          "-mirror ctrl with check, mirror is: status UVM_IS_OK, value 0x4321",
+          "+UVM_ERROR @ 0 s: reporter [HDL_READ] Object top.ctrl is not of type uvm_sc_if or sc_signal.",
+          "... (diff truncated)"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 83 insertions(+), 156 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

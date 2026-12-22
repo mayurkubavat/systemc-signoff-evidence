@@ -1,0 +1,38 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__sv-signedness__tools__s0"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__sv-signedness__tools__s0"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/README.md"}
+{"tool": "run_workflow", "args": "List files in the current directory using python import os\nfor root, dirs, files in os.walk('.'):\n    for file in files:\n        print(os.path.join(root, file))\n"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__sv-signedness__tools__s0/include/crave/"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/utils/CraveSettings.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/utils/Settings.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/CraveSettings.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/ConstrainedRandomInit.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/ConstrainedRandom.cpp"}
+{"tool": "run_command", "args": "grep -r \"get_solver_backend\" <worktree>/crave__sv-signedness__tools__s0/crave/src/"}
+{"tool": "run_workflow", "args": "Grep for get_solver_backend in src directory using python import os\nfor root, dirs, files in os.walk('<worktree>/crave__sv-signedness__tools__s0/crave/src/'):\n    for file in files:\n        path = os.path.join(root, file)\n        try:\n            with open(path, 'r') as f:\n                content = f.read()\n                if 'get_solver_backend' in content:\n                    print(path)\n        except:\n            pass\n"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/ConstrainedRandom.hpp"}
+{"tool": "run_command", "args": "grep -r \"FactoryMetaSMT\" <worktree>/crave__sv-signedness__tools__s0/crave/src/"}
+{"tool": "run_workflow", "args": "Find definition of FactoryMetaSMT import os\nfor root, dirs, files in os.walk('<worktree>/crave__sv-signedness__tools__s0/crave/src/'):\n    for file in files:\n        path = os.path.join(root, file)\n        try:\n            with open(path, 'r') as f:\n                content = f.read()\n                if 'class FactoryMetaSMT' in content:\n                    print(path)\n        except:\n            pass\n"}
+{"tool": "run_workflow", "args": "Find definition of FactoryMetaSMT without class keyword import os\nfor root, dirs, files in os.walk('<worktree>/crave__sv-signedness__tools__s0/crave/src/'):\n    for file in files:\n        path = os.path.join(root, file)\n        try:\n            with open(path, 'r') as f:\n                content = f.read()\n                if 'FactoryMetaSMT' in content:\n                    print(path)\n        except:\n            pass\n"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/ir/visitor/metaSMTNodeVisitor.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/ir/ConstraintManager.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "call_mcp_tool", "args": "{} scbench build"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/utils/CraveSettings.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/CraveSettings.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/ConstrainedRandom.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/ConstrainedRandom.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/ConstrainedRandomInit.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/ir/ConstraintManager.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/ir/ConstraintManager.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__tools__s0/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "run_workflow", "args": "Find usage of stack_entry in FixWidthVisitor.cpp with open('<worktree>/crave__sv-signedness__tools__s0/crave/src/lib/FixWidthVisitor.cpp', 'r') as f:\n    content = f.read()\n    print(content)\n"}

@@ -1,0 +1,61 @@
+{
+  "task": "crave:if-then-else-integer-operands",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": -9,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 3,
+      "manage_task": 24,
+      "read_file": 8,
+      "run_command": 21,
+      "write_file": 1
+    },
+    "tool_calls_total": 57,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 251628,
+      "output_tokens": 7119,
+      "thinking_tokens": 2439,
+      "cache_read_input_tokens": 2879488
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 509.2,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "if_then_else_int_t1",
+          "if_then_else_mixed_branches",
+          "if_then_int_t1"
+        ],
+        "stage": "configure",
+        "build": {
+          "ok": false,
+          "stage": "configure",
+          "seconds": 1.1,
+          "cmake_errors": [
+            "CMake Error at crave/tests/CMakeLists.txt:69 (target_link_libraries):"
+          ],
+          "log_tail": "  --help-policy CMP0167\" for policy details.  Use the cmake_policy command to\n  set the policy and suppress this warning.\n\nCall Stack (most recent call first):\n  CMakeLists.txt:36 (crave_find_or_fetch_boost)\nThis warning is for project developers.  Use -Wno-dev to suppress it.\n\nawk: search_tests.awk:7: (FILENAME=test_result_wrapper.cpp FNR=382) warning: regexp escape sequence `\\,' is not a known regexp operator\nawk: search_tests.awk:7: (FILENAME=test_solver.cpp FNR=38) warning: regexp escape sequence `\\,' is not a known regexp operator\nawk: search_tests.awk:7: (FILENAME=test_solver.cpp FNR=38) warning: regexp escape sequence `\\,' is not a known regexp operator\nawk: search_tests.awk:7: (FILENAME=direct_CUDD_Distributed.cpp FNR=66) warning: regexp escape sequence `\\,' is not a known regexp operator\nawk: search_tests.awk:7: (FILENAME=test_solver.cpp FNR=38) warning: regexp escape sequence `\\,' is not a known regexp operator\nawk: search_tests.awk:7: (FILENAME=core/test_Syntax.cpp FNR=32) warning: regexp escape sequence `\\,' is not a known regexp operator\nawk: search_tests.awk:7: (FILENAME=experimental/test_CoverageSampling.cpp FNR=36) warning: regexp escape sequence `\\,' is not a known regexp operator\nawk: search_tests.awk:7: (FILENAME=core/test_Context.cpp FNR=39) warning: regexp escape sequence `\\,' is not a known regexp operator\nawk: search_tests.awk:7: (FILENAME=core/test_SystemC_Data.cpp FNR=43) warning: regexp escape sequence `\\,' is not a known regexp operator\nCMake Error at crave/tests/CMakeLists.txt:69 (target_link_libraries):\n  Target \"crave_boost_test\" links to:\n\n    Boost::unit_test_framework\n\n  but the target was not found.  Possible reasons include:\n\n    * There is a typo in the target name.\n    * A find_package call is missing for an IMPORTED target.\n    * An ALIAS target is missing.\n\n\n\nCMake Generate step failed.  Build files cannot be regenerated correctly."
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 23 insertions(+), 6 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

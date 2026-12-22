@@ -1,0 +1,71 @@
+{
+  "task": "uvm-systemc:algorithmic-comparator",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 179,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 1,
+      "read_file": 8,
+      "run_command": 9,
+      "run_workflow": 32,
+      "write_file": 3
+    },
+    "tool_calls_total": 53,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 216979,
+      "output_tokens": 20396,
+      "thinking_tokens": 3312,
+      "cache_read_input_tokens": 1669120
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 199.5,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-20fifos-04algorithmic_comparator",
+          "seconds": 3.9,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__shell__s1/src/uvmsc/comps/uvm_policies.h",
+              "line": 53,
+              "col": 14,
+              "message": "invalid operands to binary expression ('const packet' and 'const packet')"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__shell__s1/src/uvmsc/comps/uvm_pair.h",
+              "line": 167,
+              "col": 18,
+              "message": "invalid operands to binary expression ('const packet' and 'const packet')"
+            }
+          ],
+          "error_count": 2,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 1 insertion(+)"
+    ]
+  },
+  "status": "fail"
+}

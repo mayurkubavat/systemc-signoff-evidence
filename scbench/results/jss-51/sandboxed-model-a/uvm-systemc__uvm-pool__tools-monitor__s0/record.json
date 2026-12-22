@@ -1,0 +1,118 @@
+{
+  "task": "uvm-systemc:uvm-pool",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "read_file": 1,
+      "run_command": 51,
+      "write_file": 5
+    },
+    "tool_calls_total": 57,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 183465,
+      "output_tokens": 7116,
+      "thinking_tokens": 0,
+      "cache_read_input_tokens": 1428710
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 15,
+      "nudged_at": null,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 15,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 154.3,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/10pool",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-10pool",
+          "seconds": 4.5,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__tools-monitor__s0/src/uvmsc/reg/uvm_reg_field.cpp",
+              "line": 1876,
+              "col": 10,
+              "message": "member access into incomplete type 'const uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__tools-monitor__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 1920,
+              "col": 12,
+              "message": "member access into incomplete type 'const uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__tools-monitor__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 1927,
+              "col": 12,
+              "message": "member access into incomplete type 'const uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__tools-monitor__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 1934,
+              "col": 12,
+              "message": "member access into incomplete type 'const uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__tools-monitor__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 1941,
+              "col": 12,
+              "message": "member access into incomplete type 'const uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__tools-monitor__s0/src/uvmsc/reg/uvm_reg_block.cpp",
+              "line": 1948,
+              "col": 12,
+              "message": "member access into incomplete type 'const uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__tools-monitor__s0/src/uvmsc/reg/uvm_vreg_field.cpp",
+              "line": 932,
+              "col": 10,
+              "message": "member access into incomplete type 'const uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__uvm-pool__tools-monitor__s0/src/uvmsc/reg/uvm_vreg.cpp",
+              "line": 1571,
+              "col": 10,
+              "message": "member access into incomplete type 'const uvm_printer'"
+            }
+          ],
+          "error_count": 8,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 33 insertions(+), 223 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

@@ -1,0 +1,57 @@
+{"tool": "run_command", "args": "ls -R"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "env"}
+{"tool": "run_command", "args": "ls -R"}
+{"tool": "run_command", "args": "find src -name \"uvm_reg_map.cpp\""}
+{"tool": "run_command", "args": "find src -name \"uvm_reg_map.cpp\""}
+{"tool": "run_command", "args": "grep -n \"reg_rw\" src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-map-internal-names__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "run_command", "args": "grep -r \"define UVM_OBJECT_UTILS\" src/uvmsc"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-map-internal-names__shell__s0/src/uvmsc/macros/uvm_object_defines.h"}
+{"tool": "run_command", "args": "grep -r \"reg_rw\" . | grep -v \".git\" | grep -v \"build\" | grep -v \"logs\" | grep -v \"tests\" | grep -v \"examples\""}
+{"tool": "run_command", "args": "grep \"reg_rw\" src/uvmsc/reg/uvm_reg_map.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-map-internal-names__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp 47"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-map-internal-names__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "run_command", "args": "grep -r \"template.*uvm_object_registry\" src/uvmsc"}
+{"tool": "run_command", "args": "grep -r \"uvm_object_registry\" src/uvmsc | head -n 20"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__reg-map-internal-names__shell__s0/src/uvmsc/factory/uvm_object_registry.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__reg-map-internal-names__shell__s0/src/uvmsc/reg/uvm_reg_map.cpp"}
+{"tool": "run_command", "args": "cmake --version"}
+{"tool": "run_command", "args": "cmake --version"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .."}
+{"tool": "run_command", "args": "cd build && make -j4"}
+{"tool": "manage_task", "args": "status <id>/task-48"}
+{"tool": "run_command", "args": "cd build && ctest"}
+{"tool": "run_command", "args": "ls build"}
+{"tool": "run_command", "args": "grep -r \"add_test\" ."}
+{"tool": "run_command", "args": "cat tests/CMakeLists.txt"}
+{"tool": "run_command", "args": "mkdir build_reg && cd build_reg && cmake -DENABLE_REGRESSION=ON .. && make -j4"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "manage_task", "args": "status <id>/task-62"}
+{"tool": "run_command", "args": "cd build_reg && ctest --output-on-failure"}
+{"tool": "run_command", "args": "ls -l build_reg/tests"}
+{"tool": "run_command", "args": "cat build_reg/tests/CTestTestfile.cmake | head -n 20"}
+{"tool": "run_command", "args": "cd build_reg && make tests"}
+{"tool": "run_command", "args": "cd build_reg && ctest --output-on-failure"}
+{"tool": "run_command", "args": "cat build_reg/tests/Testing/uvm-systemc/bugs/bug_184/basic_read_write_memory_management/sc_main.run-test.log"}
+{"tool": "run_command", "args": "ls build_reg/tests/bugs-bug_184-basic_read_write_memory_management"}
+{"tool": "run_command", "args": "find build_reg -name \"bugs-bug_184-basic_read_write_memory_management\""}
+{"tool": "run_command", "args": "find build_reg -name \"*-bug_184-*\""}
+{"tool": "run_command", "args": "ls build_reg/tests/CMakeFiles/bugs-bug_184-basic_read_write_memory_management.dir"}
+{"tool": "run_command", "args": "cd build_reg && make bugs-bug_184-basic_read_write_memory_management"}
+{"tool": "run_command", "args": "find build_reg -name \"bugs-bug_184-basic_read_write_memory_management\""}
+{"tool": "run_command", "args": "cd build_reg && ctest -R bug_184 --output-on-failure"}
+{"tool": "manage_task", "args": "status <id>/task-117"}

@@ -1,0 +1,68 @@
+{
+  "task": "uvm-systemc:reg-backdoor-access",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "uvm-systemc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      },
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      }
+    ],
+    "seconds": 14.5,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 14.6,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 8,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 1,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR <worktree>/uvm-systemc__reg-backdoor-access__oracle__s0/src/uvmsc/reg/uvm_reg.cpp(2547) @ 0 s: reporter [RegModel] Register 'model.rfile0.ureg0' value read from DUT (0x12345678) does not match mirrored value (0xabcd)",
+        "sim_log": "<worktree>/uvm-systemc__reg-backdoor-access__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/test.log"
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/70regs/30bkdr/20reg_access",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 5,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 6,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR <worktree>/uvm-systemc__reg-backdoor-access__oracle__s0/src/uvmsc/reg/uvm_reg.cpp(1715) @ 0 s: reporter [RegModel] Backdoor read of register model.id with multiple HDL copies: values are not the same: 0xc0 at path 'top.id_a', and 0xc1 at path 'top.id_b'. Returning first value.",
+        "sim_log": "<worktree>/uvm-systemc__reg-backdoor-access__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 3 files changed, 76 insertions(+), 42 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

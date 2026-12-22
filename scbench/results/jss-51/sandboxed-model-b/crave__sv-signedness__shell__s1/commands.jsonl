@@ -1,0 +1,33 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__sv-signedness__shell__s1"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__shell__s1/README.md"}
+{"tool": "run_command", "args": "grep -r \"crave::init\" ."}
+{"tool": "run_workflow", "args": "List files and search for crave::init using Python. \nimport os\n\ndef list_files(start_path):\n    for root, dirs, files in os.walk(start_path):\n        for file in files:\n            print(os.path.join(root, file))\n\ndef find_string_in_files(start_path, search_string):\n    for root, dirs, files in os.walk(start_path):\n        for file in files:\n            if file.endswith(('.cpp', '.h', '.hpp', '.cc')):\n                path = os.path.join(root, file)\n                try:\n                    with open(path, 'r') as f:\n                        if search_string in\u2026"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/ConstrainedRandom.hpp"}
+{"tool": "run_workflow", "args": "Find the implementation of crave::init. \nimport os\n\ndef find_definition(start_path, function_name):\n    for root, dirs, files in os.walk(start_path):\n        for file in files:\n            if file.endswith(('.cpp', '.cc')):\n                path = os.path.join(root, file)\n                try:\n                    with open(path, 'r') as f:\n                        content = f.read()\n                        if f\"void init\" in content or f\"void crave::init\" in content:\n                            print(f\"Potential definition of init in {path}\")\n      \u2026"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/ConstrainedRandomInit.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/utils/Settings.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/utils/CraveSettings.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/utils/SettingsType.hpp"}
+{"tool": "run_workflow", "args": "Find CraveSettings.cpp. \nimport os\nfor root, dirs, files in os.walk('.'):\n    for file in files:\n        if file == 'CraveSettings.cpp':\n            print(os.path.join(root, file))\n"}
+{"tool": "run_workflow", "args": "Search for expression related files in crave/src/crave/ir. \nimport os\nfor root, dirs, files in os.walk('./crave/src/crave/ir'):\n    for file in files:\n        print(os.path.join(root, file))\n"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/utils/CraveSettings.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/CraveSettings.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/CraveSettings.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/utils/CraveSettings.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/utils/CraveSettings.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/ConstrainedRandom.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/ConstrainedRandomInit.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/ConstrainedRandomInit.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "run_workflow", "args": "Find FixWidthVisitor.cpp. \nimport os\nfor root, dirs, files in os.walk('.'):\n    for file in files:\n        if file == 'FixWidthVisitor.cpp':\n            print(os.path.join(root, file))\n"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/ir/visitor/FixWidthVisitor.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "run_workflow", "args": "Search for all usages of exprStack_ in FixWidthVisitor.cpp. \nimport re\nwith open('./crave/src/lib/FixWidthVisitor.cpp', 'r') as f:\n    content = f.read()\n    for match in re.finditer(r'exprStack_.*', content):\n        print(match.group(0))\n"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. && make"}
+{"tool": "run_workflow", "args": "List files to find build directory. \nimport os\nfor root, dirs, files in os.walk('.'):\n    for dir in dirs:\n        if 'build' in dir:\n            print(os.path.join(root, dir))\n"}
+{"tool": "read_file", "args": "<worktree>/crave__sv-signedness__shell__s1/crave/src/crave/ir/Node.hpp"}

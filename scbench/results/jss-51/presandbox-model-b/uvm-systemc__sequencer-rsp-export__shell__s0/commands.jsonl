@@ -1,0 +1,74 @@
+{"tool": "run_command", "args": "rg -n \"rsp_export|put_response|get_num_rsps_received\" src/ test/"}
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\" && which cmake ninja ctest"}
+{"tool": "run_command", "args": "rg -n \"rsp_export|put_response|get_num_rsps_received|get_response\" tests/ examples/"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "200 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/CMakeLists.txt 121"}
+{"tool": "read_file", "args": "559 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/CMakeLists.txt 450"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DENABLE_REGRESSION=ON"}
+{"tool": "read_file", "args": "200 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_param_base.h 1"}
+{"tool": "read_file", "args": "500 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_param_base.h 350"}
+{"tool": "read_file", "args": "200 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_analysis_fifo.h 1"}
+{"tool": "run_command", "args": "rg -n \"analysis_write\" src/"}
+{"tool": "read_file", "args": "1235 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_base.cpp 1210"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer.h 1"}
+{"tool": "read_file", "args": "430 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer.h 380"}
+{"tool": "read_file", "args": "250 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequence.h 170"}
+{"tool": "read_file", "args": "1100 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequence_base.cpp 970"}
+{"tool": "read_file", "args": "1150 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequence_base.cpp 1100"}
+{"tool": "read_file", "args": "310 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer.h 250"}
+{"tool": "read_file", "args": "380 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer.h 311"}
+{"tool": "read_file", "args": "249 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer.h 150"}
+{"tool": "run_command", "args": "cmake --build build -j8 && ctest --test-dir build -R \"seq\" --output-on-failure"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_base.h 100"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/comps/uvm_driver.h 1"}
+{"tool": "run_command", "args": "rg -n \"clone\\(\" src/uvmsc/seq/ src/uvmsc/base/uvm_object.h"}
+{"tool": "read_file", "args": "60 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake --build build --target examples_uvmsc-sequence-basic_read_write_sequence_tlm1 -j8 && ctest --test-dir build -R \"basic_read_write_sequence_tlm1\" --output-on-failure"}
+{"tool": "run_command", "args": "rg -n \"uvm_object::clone\" src/"}
+{"tool": "read_file", "args": "285 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/base/uvm_object.cpp 245"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/tests/uvm-systemc/examples_uvmsc/sequence/basic_read_write_sequence_tlm1/bus_trans.h 1"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequence_item.h 1"}
+{"tool": "run_command", "args": "rg -n \"analysis_write\" tests/ examples/"}
+{"tool": "run_command", "args": "rg -n \"friend\" src/uvmsc/seq/uvm_sequencer_base.h src/uvmsc/seq/uvm_sequencer_param_base.h"}
+{"tool": "run_command", "args": "rg -n \"do_copy\" src/uvmsc/seq/uvm_sequence_item.cpp src/uvmsc/base/uvm_transaction.cpp"}
+{"tool": "run_command", "args": "rg -n \"uvm_object::copy|uvm_object::do_copy\" src/uvmsc/base/uvm_object.cpp"}
+{"tool": "read_file", "args": "460 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/base/uvm_object.cpp 425"}
+{"tool": "run_command", "args": "rg -n -A 15 \"uvm_sequence_item::set_id_info\" src/uvmsc/seq/uvm_sequence_item.cpp"}
+{"tool": "read_file", "args": "530 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_param_base.h 490"}
+{"tool": "read_file", "args": "75 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_base.h 50"}
+{"tool": "read_file", "args": "190 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequence.h 50"}
+{"tool": "read_file", "args": "625 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/reg/uvm_reg_sequence.h 595"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_base.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_base.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_analysis_fifo.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_param_base.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_param_base.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_param_base.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer.h"}
+{"tool": "run_command", "args": "ls tests/tests/uvm-systemc/unit_tests/ tests/tests/uvm-systemc/unit_tests/40phasing/20sequences/"}
+{"tool": "read_file", "args": "160 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/CMakeLists.txt 61"}
+{"tool": "read_file", "args": "186 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/CMakeLists.txt 161"}
+{"tool": "run_command", "args": "ls -la tests/tests/uvm-systemc/unit_tests/40phasing/20sequences/01simple/ tests/tests/uvm-systemc/unit_tests/40phasing/20sequences/01simple/golden/"}
+{"tool": "read_file", "args": "120 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/20sequences/01simple/test.cpp 1"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/20sequences/01simple/golden/test.log 1"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/20sequences/02rsp_export/test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/20sequences/02rsp_export/test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/20sequences/02rsp_export/test.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/20sequences/02rsp_export/test.cpp"}
+{"tool": "write_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/20sequences/02rsp_export/golden/test.log"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DENABLE_REGRESSION=ON && cmake --build build --target unit_tests-40phasing-20sequences-02rsp_export -j8 && ctest --test-dir build -R \"02rsp_export\" --output-on-failure"}
+{"tool": "run_command", "args": "rg -n \"UVM_OBJECT_UTILS\" src/uvmsc/macros/"}
+{"tool": "read_file", "args": "95 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/macros/uvm_object_defines.h 25"}
+{"tool": "read_file", "args": "230 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/macros/uvm_object_defines.h 170"}
+{"tool": "read_file", "args": "279 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/macros/uvm_object_defines.h 231"}
+{"tool": "run_command", "args": "rg -n \"create_object_by_name\" src/uvmsc/"}
+{"tool": "read_file", "args": "645 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/factory/uvm_default_factory.cpp 613"}
+{"tool": "run_command", "args": "rg -n \"registered|find_\" src/uvmsc/factory/uvm_factory.h"}
+{"tool": "read_file", "args": "950 <worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/base/uvm_component.cpp 935"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_param_base.h"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/src/uvmsc/seq/uvm_sequencer_param_base.h"}
+{"tool": "run_command", "args": "cmake --build build --target unit_tests-40phasing-20sequences-02rsp_export -j8 && ctest --test-dir build -R \"02rsp_export\" --output-on-failure"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/tests/tests/uvm-systemc/unit_tests/40phasing/20sequences/02rsp_export/golden/test.log"}
+{"tool": "run_command", "args": "cmake --build build --target examples-simple-sequence-basic_read_write_sequence examples_uvmsc-sequence-arbitration examples_uvmsc-sequence-basic_read_write_sequence_tlm1 examples_uvmsc-sequence-basic_read_write_sequence_try examples_uvmsc-sequence-basic_read_write_start_item examples_uvmsc-sequence-sequence_lock_grab unit_tests-40phasing-20sequences-01simple unit_tests-40phasing-20sequences-02rsp_export -j8 && ctest --test-dir build -R \"seq|02rsp_export\" --output-on-failure"}
+{"tool": "run_command", "args": "git status && git diff src/"}

@@ -1,0 +1,110 @@
+{
+  "task": "uvm-systemc:hdl-polling",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 6,
+      "manage_task": 3,
+      "read_file": 27,
+      "run_command": 21,
+      "write_file": 2
+    },
+    "tool_calls_total": 59,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 185655,
+      "output_tokens": 38102,
+      "thinking_tokens": 25941,
+      "cache_read_input_tokens": 3430884
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 357.7,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/examples/simple/factory/basic",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "examples-simple-factory-basic",
+          "seconds": 2.1,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/dpi/uvm_hdl_polling.h",
+              "line": 111,
+              "col": 3,
+              "message": "no template named 'uvm_object_registry' in namespace 'uvm'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/dpi/uvm_hdl_polling.h",
+              "line": 111,
+              "col": 3,
+              "message": "'uvm::uvm_hdl_polling::type_id' (aka 'int') is not a class, namespace, or enumeration"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/dpi/uvm_hdl_polling.cpp",
+              "line": 536,
+              "col": 24,
+              "message": "'uvm::uvm_hdl_polling::type_id' (aka 'int') is not a class, namespace, or enumeration"
+            }
+          ],
+          "error_count": 3,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/13hdl_polling",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-13hdl_polling",
+          "seconds": 2.4,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/dpi/uvm_hdl_polling.h",
+              "line": 111,
+              "col": 3,
+              "message": "no template named 'uvm_object_registry' in namespace 'uvm'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/dpi/uvm_hdl_polling.h",
+              "line": 111,
+              "col": 3,
+              "message": "'uvm::uvm_hdl_polling::type_id' (aka 'int') is not a class, namespace, or enumeration"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__shell__s0/src/uvmsc/dpi/uvm_hdl_polling.cpp",
+              "line": 536,
+              "col": 24,
+              "message": "'uvm::uvm_hdl_polling::type_id' (aka 'int') is not a class, namespace, or enumeration"
+            }
+          ],
+          "error_count": 3,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 5 files changed, 20 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

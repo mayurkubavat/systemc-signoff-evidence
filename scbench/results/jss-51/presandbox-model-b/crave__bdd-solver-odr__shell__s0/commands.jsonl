@@ -1,0 +1,79 @@
+{"tool": "run_command", "args": "ls -la && git status -s && env | grep -iE 'systemc|cudd|cmake|boost' || true"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/CMakePresets.json"}
+{"tool": "run_command", "args": "ls -la <worktree>/prefix/ <worktree>/ || true"}
+{"tool": "read_file", "args": "150 <worktree>/crave__bdd-solver-odr__shell__s0/crave/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "ls -la crave/ && ls -la /opt/homebrew/opt/ || true"}
+{"tool": "run_command", "args": "ls -la crave/metaSMT/ && ls -la crave/metaSMT/deps/ || true"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_CXX_STANDARD=17 -DWITH_SYSTEMC=ON -DmetaSMT_USE_CUDD=ON -DmetaSMT_USE_Z3=ON"}
+{"tool": "run_command", "args": "find crave/src crave/tests -maxdepth 3 -type f | sort"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/VariableDefaultSolver.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/CMakeLists.txt"}
+{"tool": "run_command", "args": "rg -n \"FactoryMetaSMT|FactorySolver\" crave/src/"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/ComplexityEstimationVisitor.cpp"}
+{"tool": "manage_task", "args": "status <id>/task-14"}
+{"tool": "read_file", "args": "160 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitor.cpp 1"}
+{"tool": "read_file", "args": "120 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/ConstrainedRandom.hpp 1"}
+{"tool": "read_file", "args": "120 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/ir/ConstraintPartition.hpp 1"}
+{"tool": "manage_task", "args": "status <id>/task-14"}
+{"tool": "read_file", "args": "120 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/cmake/MetaSMT_deps.cmake 1"}
+{"tool": "manage_task", "args": "kill <id>/task-14"}
+{"tool": "run_command", "args": "ls -la ~/.cache/scbench/ <worktree>/ || true"}
+{"tool": "run_command", "args": "rg -n \"option\\(|metaSMT_USE_\" crave/metaSMT/CMakeLists.txt"}
+{"tool": "run_command", "args": "rm -rf build && cmake --preset Default"}
+{"tool": "run_command", "args": "cmake --build --preset Default"}
+{"tool": "run_command", "args": "ls -la <worktree>/prefix/crave/lib/ <worktree>/prefix/crave/include/ || true"}
+{"tool": "run_command", "args": "ls -la crave/metaSMT/cmake/"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/cmake/buildCUDD.cmake"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/cmake/buildZ3.cmake"}
+{"tool": "read_file", "args": "160 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/CMakeLists.txt 90"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave/ && head -n 30 <worktree>/commands.txt || true"}
+{"tool": "run_command", "args": "ls -d <worktree>/crave/build/crave/metaSMT/*-prefix/src/* 2>/dev/null || true"}
+{"tool": "run_command", "args": "mkdir -p build/deps && cp -R <worktree>/crave/build/crave/metaSMT/cudd_ext-prefix/src/cudd_ext build/deps/cudd && cp -R <worktree>/crave/build/crave/metaSMT/z3_ext-prefix/src/z3_ext build/deps/z3"}
+{"tool": "run_command", "args": "git -C build/deps/z3 status -s && git -C build/deps/cudd status -s"}
+{"tool": "run_command", "args": "git -C build/deps/z3 checkout -- . && cmake --preset Default -DMETASMT_DEPS_DIR=$PWD/build/deps"}
+{"tool": "run_command", "args": "cmake --build --preset Default"}
+{"tool": "read_file", "args": "120 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/Generator.hpp 1"}
+{"tool": "read_file", "args": "120 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/RandomSeedManager.hpp 1"}
+{"tool": "read_file", "args": "120 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/ir/UserConstraintType.hpp 1"}
+{"tool": "read_file", "args": "250 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/src/metaSMT/backend/CUDD_Distributed.hpp 1"}
+{"tool": "read_file", "args": "120 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/src/metaSMT/backend/CUDD_Context.hpp 1"}
+{"tool": "read_file", "args": "120 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp 1"}
+{"tool": "manage_task", "args": "status <id>/task-65"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/tests/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/tests/core/use_Cudd.cpp 1"}
+{"tool": "run_command", "args": "ctest --test-dir build/Default/crave/tests -j 18 --output-on-failure"}
+{"tool": "read_file", "args": "60 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitorYices2.cpp 1"}
+{"tool": "run_command", "args": "rg -n \"FactorySolver|FactoryMetaSMT\" crave/ src/ examples/"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/ir/visitor/ComplexityEstimationVisitor.hpp"}
+{"tool": "run_command", "args": "rg -n \"ComplexityEstimationVisitor|complexity\\(\\)\" crave/src/"}
+{"tool": "run_command", "args": "rg -n \"MaxLive|ReadNodeCount|Hook|maxLive|OutOfMemory\" build/Default/install/include/cudd.h build/Default/install/include/cuddObj.hh"}
+{"tool": "run_command", "args": "rg -n \"maxLive\" build/deps/cudd/cudd/"}
+{"tool": "read_file", "args": "270 <worktree>/crave__bdd-solver-odr__shell__s0/build/deps/cudd/cudd/cuddTable.c 235"}
+{"tool": "run_command", "args": "rg -n \"Cudd_ReadNodeCount|Cudd_ClearErrorCode\" build/Default/install/include/cudd.h build/deps/cudd/cudd/cuddAPI.c"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/src/metaSMT/BitBlast.hpp 1"}
+{"tool": "run_command", "args": "rg -n -A 25 \"bool metaSMTVisitorImpl.*::read\\(\" crave/src/lib/metaSMTNodeVisitorImpl.hpp"}
+{"tool": "run_command", "args": "rg -n -A 20 \"read_value\" crave/metaSMT/src/metaSMT/BitBlast.hpp crave/metaSMT/src/metaSMT/result_wrapper.hpp"}
+{"tool": "run_command", "args": "rg -n -A 20 \"operator std::string\" crave/metaSMT/src/metaSMT/result_wrapper.hpp"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/src/metaSMT/result_wrapper.hpp 40"}
+{"tool": "run_command", "args": "rg -n -A 15 \"to_constant\" crave/src/crave/frontend/"}
+{"tool": "read_file", "args": "105 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/frontend/AssignResultToRef.hpp 70"}
+{"tool": "run_command", "args": "rg -n \"class VariableExpr|struct VariableExpr\" crave/src/crave/ir/"}
+{"tool": "read_file", "args": "100 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/GetSupportSetVisitor.cpp 1"}
+{"tool": "read_file", "args": "170 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/ir/Node.hpp 80"}
+{"tool": "run_command", "args": "rg -n \"class .* : public\" crave/src/crave/ir/Node.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/ConstraintPartition.cpp"}
+{"tool": "read_file", "args": "227 <worktree>/crave__bdd-solver-odr__shell__s0/crave/metaSMT/src/metaSMT/backend/CUDD_Context.hpp 118"}
+{"tool": "run_command", "args": "rg -n -A 15 \"makeAssertion\" crave/src/lib/metaSMTNodeVisitorImpl.hpp"}
+{"tool": "read_file", "args": "210 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/ir/Node.hpp 180"}
+{"tool": "run_command", "args": "rg -n \"RandomSeedManager rng\" crave/src/"}
+{"tool": "read_file", "args": "120 <worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/ir/visitor/NodeVisitor.hpp 1"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/crave/backend/FactoryMetaSMT.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/metaSMTNodeVisitorYices2.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/ComplexityEstimationVisitor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/ComplexityEstimationVisitor.cpp"}
+{"tool": "write_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/BddSampler.hpp"}
+{"tool": "write_file", "args": "<worktree>/crave__bdd-solver-odr__shell__s0/crave/src/lib/BddSampler.cpp"}

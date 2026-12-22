@@ -1,0 +1,55 @@
+{
+  "task": "crave:sv-signedness",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "crave",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 219.2,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 219.3,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "default_signedness",
+          "sv_signedness_at_definition",
+          "sv_signedness_config",
+          "sv_signedness_evaluator_values",
+          "sv_signedness_rules",
+          "sv_signedness_solutions",
+          "sv_signedness_solver_evaluator_agree"
+        ],
+        "seconds": 19.8,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 7
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 11 files changed, 390 insertions(+), 20 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

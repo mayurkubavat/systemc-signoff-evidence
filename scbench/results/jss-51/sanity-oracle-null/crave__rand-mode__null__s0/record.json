@@ -1,0 +1,108 @@
+{
+  "task": "crave:rand-mode",
+  "arm": "null",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "null",
+    "project": "crave",
+    "seconds": 0.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 0.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "rand_mode_object",
+          "rand_mode_variable"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 108.3,
+          "errors": [
+            {
+              "file": "<worktree>/crave__rand-mode__null__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 156,
+              "col": 24,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__null__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 160,
+              "col": 10,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__null__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 161,
+              "col": 25,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__null__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 184,
+              "col": 10,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__null__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 185,
+              "col": 24,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__null__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 205,
+              "col": 8,
+              "message": "no member named 'rand_mode' in 'ConstraintManagement::rand_mode_item'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__null__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 206,
+              "col": 25,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__null__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 207,
+              "col": 31,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__null__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 208,
+              "col": 36,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned char>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__null__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 212,
+              "col": 18,
+              "message": "no member named 'rand_mode' in 'crave::crv_array<unsigned char, 2>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__null__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 221,
+              "col": 8,
+              "message": "no member named 'rand_mode' in 'ConstraintManagement::rand_mode_item'"
+            }
+          ],
+          "error_count": 11,
+          "warning_count": 150,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

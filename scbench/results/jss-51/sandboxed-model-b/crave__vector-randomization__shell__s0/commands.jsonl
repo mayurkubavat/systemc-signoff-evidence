@@ -1,0 +1,55 @@
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "python3 -c \"import os; print(os.listdir('.'))\""}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__vector-randomization__shell__s0"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__shell__s0/CMakeLists.txt"}
+{"tool": "run_command", "args": "find <worktree>/crave__vector-randomization__shell__s0/crave -maxdepth 2"}
+{"tool": "run_command", "args": "echo *"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__shell__s0/crave/CMakeLists.txt"}
+{"tool": "run_command", "args": "bash -c \"ls -F <worktree>/crave__vector-randomization__shell__s0/crave/src\""}
+{"tool": "run_command", "args": "date"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__shell__s0/crave/src/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__shell__s0/crave/src/lib/VectorGenerator.cpp"}
+{"tool": "run_command", "args": "grep -r \"BddSampler\" <worktree>/crave__vector-randomization__shell__s0/crave/src"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__shell__s0/crave/src/lib/BddSampler.cpp"}
+{"tool": "run_command", "args": "ninja --version"}
+{"tool": "run_command", "args": "ninja --version"}
+{"tool": "run_command", "args": "ls -F ."}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake .. && ninja"}
+{"tool": "run_command", "args": "ls -F crave/tests"}
+{"tool": "run_command", "args": "cd build && cmake .. && ninja"}
+{"tool": "run_command", "args": "ls -F build/"}
+{"tool": "run_command", "args": "cd build && make"}
+{"tool": "run_command", "args": "cat build/CMakeCache.txt | grep CMAKE_INSTALL_PREFIX"}
+{"tool": "run_command", "args": "cd build && cmake -DCMAKE_INSTALL_PREFIX=./install .. && make -j4 && make install"}
+{"tool": "run_command", "args": "grep -r \"VectorSolver\" crave/src"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__shell__s0/crave/src/crave/backend/VectorGenerator.hpp"}
+{"tool": "run_command", "args": "find . -name \"*.hpp\" | xargs grep \"class BddSampler\""}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__shell__s0/crave/src/lib/BddSampler.hpp"}
+{"tool": "run_command", "args": "find crave/tests -name \"*.cpp\" | xargs grep \"crv_vector\""}
+{"tool": "read_file", "args": "100 <worktree>/crave__vector-randomization__shell__s0/crave/tests/experimental/test_ExperimentalVector_Constraint.cpp 1"}
+{"tool": "run_command", "args": "grep -r \"rand_vec\" crave/src"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__shell__s0/crave/src/crave/frontend/RandomBase.hpp"}
+{"tool": "run_command", "args": "cd build && ctest -R \"Vector\""}
+{"tool": "run_command", "args": "cd build && ctest -N"}
+{"tool": "run_command", "args": "find . -name \"test_*\" | grep \"Vector\""}
+{"tool": "run_command", "args": "cd build && find . -name \"test_*Vector*\""}
+{"tool": "run_command", "args": "cd build && ls -R | grep test_"}
+{"tool": "run_command", "args": "grep -r \"TEST_CASE\" crave/tests"}
+{"tool": "run_command", "args": "cd build && ninja crave-tests && ctest -R \"Vector_Constraint\""}
+{"tool": "run_command", "args": "cd build && make crave-tests && ./crave/tests/experimental/test_ExperimentalVector_Constraint"}
+{"tool": "run_command", "args": "cd build && make help | grep test"}
+{"tool": "run_command", "args": "cd build && make | grep \"Building CXX object crave/tests\""}
+{"tool": "run_command", "args": "cd build && make experimental_tests && ./crave/tests/experimental/test_ExperimentalVector_Constraint"}
+{"tool": "run_command", "args": "ls -R build/crave/tests"}
+{"tool": "run_command", "args": "find . -name \"test_*\" | grep \"Vector\""}
+{"tool": "run_command", "args": "cd build && find . -name \"libcrave*\""}
+{"tool": "run_command", "args": "find build -name \"*.a\" -o -name \"*.so\" -o -name \"*.dylib\""}
+{"tool": "run_command", "args": "grep -r \"foreach\" crave/src"}
+{"tool": "run_command", "args": "grep -r \"ReplaceVisitor\" crave/src"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__shell__s0/crave/src/crave/ir/visitor/ReplaceVisitor.hpp"}
+{"tool": "run_command", "args": "grep -r \"BddSampler::get\" crave/src"}
+{"tool": "read_file", "args": "<worktree>/crave__vector-randomization__shell__s0/crave/src/lib/VariableDefaultSolver.cpp"}
+{"tool": "run_command", "args": "ls -F crave/tests/experimental/test_ExperimentalVector_Constraint.cpp"}
+{"tool": "run_command", "args": "cd build && make experimental_tests && ./crave/tests/experimental/test_ExperimentalVector_Constraint"}
+{"tool": "run_command", "args": "ls -F crave/tests/sc_main_stub.cpp"}

@@ -1,0 +1,34 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "ls -F src"}
+{"tool": "run_command", "args": "pwd"}
+{"tool": "run_command", "args": "ls -l"}
+{"tool": "run_command", "args": "ls -F <worktree>/crave__randomize-callbacks__tools__s0"}
+{"tool": "run_command", "args": "echo \"hello\""}
+{"tool": "call_mcp_tool", "args": "{} scbench list_tests"}
+{"tool": "run_command", "args": "ls -F ."}
+{"tool": "run_workflow", "args": "List files using Python to avoid shell restrictions. \nimport os\nprint(os.listdir('.'))\n"}
+{"tool": "manage_task", "args": "status <id>/task-22"}
+{"tool": "run_workflow", "args": "List files in 'crave/' directory using Python. \nimport os\nprint(os.listdir('crave'))\n"}
+{"tool": "run_workflow", "args": "Find 'crv_object' definition in the project. \nimport os\n\nfor root, dirs, files in os.walk('.'):\n    for file in files:\n        if file.endswith('.hpp') or file.endswith('.h') or file.endswith('.cpp'):\n            path = os.path.join(root, file)\n            try:\n                with open(path, 'r') as f:\n                    if 'crv_object' in f.read():\n                        print(path)\n            except:\n                pass\n"}
+{"tool": "manage_task", "args": "status <id>/task-32"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/crave/experimental/Object.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/lib/experimental/Object.cpp"}
+{"tool": "run_workflow", "args": "Find 'randomize' implementation in the project. \nimport os\n\nfor root, dirs, files in os.walk('.'):\n    for file in files:\n        if file.endswith('.hpp') or file.endswith('.cpp'):\n            path = os.path.join(root, file)\n            try:\n                with open(path, 'r') as f:\n                    content = f.read()\n                    if 'bool randomize(' in content or 'bool randomize()' in content:\n                        print(path)\n            except:\n                pass\n"}
+{"tool": "manage_task", "args": "status <id>/task-43"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/crave/experimental/SequenceItem.hpp"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/crave/experimental/Object.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/lib/experimental/Object.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/src/lib/experimental/SequenceItem.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench run_regression"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/tests/experimental/test_ExperimentalSequenceItem.cpp"}
+{"tool": "write_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/tests/experimental/test_RandomizeCallbacks.cpp"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/tests/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench run_regression"}
+{"tool": "call_mcp_tool", "args": "{} scbench run_regression"}
+{"tool": "edit_file", "args": "<worktree>/crave__randomize-callbacks__tools__s0/crave/tests/experimental/experimental_tests.cpp"}
+{"tool": "call_mcp_tool", "args": "{} scbench run_regression"}

@@ -1,0 +1,71 @@
+{
+  "task": "uvm-systemc:reg-map-clone",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 167,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 2,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 8,
+      "run_command": 22,
+      "write_file": 1
+    },
+    "tool_calls_total": 37,
+    "num_turns": 53,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 178732,
+      "output_tokens": 8104,
+      "thinking_tokens": 3816,
+      "cache_read_input_tokens": 1436935
+    },
+    "duration_ms": 110224,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 113.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/03maps/10clone",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 1,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__reg-map-clone__tools__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/03maps/10clone/test.log",
+        "golden_diff": [
+          "--- 10clone/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,6 +1,6 @@",
+          " SystemC Simulation",
+          " Fatal message caught: uvm_reg_map does not support clone()",
+          "-UVM_WARNING <removed by verify-uvm.pl> @ 0 s: reporter [UVM/REGMAP/NOCLONE] uvm_reg_map does not support clone()",
+          "+UVM_WARNING @ 0 s: reporter [UVM/REGMAP/NOCLONE] uvm_reg_map does not support clone()",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [UVM/REPORT/CATCHER]",
+          " --- UVM Report catcher Summary ---",
+          " Number of demoted UVM_FATAL reports  :    1"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 2 insertions(+), 4 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

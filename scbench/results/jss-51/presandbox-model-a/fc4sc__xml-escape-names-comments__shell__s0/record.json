@@ -1,0 +1,59 @@
+{
+  "task": "fc4sc:xml-escape-names-comments",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 4,
+      "read_file": 8,
+      "run_command": 39,
+      "search_web": 8
+    },
+    "tool_calls_total": 59,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 388777,
+      "output_tokens": 62408,
+      "thinking_tokens": 58275,
+      "cache_read_input_tokens": 3395301
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 393.1,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "xml_escape.file_names_and_control_characters",
+          "xml_escape.names_and_comments"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 0,
+          "failed": 2,
+          "total": 2
+        },
+        "failed": [
+          "xml_escape.names_and_comments",
+          "xml_escape.file_names_and_control_characters"
+        ],
+        "log_tail": "<worktree>/fc4sc__xml-escape-names-comments__shell__s0/test/fc4sc/xml_escape_test.cpp:102: Failure\nExpected equality of these values:\n  xml.find('\\x01')\n    Which is: 1110\n  std::string::npos\n    Which is: 18446744073709551615\n\n<worktree>/fc4sc__xml-escape-names-comments__shell__s0/test/fc4sc/xml_escape_test.cpp:103: Failure\nExpected: (xml.find(\"comment=\\\"ctl?char&#9;and&#10;lines\\\"\")) != (std::string::npos), actual: 18446744073709551615 vs 18446744073709551615\n\n[  FAILED  ] xml_escape.file_names_and_control_characters (0 ms)\n[----------] 1 test from xml_escape (0 ms total)\n\n[----------] Global test environment tear-down\n[==========] 1 test from 1 test suite ran. (0 ms total)\n[  PASSED  ] 0 tests.\n[  FAILED  ] 1 test, listed below:\n[  FAILED  ] xml_escape.file_names_and_control_characters\n\n 1 FAILED TEST\n\n\n0% tests passed, 2 tests failed out of 2\n\nTotal Test time (real) =   0.02 sec\n\nThe following tests FAILED:\n\t 55 - xml_escape.names_and_comments (Failed)\n\t 56 - xml_escape.file_names_and_control_characters (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 11 insertions(+), 5 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

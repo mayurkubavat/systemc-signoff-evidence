@@ -1,0 +1,55 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F src/"}
+{"tool": "run_command", "args": "ls -F crave/src/"}
+{"tool": "run_command", "args": "grep -rn \"if_then_else\" crave/src/crave/ | head -n 20"}
+{"tool": "run_command", "args": "ls crave/tests/"}
+{"tool": "run_command", "args": "ls crave/tests/core/"}
+{"tool": "read_file", "args": "<worktree>/crave__bool-integer-promotion__shell__s0/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/CMakeLists.txt"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. -DSYSTEMC_HOME=$SYSTEMC_HOME -GNinja"}
+{"tool": "manage_task", "args": "status <id>/task-20"}
+{"tool": "schedule", "args": "10 CMake configuration should be complete now. Checking status."}
+{"tool": "manage_task", "args": "status <id>/task-20"}
+{"tool": "read_file", "args": "<cli-home>/..."}
+{"tool": "run_command", "args": "cd build && ls -F"}
+{"tool": "run_command", "args": "echo $SYSTEMC_HOME"}
+{"tool": "run_command", "args": "ls -F <worktree>/prefix/systemc/"}
+{"tool": "schedule", "args": "30 Waiting for build configuration to complete. Checking again soon."}
+{"tool": "read_file", "args": "150 <worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/frontend/Operators.hpp 1"}
+{"tool": "run_command", "args": "grep -r \"operator+\" crave/src/crave/ | grep \"proto\" | head -n 20"}
+{"tool": "run_command", "args": "ls crave/src/crave/frontend/"}
+{"tool": "run_command", "args": "grep -r \"boost::proto\" crave/src/crave/ | grep \"operator\" | head -n 20"}
+{"tool": "read_file", "args": "250 <worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/ir/Context.hpp 150"}
+{"tool": "run_command", "args": "grep -rn \"class Expr\" crave/src/crave/ir/ | head -n 5"}
+{"tool": "run_command", "args": "ls -F crave/src/crave/ir/"}
+{"tool": "read_file", "args": "50 <worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/ir/Node.hpp 1"}
+{"tool": "run_command", "args": "grep -rn \"class Expr\" crave/src/crave/ir/ | grep \": public Node\""}
+{"tool": "manage_task", "args": "status <id>/task-55"}
+{"tool": "read_file", "args": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/ir/UserExpression.hpp"}
+{"tool": "run_command", "args": "grep -rn \"class Constant\" crave/src/crave/ir/ | head -n 5"}
+{"tool": "read_file", "args": "110 <worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/ir/Node.hpp 90"}
+{"tool": "read_file", "args": "115 <worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/ir/Node.hpp 107"}
+{"tool": "read_file", "args": "50 <worktree>/crave__bool-integer-promotion__shell__s0/crave/tests/core/test_Operators.cpp 1"}
+{"tool": "run_command", "args": "ls crave/tests/core/"}
+{"tool": "run_command", "args": "ls crave/tests/"}
+{"tool": "read_file", "args": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/tests/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/tests/core/solver_independent_tests.cpp"}
+{"tool": "read_file", "args": "50 <worktree>/crave__bool-integer-promotion__shell__s0/crave/tests/core/test_Syntax.cpp 1"}
+{"tool": "read_file", "args": "50 <worktree>/crave__bool-integer-promotion__shell__s0/crave/tests/core/test_Operators.cpp 30"}
+{"tool": "run_command", "args": "cd build && ls -F"}
+{"tool": "run_command", "args": "cd build && cmake .. -DSYSTEMC_HOME=$SYSTEMC_HOME -GNinja"}
+{"tool": "run_command", "args": "cd build && ninja"}
+{"tool": "read_file", "args": "<cli-home>/..."}
+{"tool": "run_command", "args": "cd build && cmake .. -DSYSTEMC_HOME=$SYSTEMC_HOME -GNinja --debug-output"}
+{"tool": "read_file", "args": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/frontend/bitsize_traits.hpp"}
+{"tool": "read_file", "args": "75 <worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/ir/Node.hpp 60"}
+{"tool": "read_file", "args": "90 <worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/ir/Node.hpp 76"}
+{"tool": "run_command", "args": "grep -n \"class IfThenElse\" crave/src/crave/ir/Node.hpp"}
+{"tool": "run_command", "args": "rm -rf build && mkdir build && cd build && cmake .. -DSYSTEMC_HOME=$SYSTEMC_HOME"}
+{"tool": "run_command", "args": "cmake --version"}
+{"tool": "run_command", "args": "cd build && cmake .. -DSYSTEMC_HOME=$SYSTEMC_HOME --trace-expand | head -n 100"}
+{"tool": "run_command", "args": "env | grep SYSTEMC"}
+{"tool": "edit_file", "args": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/ir/Context.hpp"}
+{"tool": "read_file", "args": "250 <worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/ir/Context.hpp 150"}
+{"tool": "edit_file", "args": "<worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/ir/Context.hpp"}
+{"tool": "read_file", "args": "195 <worktree>/crave__bool-integer-promotion__shell__s0/crave/src/crave/ir/Context.hpp 150"}

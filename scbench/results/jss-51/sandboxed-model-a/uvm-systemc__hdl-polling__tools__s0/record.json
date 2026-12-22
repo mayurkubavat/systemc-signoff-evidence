@@ -1,0 +1,87 @@
+{
+  "task": "uvm-systemc:hdl-polling",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 6,
+      "mcp__scbench__build": 2,
+      "read_file": 12,
+      "run_command": 13,
+      "write_file": 2
+    },
+    "tool_calls_total": 35,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 223123,
+      "output_tokens": 11187,
+      "thinking_tokens": 4573,
+      "cache_read_input_tokens": 2603591
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 105.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/examples/simple/factory/basic",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "examples-simple-factory-basic",
+          "seconds": 1.6,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__tools__s0/src/uvmsc/base/uvm_hdl_polling.h",
+              "line": 28,
+              "col": 10,
+              "message": "'uvmsc/base/uvm_callback.h' file not found"
+            }
+          ],
+          "error_count": 1,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/13hdl_polling",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-13hdl_polling",
+          "seconds": 1.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__hdl-polling__tools__s0/src/uvmsc/base/uvm_hdl_polling.h",
+              "line": 28,
+              "col": 10,
+              "message": "'uvmsc/base/uvm_callback.h' file not found"
+            }
+          ],
+          "error_count": 1,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 5 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

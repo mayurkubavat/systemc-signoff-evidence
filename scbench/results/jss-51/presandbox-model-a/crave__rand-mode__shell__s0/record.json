@@ -1,0 +1,123 @@
+{
+  "task": "crave:rand-mode",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 6,
+      "read_file": 7,
+      "run_command": 46
+    },
+    "tool_calls_total": 59,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 306906,
+      "output_tokens": 10307,
+      "thinking_tokens": 6051,
+      "cache_read_input_tokens": 2273248
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 271.2,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "rand_mode_object",
+          "rand_mode_variable"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 60.8,
+          "errors": [
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 156,
+              "col": 24,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 160,
+              "col": 10,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 161,
+              "col": 25,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 184,
+              "col": 10,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 185,
+              "col": 24,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 205,
+              "col": 8,
+              "message": "no member named 'rand_mode' in 'ConstraintManagement::rand_mode_item'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 206,
+              "col": 25,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 207,
+              "col": 31,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned int>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 208,
+              "col": 36,
+              "message": "no member named 'rand_mode' in 'crave::crv_variable<unsigned char>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 212,
+              "col": 18,
+              "message": "no member named 'rand_mode' in 'crave::crv_array<unsigned char, 2>'"
+            },
+            {
+              "file": "<worktree>/crave__rand-mode__shell__s0/crave/tests/experimental/test_ExperimentalConstraintManagement.cpp",
+              "line": 221,
+              "col": 8,
+              "message": "no member named 'rand_mode' in 'ConstraintManagement::rand_mode_item'"
+            }
+          ],
+          "error_count": 11,
+          "warning_count": 148,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

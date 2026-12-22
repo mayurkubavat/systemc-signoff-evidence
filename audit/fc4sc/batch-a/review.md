@@ -1,0 +1,2 @@
+# Review: batch A FC4SC (2026-11-16)
+Reviewer: independent reviewer; second independent review pending. MEDIUM cvp/cross get_coverage ignored merge_instances -> fix/merged-cvp-coverage b2d2dca (stacked on merge-instances + options branch). LOW escaping incomplete -> 78b5dc5; LOW detect_overlap only at first sample -> 78dc01e (checked at next sample; no hook at option set); throw type -> f480efb. Round-2 fixes not re-reviewed. development + all 111/111, XML valid.

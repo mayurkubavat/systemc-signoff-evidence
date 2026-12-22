@@ -1,0 +1,58 @@
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME: $SYSTEMC_HOME\"\ngit status\n"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DCMAKE_PREFIX_PATH=$SYSTEMC_HOME\ncmake --build build\nctest --test-dir build --output-on-failure\n"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__sequence-randomization__shell__s0/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "250 <worktree>/uvm-systemc__sequence-randomization__shell__s0/CMakeLists.txt 101"}
+{"tool": "read_file", "args": "400 <worktree>/uvm-systemc__sequence-randomization__shell__s0/CMakeLists.txt 251"}
+{"tool": "read_file", "args": "559 <worktree>/uvm-systemc__sequence-randomization__shell__s0/CMakeLists.txt 401"}
+{"tool": "run_command", "args": "cmake -B build -DENABLE_REGRESSION=ON\ncmake --build build\nctest --test-dir build --output-on-failure\n"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__sequence-randomization__shell__s0/tests/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "186 <worktree>/uvm-systemc__sequence-randomization__shell__s0/tests/CMakeLists.txt 101"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__sequence-randomization__shell__s0/cmake/UVMSystemCTesting.cmake 1"}
+{"tool": "run_command", "args": "cmake --build build --target all-tests\n"}
+{"tool": "manage_task", "args": "status <id>/task-22"}
+{"tool": "manage_task", "args": "status <id>/task-22"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure\n"}
+{"tool": "manage_task", "args": "status <id>/task-29"}
+{"tool": "manage_task", "args": "status <id>/task-29"}
+{"tool": "manage_task", "args": "status <id>/task-29"}
+{"tool": "manage_task", "args": "status <id>/task-29"}
+{"tool": "run_command", "args": "ps aux | grep test\n"}
+{"tool": "run_command", "args": "cat build/tests/Testing/uvm-systemc/bugs/bug_184/basic_read_write_memory_management/sc_main.run-test.log\n"}
+{"tool": "run_command", "args": "./build/tests/bugs-bug_184-basic_read_write_memory_management\n"}
+{"tool": "manage_task", "args": "kill <id>/task-43"}
+{"tool": "manage_task", "args": "status <id>/task-29"}
+{"tool": "manage_task", "args": "status <id>/task-29"}
+{"tool": "manage_task", "args": "status <id>/task-29"}
+{"tool": "run_command", "args": "ls -la src/uvmsc/seq src/uvmsc/macros\n"}
+{"tool": "manage_task", "args": "status <id>/task-29"}
+{"tool": "manage_task", "args": "status <id>/task-29"}
+{"tool": "manage_task", "args": "status <id>/task-29"}
+{"tool": "manage_task", "args": "status <id>/task-29"}
+{"tool": "run_command", "args": "grep -rn \"default_sequence\" src/\n"}
+{"tool": "read_file", "args": "260 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/seq/uvm_sequencer_base.cpp 190"}
+{"tool": "run_command", "args": "grep -rn \"SEQR-RND\" src/\n"}
+{"tool": "read_file", "args": "240 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/seq/uvm_sequencer_param_base.h 205"}
+{"tool": "read_file", "args": "150 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/macros/uvm_sequence_defines.h 1"}
+{"tool": "read_file", "args": "173 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/macros/uvm_sequence_defines.h 151"}
+{"tool": "run_command", "args": "git log -S \"RNDFLD\" -p\n"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/macros/uvm_message_defines.h 1"}
+{"tool": "run_command", "args": "grep -rn \"warn\" src/ | grep -i \"once\"\n"}
+{"tool": "read_file", "args": "235 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/seq/uvm_sequence_base.h 215"}
+{"tool": "run_command", "args": "grep -rn \"m_warn_deprecated_set\" src/\n"}
+{"tool": "run_command", "args": "grep -rn \"void uvm_report_warning\" src/\n"}
+{"tool": "read_file", "args": "135 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/seq/uvm_sequence_item.h 110"}
+{"tool": "run_command", "args": "grep -rn \"uvm_report_enabled\" src/uvmsc/seq/\n"}
+{"tool": "read_file", "args": "100 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/macros/uvm_object_defines.h 1"}
+{"tool": "read_file", "args": "200 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/macros/uvm_object_defines.h 101"}
+{"tool": "read_file", "args": "279 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/macros/uvm_object_defines.h 201"}
+{"tool": "read_file", "args": "180 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_globals.h 155"}
+{"tool": "read_file", "args": "185 <worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_globals.cpp 165"}
+{"tool": "run_command", "args": "grep -rn \"reporter\" src/uvmsc/report/\n"}
+{"tool": "run_command", "args": "grep -rn \"uvm_root\" src/uvmsc/base/uvm_root.cpp\n"}
+{"tool": "run_command", "args": "grep -rn \"uvm_report_warning\" src/uvmsc/report/\n"}
+{"tool": "run_command", "args": "grep -rn \"reporter\" src/uvmsc/\n"}
+{"tool": "run_command", "args": "grep -rn \"UVM_OBJECT_UTILS\" src/uvmsc/seq/uvm_sequence_item.h src/uvmsc/seq/uvm_sequence_base.h\n"}
+{"tool": "run_command", "args": "ninja -C build -t commands | grep uvm_sequence_base.cpp.o\n"}
+{"tool": "write_file", "args": "<cli-home>/..."}
+{"tool": "run_command", "args": "/Applications/Xcode.app/Contents/Developer/Toolchains/XcodeDefault.xctoolchain/usr/bin/c++ -std=c++17 <cli-home>/... -o /tmp/test_sfinae && /tmp/test_sfinae\n"}
+{"tool": "run_command", "args": "c++ -isysroot $(xcrun --show-sdk-path) -std=c++17 <cli-home>/... -o build/test_sfinae && ./build/test_sfinae\n"}

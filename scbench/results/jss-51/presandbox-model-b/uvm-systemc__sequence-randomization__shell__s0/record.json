@@ -1,0 +1,178 @@
+{
+  "task": "uvm-systemc:sequence-randomization",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 17,
+      "manage_task": 2,
+      "read_file": 21,
+      "run_command": 11,
+      "write_file": 1
+    },
+    "tool_calls_total": 52,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 323207,
+      "output_tokens": 20396,
+      "thinking_tokens": 4214,
+      "cache_read_input_tokens": 3932160
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 133.9,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/30seq/05randomize",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-30seq-05randomize",
+          "seconds": 2.7,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 70,
+              "col": 22,
+              "message": "no member named 'uvm_report_warning' in namespace 'uvm'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 86,
+              "col": 8,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 101,
+              "col": 27,
+              "message": "unknown class name 'uvm_void'; did you mean 'uvm::uvm_void'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 113,
+              "col": 24,
+              "message": "unknown type name 'uvm_object_name'; did you mean 'uvm::uvm_object_name'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 197,
+              "col": 43,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 199,
+              "col": 59,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 201,
+              "col": 56,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 203,
+              "col": 25,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 209,
+              "col": 51,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 211,
+              "col": 67,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 213,
+              "col": 64,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 215,
+              "col": 27,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 249,
+              "col": 10,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 252,
+              "col": 16,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 253,
+              "col": 22,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 254,
+              "col": 23,
+              "message": "unknown type name 'uvm_packer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 273,
+              "col": 1,
+              "message": "extraneous closing brace ('}')"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_event.cpp",
+              "line": 228,
+              "col": 24,
+              "message": "return type of out-of-line definition of 'uvm::uvm_event::get_trigger_data' differs from that in the declaration"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_event.cpp",
+              "line": 230,
+              "col": 10,
+              "message": "cannot initialize return object of type 'uvm_object *' (aka 'uvm::uvm_object *') with an lvalue of type 'uvm_object *'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__sequence-randomization__shell__s0/src/uvmsc/base/uvm_object.h",
+              "line": 86,
+              "col": 8,
+              "message": "unknown type name 'uvm_packer'"
+            }
+          ],
+          "error_count": 296,
+          "warning_count": 11,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 9 files changed, 72 insertions(+), 20 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

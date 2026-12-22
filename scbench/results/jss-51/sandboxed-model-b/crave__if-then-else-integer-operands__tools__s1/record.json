@@ -1,0 +1,66 @@
+{
+  "task": "crave:if-then-else-integer-operands",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 3,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 2,
+      "mcp__scbench__run_test": 1,
+      "read_file": 15,
+      "run_command": 24,
+      "write_file": 2
+    },
+    "tool_calls_total": 49,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 206276,
+      "output_tokens": 11677,
+      "thinking_tokens": 4945,
+      "cache_read_input_tokens": 2021376
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 296.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "if_then_else_int_t1",
+          "if_then_else_mixed_branches",
+          "if_then_int_t1"
+        ],
+        "seconds": 0.5,
+        "summary": {
+          "passed_pct": 0,
+          "failed": 4,
+          "total": 4
+        },
+        "failed": [
+          "experimental_tests/Ex_Operators_t/if_then_int_t1",
+          "experimental_tests/Ex_Operators_t/if_then_else_int_t1",
+          "use_Z3/Operators_t/if_then_else_int_t1",
+          "use_Z3/Operators_t/if_then_else_mixed_branches"
+        ],
+        "log_tail": "3/4 Test #210: use_Z3/Operators_t/if_then_else_int_t1 ..................***Failed    0.22 sec\nRunning 1 test case...\n\nNew constraint constraint_1 in set 1\nNew constraint constraint_2 in set 1unknown location:0: \u001b[4;31;49mfatal error: in \"Operators_t/if_then_else_int_t1\": memory access violation at address: 0xc: invalid permissions\u001b[0;39;49m\n<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/tests/core/test_Operators.cpp:634: \u001b[1;36;49mlast checkpoint: \"if_then_else_int_t1\" test entry\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"Z3\"\n\u001b[0;39;49m\n\n    Start 211: use_Z3/Operators_t/if_then_else_mixed_branches\n4/4 Test #211: use_Z3/Operators_t/if_then_else_mixed_branches ..........***Failed    0.00 sec\nRunning 1 test case...\nunknown location:0: \u001b[4;31;49mfatal error: in \"Operators_t/if_then_else_mixed_branches\": memory access violation at address: 0xc: invalid permissions\u001b[0;39;49m\n<worktree>/crave__if-then-else-integer-operands__tools__s1/crave/tests/core/test_Operators.cpp:655: \u001b[1;36;49mlast checkpoint\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"Z3\"\n\u001b[0;39;49m\n\n\n0% tests passed, 4 tests failed out of 4\n\nTotal Test time (real) =   0.48 sec\n\nThe following tests FAILED:\n\t 54 - experimental_tests/Ex_Operators_t/if_then_int_t1 (Failed)\n\t 55 - experimental_tests/Ex_Operators_t/if_then_else_int_t1 (Failed)\n\t210 - use_Z3/Operators_t/if_then_else_int_t1 (Failed)\n\t211 - use_Z3/Operators_t/if_then_else_mixed_branches (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 39 insertions(+), 2 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

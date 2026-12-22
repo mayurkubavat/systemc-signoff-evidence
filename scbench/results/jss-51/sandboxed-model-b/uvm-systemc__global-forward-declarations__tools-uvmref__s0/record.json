@@ -1,0 +1,179 @@
+{
+  "task": "uvm-systemc:global-forward-declarations",
+  "arm": "tools-uvmref",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 2,
+      "manage_task": 4,
+      "read_file": 6,
+      "run_command": 42,
+      "write_file": 3
+    },
+    "tool_calls_total": 57,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 328071,
+      "output_tokens": 12040,
+      "thinking_tokens": 4042,
+      "cache_read_input_tokens": 2082816
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 262.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/00basic/99fixes/06global_names",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-00basic-99fixes-06global_names",
+          "seconds": 0.9,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/cb/uvm_typeid.h",
+              "line": 84,
+              "col": 24,
+              "message": "unknown type name 'uvm_object'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.h",
+              "line": 127,
+              "col": 15,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.h",
+              "line": 129,
+              "col": 23,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.h",
+              "line": 131,
+              "col": 32,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.h",
+              "line": 127,
+              "col": 15,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.h",
+              "line": 129,
+              "col": 23,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.h",
+              "line": 131,
+              "col": 32,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_globals.h",
+              "line": 53,
+              "col": 22,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_globals.h",
+              "line": 96,
+              "col": 1,
+              "message": "unknown type name 'uvm_object'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.h",
+              "line": 127,
+              "col": 15,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.h",
+              "line": 129,
+              "col": 23,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.h",
+              "line": 131,
+              "col": 32,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_component.h",
+              "line": 365,
+              "col": 32,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/misc/uvm_status_container.h",
+              "line": 69,
+              "col": 3,
+              "message": "unknown type name 'uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.cpp",
+              "line": 279,
+              "col": 18,
+              "message": "out-of-line definition of 'print' does not match any declaration in 'uvm::uvm_object'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.cpp",
+              "line": 299,
+              "col": 25,
+              "message": "out-of-line definition of 'sprint' does not match any declaration in 'uvm::uvm_object'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.cpp",
+              "line": 305,
+              "col": 16,
+              "message": "'istop' is a private member of 'uvm::uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.cpp",
+              "line": 316,
+              "col": 17,
+              "message": "'m_string' is a private member of 'uvm::uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.cpp",
+              "line": 317,
+              "col": 21,
+              "message": "'m_string' is a private member of 'uvm::uvm_printer'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__global-forward-declarations__tools-uvmref__s0/src/uvmsc/base/uvm_object.cpp",
+              "line": 331,
+              "col": 18,
+              "message": "out-of-line definition of 'do_print' does not match any declaration in 'uvm::uvm_object'"
+            }
+          ],
+          "error_count": 105,
+          "warning_count": 3,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 19 files changed, 25 insertions(+), 24 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

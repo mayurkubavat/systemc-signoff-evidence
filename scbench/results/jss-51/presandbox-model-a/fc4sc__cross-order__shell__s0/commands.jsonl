@@ -1,0 +1,59 @@
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME: $SYSTEMC_HOME\""}
+{"tool": "run_command", "args": "git status && git log -n 3"}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake -GNinja -DCMAKE_CXX_STANDARD=14 .. && ninja && ctest"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-order__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake -GNinja -DFC4SC_BUILD_TESTS=ON -DFC4SC_BUILD_EXAMPLES=ON .. && ninja && ctest --output-on-failure"}
+{"tool": "run_command", "args": "cmake -B build -GNinja -DFC4SC_BUILD_TESTS=ON -DFC4SC_BUILD_EXAMPLES=ON && cmake --build build && ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "ls -la \"$SYSTEMC_HOME\""}
+{"tool": "run_command", "args": "cmake -B build -GNinja -DCMAKE_PREFIX_PATH=\"$SYSTEMC_HOME\" -DFC4SC_BUILD_TESTS=ON -DFC4SC_BUILD_EXAMPLES=ON && cmake --build build && ctest --test-dir build --output-on-failure"}
+{"tool": "run_command", "args": "find includes examples -type f"}
+{"tool": "run_command", "args": "find test -type f"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-order__shell__s0/examples/fir/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-order__shell__s0/examples/fir/Makefile 1"}
+{"tool": "run_command", "args": "git grep coverage_results_gold"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-order__shell__s0/examples/fir/src/main.cpp 1"}
+{"tool": "run_command", "args": "git grep xml examples/fir"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-order__shell__s0/examples/fir/coverage_results_gold.xml 1"}
+{"tool": "read_file", "args": "250 <worktree>/fc4sc__cross-order__shell__s0/examples/fir/coverage_results_gold.xml 100"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-order__shell__s0/examples/fir/src/stimulus.h 70"}
+{"tool": "read_file", "args": "128 <worktree>/fc4sc__cross-order__shell__s0/examples/fir/src/stimulus.h 101"}
+{"tool": "run_command", "args": "cd build && examples/fir/fir"}
+{"tool": "run_command", "args": "diff -u examples/fir/coverage_results_gold.xml build/coverage_results.xml"}
+{"tool": "run_command", "args": "git grep crossExpr examples/fir/coverage_results_gold.xml"}
+{"tool": "run_command", "args": "git log -p -n 1"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-order__shell__s0/test/fc4sc/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "find ucis -type f"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_cross.hpp 1"}
+{"tool": "read_file", "args": "200 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_cross.hpp 100"}
+{"tool": "read_file", "args": "300 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_cross.hpp 200"}
+{"tool": "read_file", "args": "446 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_cross.hpp 301"}
+{"tool": "run_command", "args": "git grep check"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-order__shell__s0/includes/xml_printer.hpp 1"}
+{"tool": "read_file", "args": "350 <worktree>/fc4sc__cross-order__shell__s0/includes/xml_printer.hpp 200"}
+{"tool": "read_file", "args": "480 <worktree>/fc4sc__cross-order__shell__s0/includes/xml_printer.hpp 351"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_coverpoint.hpp 1"}
+{"tool": "read_file", "args": "250 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_coverpoint.hpp 100"}
+{"tool": "read_file", "args": "450 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_coverpoint.hpp 250"}
+{"tool": "read_file", "args": "650 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_coverpoint.hpp 450"}
+{"tool": "run_command", "args": "git grep -n \"add_to_cvp\" includes/"}
+{"tool": "read_file", "args": "320 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_bin.hpp 280"}
+{"tool": "read_file", "args": "480 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_bin.hpp 430"}
+{"tool": "run_command", "args": "git grep -n \"#define COVERPOINT\" includes/"}
+{"tool": "read_file", "args": "220 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_base.hpp 160"}
+{"tool": "run_command", "args": "git grep -n \"intervals\" includes/fc4sc_bin.hpp"}
+{"tool": "run_command", "args": "git grep -n \"cvps_vec\" includes/ test/"}
+{"tool": "run_command", "args": "git grep -n \"cross_cvps\" includes/ test/"}
+{"tool": "read_file", "args": "450 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_master.hpp 410"}
+{"tool": "run_command", "args": "git grep -i \"cross\" test/"}
+{"tool": "run_command", "args": "git grep -n \"add_cross\" includes/"}
+{"tool": "read_file", "args": "580 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_covergroup.hpp 550"}
+{"tool": "run_command", "args": "git grep get_bin_index"}
+{"tool": "read_file", "args": "850 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_coverpoint.hpp 650"}
+{"tool": "read_file", "args": "901 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_coverpoint.hpp 851"}
+{"tool": "run_command", "args": "git grep \"coverpoint<\" test/"}
+{"tool": "read_file", "args": "50 <worktree>/fc4sc__cross-order__shell__s0/test/fc4sc/basic_cross_bins_filtering.cpp 20"}
+{"tool": "read_file", "args": "55 <worktree>/fc4sc__cross-order__shell__s0/test/fc4sc/basic_cvg_at_least_test.cpp 30"}
+{"tool": "read_file", "args": "70 <worktree>/fc4sc__cross-order__shell__s0/test/fc4sc/cvp_get_bin_hit_count_test.cpp 1"}
+{"tool": "run_command", "args": "git grep -n \"bin_wrapper\" includes/"}
+{"tool": "read_file", "args": "630 <worktree>/fc4sc__cross-order__shell__s0/includes/fc4sc_bin.hpp 600"}

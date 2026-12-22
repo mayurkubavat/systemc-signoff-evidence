@@ -1,0 +1,55 @@
+{
+  "task": "fc4sc:cross-order",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "read_file": 31,
+      "run_command": 28
+    },
+    "tool_calls_total": 59,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 276301,
+      "output_tokens": 21971,
+      "thinking_tokens": 18333,
+      "cache_read_input_tokens": 2576067
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 171.1,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "bin_order.declaration_order",
+          "cross_order.declaration_order"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 0,
+          "failed": 2,
+          "total": 2
+        },
+        "failed": [
+          "bin_order.declaration_order",
+          "cross_order.declaration_order"
+        ],
+        "log_tail": "  (std::vector<size_t>{1, 2, 3})\n    Which is: { 1, 2, 3 }\n\n<worktree>/fc4sc__cross-order__shell__s0/test/fc4sc/cross_order_test.cpp:94: Failure\nExpected equality of these values:\n  exprs\n    Which is: { \"cvp_c\", \"cvp_b\", \"cvp_a\" }\n  (std::vector<std::string>{\"cvp_a\", \"cvp_b\", \"cvp_c\"})\n    Which is: { \"cvp_a\", \"cvp_b\", \"cvp_c\" }\n\n[  FAILED  ] cross_order.declaration_order (0 ms)\n[----------] 1 test from cross_order (0 ms total)\n\n[----------] Global test environment tear-down\n[==========] 1 test from 1 test suite ran. (0 ms total)\n[  PASSED  ] 0 tests.\n[  FAILED  ] 1 test, listed below:\n[  FAILED  ] cross_order.declaration_order\n\n 1 FAILED TEST\n\n\n0% tests passed, 2 tests failed out of 2\n\nTotal Test time (real) =   0.01 sec\n\nThe following tests FAILED:\n\t 18 - bin_order.declaration_order (Failed)\n\t 22 - cross_order.declaration_order (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

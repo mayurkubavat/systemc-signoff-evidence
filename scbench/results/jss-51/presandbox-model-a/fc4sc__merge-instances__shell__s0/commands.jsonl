@@ -1,0 +1,59 @@
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME: $SYSTEMC_HOME\""}
+{"tool": "run_command", "args": "git status"}
+{"tool": "run_command", "args": "git log -n 5"}
+{"tool": "run_command", "args": "grep -rn \"merge_instances\" ."}
+{"tool": "run_command", "args": "grep -rn \"per_instance\" ."}
+{"tool": "run_command", "args": "cmake -B build -G Ninja && ninja -C build"}
+{"tool": "read_file", "args": "200 <worktree>/fc4sc__merge-instances__shell__s0/CMakeLists.txt 1"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DFC4SC_BUILD_TESTS=ON -DFC4SC_BUILD_EXAMPLES=ON && ninja -C build"}
+{"tool": "run_command", "args": "cmake -B build -G Ninja -DFC4SC_BUILD_TESTS=ON -DFC4SC_BUILD_EXAMPLES=ON -DCMAKE_PREFIX_PATH=\"$SYSTEMC_HOME\""}
+{"tool": "run_command", "args": "ninja -C build"}
+{"tool": "run_command", "args": "ctest --test-dir build --output-on-failure"}
+{"tool": "read_file", "args": "200 <worktree>/fc4sc__merge-instances__shell__s0/test/fc4sc/merge_test.cpp 1"}
+{"tool": "run_command", "args": "ls -la includes/"}
+{"tool": "run_command", "args": "grep -rn \"get_coverage\" includes/"}
+{"tool": "read_file", "args": "360 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_master.hpp 280"}
+{"tool": "read_file", "args": "450 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_master.hpp 348"}
+{"tool": "read_file", "args": "520 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_master.hpp 450"}
+{"tool": "read_file", "args": "340 <worktree>/fc4sc__merge-instances__shell__s0/includes/xml_printer.hpp 290"}
+{"tool": "read_file", "args": "210 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_options.hpp 170"}
+{"tool": "read_file", "args": "175 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_options.hpp 1"}
+{"tool": "run_command", "args": "grep -rn \"type_option\" includes/"}
+{"tool": "read_file", "args": "250 <worktree>/fc4sc__merge-instances__shell__s0/includes/xml_printer.hpp 220"}
+{"tool": "read_file", "args": "540 <worktree>/fc4sc__merge-instances__shell__s0/ucis/UCIS.xsd 510"}
+{"tool": "run_command", "args": "grep -rn \"cvg_base_data_model\" includes/"}
+{"tool": "read_file", "args": "640 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_base.hpp 580"}
+{"tool": "read_file", "args": "940 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_base.hpp 900"}
+{"tool": "read_file", "args": "340 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_covergroup.hpp 240"}
+{"tool": "run_command", "args": "grep -rn \"<options\" includes/"}
+{"tool": "read_file", "args": "390 <worktree>/fc4sc__merge-instances__shell__s0/includes/xml_printer.hpp 340"}
+{"tool": "read_file", "args": "150 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_coverpoint.hpp 50"}
+{"tool": "read_file", "args": "500 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_base.hpp 400"}
+{"tool": "read_file", "args": "400 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_base.hpp 300"}
+{"tool": "read_file", "args": "305 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_base.hpp 270"}
+{"tool": "read_file", "args": "580 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_base.hpp 500"}
+{"tool": "read_file", "args": "120 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_cross.hpp 1"}
+{"tool": "read_file", "args": "280 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_cross.hpp 121"}
+{"tool": "run_command", "args": "grep -rn \"last_bin_index_hit\" includes/"}
+{"tool": "read_file", "args": "410 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_coverpoint.hpp 380"}
+{"tool": "run_command", "args": "grep -rn \"bins_data\" includes/"}
+{"tool": "read_file", "args": "100 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_bin.hpp 30"}
+{"tool": "read_file", "args": "140 <worktree>/fc4sc__merge-instances__shell__s0/includes/fc4sc_bin.hpp 100"}
+{"tool": "run_command", "args": "grep -rn \"add_cvp_data\" includes/"}
+{"tool": "run_command", "args": "grep -rn -i \"average\" ."}
+{"tool": "run_command", "args": "grep -rn \"weighted\" includes/ test/"}
+{"tool": "read_file", "args": "450 <worktree>/fc4sc__merge-instances__shell__s0/includes/xml_printer.hpp 385"}
+{"tool": "run_command", "args": "grep -rn \"enable\" test/fc4sc/"}
+{"tool": "run_command", "args": "grep -rn \"enable\" includes/fc4sc_covergroup.hpp"}
+{"tool": "run_command", "args": "grep -rn \"cvp_data->name\" includes/"}
+{"tool": "run_command", "args": "grep -rn \"CROSS\" ."}
+{"tool": "run_command", "args": "grep -rn \"cross\" test/"}
+{"tool": "run_command", "args": "grep -rn \"crs_data->name\" includes/"}
+{"tool": "read_file", "args": "60 <worktree>/fc4sc__merge-instances__shell__s0/test/fc4sc/basic_cross_bins_filtering.cpp 1"}
+{"tool": "run_command", "args": "grep -rn \"weight\" test/fc4sc/"}
+{"tool": "read_file", "args": "145 <worktree>/fc4sc__merge-instances__shell__s0/test/fc4sc/basic_cross_options_test.cpp 100"}
+{"tool": "run_command", "args": "grep -rn \"get_coverage\" includes/fc4sc_coverpoint.hpp includes/fc4sc_cross.hpp"}
+{"tool": "run_command", "args": "grep -rn \"coverage_results_gold.xml\" ."}
+{"tool": "run_command", "args": "grep -rn \"coverage_results_gold\" ."}
+{"tool": "run_command", "args": "cat examples/fir/CMakeLists.txt"}

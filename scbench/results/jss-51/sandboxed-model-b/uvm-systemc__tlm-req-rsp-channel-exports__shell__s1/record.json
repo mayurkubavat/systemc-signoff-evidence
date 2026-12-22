@@ -1,0 +1,105 @@
+{
+  "task": "uvm-systemc:tlm-req-rsp-channel-exports",
+  "arm": "shell",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 177,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 2,
+      "read_file": 9,
+      "run_command": 36
+    },
+    "tool_calls_total": 47,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 246357,
+      "output_tokens": 16963,
+      "thinking_tokens": 3567,
+      "cache_read_input_tokens": 2150400
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 346.0,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/10tlm1/req_rsp_channel",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-10tlm1-req_rsp_channel",
+          "seconds": 3.4,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 54,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 55,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 56,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 57,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 58,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 59,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 60,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-req-rsp-channel-exports__shell__s1/src/uvmsc/tlm1/uvm_tlm_req_rsp_channel.h",
+              "line": 61,
+              "col": 3,
+              "message": "no template named 'sc_export'; did you mean 'sc_core::sc_export'?"
+            }
+          ],
+          "error_count": 8,
+          "warning_count": 2,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 45 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

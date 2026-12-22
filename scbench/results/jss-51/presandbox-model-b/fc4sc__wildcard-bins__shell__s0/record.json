@@ -1,0 +1,75 @@
+{
+  "task": "fc4sc:wildcard-bins",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 198,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 14,
+      "manage_task": 10,
+      "read_file": 8,
+      "run_command": 16,
+      "schedule": 2,
+      "write_file": 2
+    },
+    "tool_calls_total": 52,
+    "num_turns": 55,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 208593,
+      "output_tokens": 13120,
+      "thinking_tokens": 3463,
+      "cache_read_input_tokens": 1593344
+    },
+    "duration_ms": 211054,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 213.8,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "wildcard_bin.bad_patterns",
+          "wildcard_bin.bad_sizes",
+          "wildcard_bin.binary_patterns",
+          "wildcard_bin.literal_extension",
+          "wildcard_bin.literal_patterns",
+          "wildcard_bin.sampling",
+          "wildcard_bin.signed_literals",
+          "wildcard_bin.signed_types",
+          "wildcard_bin.values"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 11,
+          "failed": 8,
+          "total": 9
+        },
+        "failed": [
+          "wildcard_bin.binary_patterns",
+          "wildcard_bin.literal_patterns",
+          "wildcard_bin.signed_types",
+          "wildcard_bin.bad_patterns",
+          "wildcard_bin.sampling",
+          "wildcard_bin.literal_extension",
+          "wildcard_bin.signed_literals",
+          "wildcard_bin.bad_sizes"
+        ],
+        "log_tail": "<worktree>/fc4sc__wildcard-bins__shell__s0/test/fc4sc/wildcard_bin_test.cpp:193: Failure\nExpected: wildcard<uint8_t>(\"99999999999999999999'b1\") throws an exception of type std::invalid_argument.\n  Actual: it throws std::out_of_range with description \"stoull: out of range\".\n\n[  FAILED  ] wildcard_bin.bad_sizes (0 ms)\n[----------] 1 test from wildcard_bin (0 ms total)\n\n[----------] Global test environment tear-down\n[==========] 1 test from 1 test suite ran. (0 ms total)\n[  PASSED  ] 0 tests.\n[  FAILED  ] 1 test, listed below:\n[  FAILED  ] wildcard_bin.bad_sizes\n\n 1 FAILED TEST\n\n\n11% tests passed, 8 tests failed out of 9\n\nTotal Test time (real) =   0.04 sec\n\nThe following tests FAILED:\n\t 55 - wildcard_bin.binary_patterns (Failed)\n\t 56 - wildcard_bin.literal_patterns (Failed)\n\t 57 - wildcard_bin.signed_types (Failed)\n\t 59 - wildcard_bin.bad_patterns (Failed)\n\t 60 - wildcard_bin.sampling (Failed)\n\t 61 - wildcard_bin.literal_extension (Failed)\n\t 62 - wildcard_bin.signed_literals (Failed)\n\t 63 - wildcard_bin.bad_sizes (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 3 insertions(+)"
+    ]
+  },
+  "status": "fail"
+}

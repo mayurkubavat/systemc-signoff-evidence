@@ -1,0 +1,54 @@
+{
+  "task": "crave:vector-randomization",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "crave",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": []
+      }
+    ],
+    "seconds": 270.1,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 270.2,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "tests": [
+          "vector_element_spread",
+          "vector_element_spread_64_bits",
+          "vector_index_constraint",
+          "vector_shared_sampler",
+          "vector_size_only",
+          "vector_sorted"
+        ],
+        "seconds": 0.5,
+        "summary": {
+          "passed_pct": 100,
+          "failed": 0,
+          "total": 6
+        },
+        "failed": []
+      }
+    ],
+    "agent_diffstat": [
+      " 5 files changed, 104 insertions(+), 10 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

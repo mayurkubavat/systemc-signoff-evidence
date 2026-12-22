@@ -1,0 +1,114 @@
+[2026-11-16 17:20:14] 2/612 uvm-systemc__config-db-exists__shell__s0: FAIL
+[2026-11-16 17:20:35] 3/612 uvm-systemc__global-forward-declarations__shell__s0: PASS
+[2026-11-16 17:21:01] 1/612 uvm-systemc__component-schedule-lifetime__shell__s0: FAIL
+[2026-11-16 17:24:22] 4/612 uvm-systemc__hdl-type-mismatch-message__shell__s0: FAIL
+[2026-11-16 17:25:01] 5/612 uvm-systemc__re-match-search__shell__s0: FAIL
+[2026-11-16 17:25:10] 6/612 uvm-systemc__reg-deterministic-order__shell__s0: FAIL
+[2026-11-16 17:28:34] 7/612 uvm-systemc__reg-map-internal-names__shell__s0: PASS
+[2026-11-16 17:29:43] 9/612 uvm-systemc__resource-pool-spell-check__shell__s0: FAIL
+[2026-11-16 17:30:36] 8/612 uvm-systemc__reg-map-small-memory__shell__s0: FAIL
+[2026-11-16 17:31:56] 10/612 uvm-systemc__sequencer-killed-requests__shell__s0: FAIL
+[2026-11-16 17:34:59] 11/612 uvm-systemc__uvm-pool__shell__s0: FAIL
+[2026-11-16 17:36:06] 12/612 uvm-systemc__uvm-heartbeat__shell__s0: FAIL
+[2026-11-16 17:37:56] 13/612 uvm-systemc__uvm-sequence-library__shell__s0: FAIL
+[2026-11-16 17:39:11] 14/612 uvm-systemc__objection-callbacks__shell__s0: FAIL
+[2026-11-16 17:40:15] 15/612 systemc__signal-default-name__shell__s0: FAIL
+[2026-11-16 17:42:07] 16/612 uvm-systemc__algorithmic-comparator__shell__s0: FAIL
+[2026-11-16 17:44:16] 18/612 uvm-systemc__cmdline-objection-trace__shell__s0: FAIL
+[2026-11-16 17:47:19] 19/612 uvm-systemc__cmdline-processor__shell__s0: FAIL
+[2026-11-16 17:49:05] 17/612 uvm-systemc__cmdline-config-bitstream__shell__s0: FAIL
+[2026-11-16 17:49:37] 20/612 uvm-systemc__hdl-polling__shell__s0: FAIL
+[2026-11-16 17:52:00] 21/612 uvm-systemc__push-driver-sequencer__shell__s0: FAIL
+[2026-11-16 17:53:07] 23/612 uvm-systemc__reg-backdoor-access__shell__s0: FAIL
+[2026-11-16 17:54:53] 22/612 uvm-systemc__random-seed__shell__s0: FAIL
+[2026-11-16 17:57:18] 24/612 uvm-systemc__reg-transaction-order-policy__shell__s0: FAIL
+[2026-11-16 17:58:36] 25/612 uvm-systemc__tlm-fifos-comparators__shell__s0: FAIL
+[2026-11-16 18:00:08] 26/612 uvm-systemc__uvm-barrier__shell__s0: FAIL
+[2026-11-16 18:02:19] 27/612 uvm-systemc__reg-field-full-width__shell__s0: FAIL
+[2026-11-16 18:02:48] 28/612 uvm-systemc__reg-map-clone__shell__s0: PASS
+[2026-11-16 18:04:04] 29/612 uvm-systemc__sequencer-rsp-export__shell__s0: FAIL
+[2026-11-16 18:11:11] 30/612 crave__bdd-solver-odr__shell__s0: FAIL
+[2026-11-16 18:11:52] 32/612 crave__if-then-else-integer-operands__shell__s0: FAIL
+[2026-11-16 18:12:22] 31/612 crave__default-dist-bdd__shell__s0: FAIL
+[2026-11-16 18:16:42] 35/612 fc4sc__merge-instances__shell__s0: FAIL
+[2026-11-16 18:18:41] 33/612 crave__logical-operators-on-integers__shell__s0: FAIL
+[2026-11-16 18:19:28] 34/612 crave__vector-randomization__shell__s0: FAIL
+[2026-11-16 18:22:24] 38/612 fc4sc__cross-order__shell__s0: FAIL
+[2026-11-16 18:23:41] 36/612 fc4sc__transition-bins__shell__s0: FAIL
+[2026-11-16 18:25:22] 37/612 fc4sc__wildcard-bins__shell__s0: PASS
+[2026-11-16 18:26:28] 39/612 uvm-systemc__sequence-randomization__shell__s0: FAIL
+[2026-11-16 18:29:02] 40/612 uvm-systemc__tlm-req-rsp-channel-exports__shell__s0: FAIL
+[2026-11-16 18:30:16] 41/612 crave__array-reductions__shell__s0: FAIL
+[2026-11-16 18:32:02] 42/612 crave__rand-mode__shell__s0: FAIL
+[2026-11-16 18:33:11] 43/612 crave__randomize-callbacks__shell__s0: FAIL
+[2026-11-16 18:35:10] 44/612 crave__sv-signedness__shell__s0: FAIL
+[2026-11-16 18:36:58] 45/612 crave__bool-integer-promotion__shell__s0: FAIL
+[2026-11-16 18:37:59] 46/612 crave__mixed-sign-division__shell__s0: FAIL
+[2026-11-16 18:40:56] 47/612 fc4sc__covergroup-options-methods__shell__s0: FAIL
+[2026-11-16 18:41:59] 49/612 fc4sc__cross-all-hit-bins__shell__s0: FAIL
+[2026-11-16 18:44:04] 48/612 fc4sc__default-bins__shell__s0: FAIL
+[2026-11-16 18:44:43] 50/612 fc4sc__cross-inst-coverage-counts__shell__s0: PASS
+[2026-11-16 18:48:24] 52/612 uvm-systemc__component-schedule-lifetime__tools__s0: FAIL
+[2026-11-16 18:48:37] 51/612 fc4sc__xml-escape-names-comments__shell__s0: FAIL
+[2026-11-16 18:49:53] 53/612 uvm-systemc__config-db-exists__tools__s0: PASS
+[2026-11-16 18:53:13] 54/612 uvm-systemc__global-forward-declarations__tools__s0: PASS
+[2026-11-16 18:55:03] 55/612 uvm-systemc__hdl-type-mismatch-message__tools__s0: FAIL
+[2026-11-16 18:57:51] 56/612 uvm-systemc__re-match-search__tools__s0: FAIL
+[2026-11-16 18:58:35] 57/612 uvm-systemc__reg-deterministic-order__tools__s0: FAIL
+[2026-11-16 19:01:28] 58/612 uvm-systemc__reg-map-internal-names__tools__s0: PASS
+[2026-11-16 19:03:56] 59/612 uvm-systemc__reg-map-small-memory__tools__s0: FAIL
+[2026-11-16 19:04:42] 60/612 uvm-systemc__resource-pool-spell-check__tools__s0: FAIL
+[2026-11-16 19:08:17] 61/612 uvm-systemc__sequencer-killed-requests__tools__s0: FAIL
+[2026-11-16 19:09:07] 63/612 uvm-systemc__uvm-heartbeat__tools__s0: FAIL
+[2026-11-16 19:10:03] 62/612 uvm-systemc__uvm-pool__tools__s0: FAIL
+[2026-11-16 19:12:00] 65/612 uvm-systemc__objection-callbacks__tools__s0: FAIL
+[2026-11-16 19:12:35] 66/612 systemc__signal-default-name__tools__s0: PASS
+[2026-11-16 19:14:24] 68/612 uvm-systemc__cmdline-config-bitstream__tools__s0: FAIL
+[2026-11-16 19:14:25] 67/612 uvm-systemc__algorithmic-comparator__tools__s0: FAIL
+[2026-11-16 19:16:21] 69/612 uvm-systemc__cmdline-objection-trace__tools__s0: FAIL
+[2026-11-16 19:17:57] 71/612 uvm-systemc__hdl-polling__tools__s0: FAIL
+[2026-11-16 19:19:01] 70/612 uvm-systemc__cmdline-processor__tools__s0: FAIL
+[2026-11-16 19:19:47] 72/612 uvm-systemc__push-driver-sequencer__tools__s0: FAIL
+[2026-11-16 19:20:31] 73/612 uvm-systemc__random-seed__tools__s0: FAIL
+[2026-11-16 19:22:16] 74/612 uvm-systemc__reg-backdoor-access__tools__s0: FAIL
+[2026-11-16 19:22:56] 75/612 uvm-systemc__reg-transaction-order-policy__tools__s0: FAIL
+[2026-11-16 19:23:49] 76/612 uvm-systemc__tlm-fifos-comparators__tools__s0: FAIL
+[2026-11-16 19:24:52] 64/612 uvm-systemc__uvm-sequence-library__tools__s0: PASS
+[2026-11-16 19:24:56] 77/612 uvm-systemc__uvm-barrier__tools__s0: FAIL
+[2026-11-16 19:25:36] 78/612 uvm-systemc__reg-field-full-width__tools__s0: PASS
+[2026-11-16 19:26:04] 79/612 uvm-systemc__reg-map-clone__tools__s0: PASS
+[2026-11-16 19:27:58] 80/612 uvm-systemc__sequencer-rsp-export__tools__s0: FAIL
+[2026-11-16 19:34:58] 82/612 crave__default-dist-bdd__tools__s0: FAIL
+[2026-11-16 19:36:42] 83/612 crave__if-then-else-integer-operands__tools__s0: FAIL
+[2026-11-16 19:37:05] 81/612 crave__bdd-solver-odr__tools__s0: FAIL
+[2026-11-16 19:39:09] 84/612 crave__logical-operators-on-integers__tools__s0: FAIL
+[2026-11-16 19:39:20] 86/612 fc4sc__merge-instances__tools__s0: FAIL
+[2026-11-16 19:40:35] 87/612 fc4sc__transition-bins__tools__s0: FAIL
+[2026-11-16 19:40:36] 85/612 crave__vector-randomization__tools__s0: FAIL
+[2026-11-16 19:41:46] 89/612 fc4sc__cross-order__tools__s0: FAIL
+[2026-11-16 19:42:15] 88/612 fc4sc__wildcard-bins__tools__s0: FAIL
+[2026-11-16 19:42:33] 90/612 uvm-systemc__sequence-randomization__tools__s0: FAIL
+[2026-11-16 19:46:24] 91/612 uvm-systemc__tlm-req-rsp-channel-exports__tools__s0: FAIL
+[2026-11-16 19:46:33] 93/612 crave__rand-mode__tools__s0: FAIL
+[2026-11-16 19:47:37] 92/612 crave__array-reductions__tools__s0: FAIL
+[2026-11-16 19:51:24] 95/612 crave__sv-signedness__tools__s0: FAIL
+[2026-11-16 19:53:10] 96/612 crave__bool-integer-promotion__tools__s0: FAIL
+[2026-11-16 19:54:25] 94/612 crave__randomize-callbacks__tools__s0: FAIL
+[2026-11-16 19:55:15] 98/612 fc4sc__covergroup-options-methods__tools__s0: FAIL
+[2026-11-16 19:56:08] 99/612 fc4sc__default-bins__tools__s0: FAIL
+[2026-11-16 19:56:51] 101/612 fc4sc__cross-inst-coverage-counts__tools__s0: PASS
+[2026-11-16 19:57:03] 100/612 fc4sc__cross-all-hit-bins__tools__s0: PASS
+[2026-11-16 19:58:13] 102/612 fc4sc__xml-escape-names-comments__tools__s0: FAIL
+[2026-11-16 20:00:20] 104/612 uvm-systemc__config-db-exists__tools-uvmref__s0: FAIL
+[2026-11-16 20:01:41] 97/612 crave__mixed-sign-division__tools__s0: FAIL
+[2026-11-16 20:01:56] 105/612 uvm-systemc__global-forward-declarations__tools-uvmref__s0: RATE_LIMITED (usage limit; retried after reset)
+error: Individual quota )
+[2026-11-16 20:01:56] 106/612 uvm-systemc__hdl-type-mismatch-message__tools-uvmref__s0: RATE_LIMITED (usage limit; retried after reset)
+[2026-11-16 20:02:58] 103/612 uvm-systemc__component-schedule-lifetime__tools-uvmref__s0: FAIL
+[2026-11-16 20:04:08] 107/612 uvm-systemc__re-match-search__tools-uvmref__s0: RATE_LIMITED (usage limit; retried after reset)
+[2026-11-16 20:31:59] probe: limit still active
+[2026-11-16 20:32:00] probe: limit still active
+[2026-11-16 20:34:11] probe: limit still active
+[2026-11-16 21:02:03] probe: limit still active
+[2026-11-16 21:02:04] probe: limit still active
+[2026-11-16 21:04:15] probe: limit still active

@@ -1,0 +1,61 @@
+{
+  "task": "fc4sc:cross-order",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 207,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 4,
+      "manage_task": 17,
+      "read_file": 7,
+      "run_command": 11,
+      "run_workflow": 13
+    },
+    "tool_calls_total": 52,
+    "num_turns": 54,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 189423,
+      "output_tokens": 8016,
+      "thinking_tokens": 3452,
+      "cache_read_input_tokens": 2060288
+    },
+    "duration_ms": 92412,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 95.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "bin_order.declaration_order",
+          "cross_order.declaration_order"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 50,
+          "failed": 1,
+          "total": 2
+        },
+        "failed": [
+          "bin_order.declaration_order"
+        ],
+        "log_tail": "cvp_args\n\n<worktree>/fc4sc__cross-order__shell__s0/test/fc4sc/bin_order_test.cpp:105: Failure\nExpected equality of these values:\n  read_bin_names(xml, \"cvp_args\")\n    Which is: { \"four\", \"many[0]\", \"many[1]\", \"one\", \"illegal_nine\", \"illegal_seven\", \"ignore_ten\", \"ignore_eight\" }\n  expected\n    Which is: { \"one\", \"many[0]\", \"many[1]\", \"four\", \"illegal_seven\", \"illegal_nine\", \"ignore_eight\", \"ignore_ten\" }\n\n[  FAILED  ] bin_order.declaration_order (0 ms)\n[----------] 1 test from bin_order (0 ms total)\n\n[----------] Global test environment tear-down\n[==========] 1 test from 1 test suite ran. (0 ms total)\n[  PASSED  ] 0 tests.\n[  FAILED  ] 1 test, listed below:\n[  FAILED  ] bin_order.declaration_order\n\n 1 FAILED TEST\n\n    Start 22: cross_order.declaration_order\n2/2 Test #22: cross_order.declaration_order ....   Passed    0.00 sec\n\n50% tests passed, 1 tests failed out of 2\n\nTotal Test time (real) =   0.01 sec\n\nThe following tests FAILED:\n\t 18 - bin_order.declaration_order (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 5 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

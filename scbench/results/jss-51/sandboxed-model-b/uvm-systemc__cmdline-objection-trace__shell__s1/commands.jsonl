@@ -1,0 +1,49 @@
+{"tool": "run_command", "args": "find . -maxdepth 2 -not -path '*/.*'"}
+{"tool": "run_command", "args": "ls -F"}
+{"tool": "run_command", "args": "pwd && ls -F src/"}
+{"tool": "run_command", "args": "ls -F include/"}
+{"tool": "run_command", "args": "grep -r \"+UVM_OBJECTION_TRACE\" ."}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1 -name \"uvm_objection.cpp\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/CMakeLists.txt"}
+{"tool": "run_command", "args": "find <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src -name \"uvm_objection.h\""}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/uvm_version.h"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/"}
+{"tool": "run_command", "args": "python3 -c \"import os; print(os.listdir('<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/'))\""}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/tests/"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/tests/tests/"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/tests/tests/uvm-systemc/"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/uvm_cmdline_processor.h"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/uvm_root.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp"}
+{"tool": "run_command", "args": "grep -n \"+UVM_OBJECTION_TRACE\" <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.cpp 1100"}
+{"tool": "run_command", "args": "grep -n \"void uvm_objection::m_init_objections\" <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "read_file", "args": "1100 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.cpp 1091"}
+{"tool": "read_file", "args": "546 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.cpp 519"}
+{"tool": "run_command", "args": "grep -r \"uvm_cmdline_settings\" <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/uvm_cmdline_settings.h"}
+{"tool": "read_file", "args": "50 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.cpp 1"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/uvm_root.cpp 100"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp 1000"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/uvm_cmdline_settings.cpp 800"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/base/uvm_cmdline_processor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "read_file", "args": "546 <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.cpp 519"}
+{"tool": "edit_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/src/uvmsc/phasing/uvm_objection.cpp"}
+{"tool": "run_command", "args": "mkdir build && cd build && cmake .. && ninja"}
+{"tool": "run_command", "args": "mkdir -p build && cd build && cmake .. && ninja"}
+{"tool": "run_command", "args": "cd build && cmake .. && ninja"}
+{"tool": "run_command", "args": "rm -rf build && mkdir build && cd build && cmake .. && ninja"}
+{"tool": "run_command", "args": "cd build && ls -l && cmake .. && ninja"}
+{"tool": "run_command", "args": "cd build && cmake -G \"Unix Makefiles\" .. && make"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/tests/tests/uvm-systemc/unit_tests/"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/tests/tests/uvm-systemc/unit_tests/40phasing/"}
+{"tool": "run_command", "args": "ls -F <worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/tests/tests/uvm-systemc/unit_tests/40phasing/04objection/"}
+{"tool": "read_file", "args": "<worktree>/uvm-systemc__cmdline-objection-trace__shell__s1/tests/tests/uvm-systemc/unit_tests/40phasing/04objection/test.cpp"}

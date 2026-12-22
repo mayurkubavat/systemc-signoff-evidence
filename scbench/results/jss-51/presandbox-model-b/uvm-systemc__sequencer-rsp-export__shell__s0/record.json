@@ -1,0 +1,54 @@
+{
+  "task": "uvm-systemc:sequencer-rsp-export",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 313,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 13,
+      "read_file": 35,
+      "run_command": 24,
+      "write_file": 2
+    },
+    "tool_calls_total": 74,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 176300,
+      "output_tokens": 32448,
+      "thinking_tokens": 20054,
+      "cache_read_input_tokens": 3453009
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 336.3,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/30seq/04rsp_export",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__sequencer-rsp-export__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/30seq/04rsp_export/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 5 files changed, 71 insertions(+), 9 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

@@ -1,0 +1,160 @@
+{
+  "task": "uvm-systemc:reg-backdoor-access",
+  "arm": "tools-monitor",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 5,
+      "mcp__scbench__list_tests": 3,
+      "mcp__scbench__run_regression": 1,
+      "mcp__scbench__run_test": 5,
+      "read_file": 20,
+      "run_command": 17
+    },
+    "tool_calls_total": 51,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 236333,
+      "output_tokens": 22436,
+      "thinking_tokens": 7799,
+      "cache_read_input_tokens": 4090038
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "monitor": {
+      "nudge_turn": 20,
+      "stop_turn": 40,
+      "edited_at": 28,
+      "nudged_at": 20,
+      "stopped_at": null,
+      "events": [
+        {
+          "turn": 20,
+          "event": "nudge",
+          "at": "turn",
+          "text": "Progress check (turn 20): no source file in the checkout has changed yet. Make your change to the library source now, then build and run the relevant test. The run is stopped at turn 40 if the source is still unchanged."
+        },
+        {
+          "turn": 28,
+          "event": "edit_seen"
+        }
+      ]
+    },
+    "wall_s": 230.9,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 10,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 1,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR <worktree>/uvm-systemc__reg-backdoor-access__tools-monitor__s0/src/uvmsc/reg/uvm_reg.cpp(2519) @ 0 s: reporter [RegModel] Register 'model.rfile0.ureg0' value read from DUT (0x12345678) does not match mirrored value (0xabcd)",
+        "sim_log": "<worktree>/uvm-systemc__reg-backdoor-access__tools-monitor__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/test.log",
+        "golden_diff": [
+          "--- 20compare_mismatch/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -99,6 +99,8 @@",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter@@test_seq [TEST_SEQ]   Starting Test Sequence",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter@@test_seq [TEST_SEQ] <><><><><><><><><><><><><><><><><><><><><><><>",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter@@test_seq [TEST_SEQ] Backdoor mirror the shadow. Expect mismatch errors",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] do_read called for model.rfile0.ureg0",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] backdoor_read called for model.rfile0.ureg0",
+          " UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Register 'model.rfile0.ureg0' value read from DUT (0x12345678) does not match mirrored value (0xabcd)",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Field destination (model.rfile0.ureg0[13:0]) mismatch read = 0x1678(size: 14) mirrored = 0x2bcd(size: 14)",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Field frame_kind (model.rfile0.ureg0[15:14]) mismatch read = 0x1(size: 2) mirrored = 0x2(size: 2)",
+          "@@ -108,12 +110,12 @@",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [UVM/REPORT/SERVER]",
+          " --- UVM Report Summary ---",
+          " ** Report counts by severity",
+          "-UVM_INFO      :   8",
+          "+UVM_INFO      :  10",
+          " UVM_WARNING   :   0",
+          " UVM_ERROR     :   1",
+          " UVM_FATAL     :   0",
+          " ** Report counts by id",
+          " [RNTST]                 1",
+          "-[RegModel]              4",
+          "+[RegModel]              6",
+          " [TEST_SEQ]              4",
+          " UVM_INFO @ 0 s: reporter [FINISH] UVM-SystemC phasing completed; simulation finished"
+        ]
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/30bkdr/20reg_access",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 15,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 18,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR <worktree>/uvm-systemc__reg-backdoor-access__tools-monitor__s0/src/uvmsc/reg/uvm_reg.cpp(1714) @ 0 s: reporter [RegModel] Backdoor read of register model.id with multiple HDL copies: values are not the same: 0xc0 at path 'top.id_a', and 0xc1 at path 'top.id_b'. Returning first value.",
+        "sim_log": "<worktree>/uvm-systemc__reg-backdoor-access__tools-monitor__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access/test.log",
+        "golden_diff": [
+          "--- 20reg_access/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,20 +1,29 @@",
+          " SystemC Simulation",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test test...",
+          " poke ctrl, design has: status UVM_IS_OK, value 0xa5a5",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] backdoor_read called for model.ctrl",
+          " peek ctrl: status UVM_IS_OK, value 0x1234",
+          " mirror of ctrl: status UVM_IS_OK, value 0x1234",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] backdoor_read called for model.ctrl",
+          " backdoor write ctrl, design has: status UVM_IS_OK, value 0xff0",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] do_read called for model.ctrl",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] backdoor_read called for model.ctrl",
+          " backdoor read ctrl: status UVM_IS_OK, value 0x4321",
+          " poke stat, design has stat_lo: status UVM_IS_OK, value 0xef",
+          " poke stat, design has stat_hi: status UVM_IS_OK, value 0xbe",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] backdoor_read called for model.stat",
+          " peek stat: status UVM_IS_OK, value 0x1234",
+          " poke id, design has id_a: status UVM_IS_OK, value 0xc0",
+          " poke id, design has id_b: status UVM_IS_OK, value 0xc0",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] backdoor_read called for model.id",
+          " peek id: status UVM_IS_OK, value 0xc0",
+          " the copies differ, an error is expected",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] backdoor_read called for model.id",
+          " UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Backdoor read of register model.id with multiple HDL copies: values are not the same: 0xc0 at path 'top.id_a', and 0xc1 at path 'top.id_b'. Returning first value.",
+          " peek id: status UVM_NOT_OK, value 0xc0",
+          " the mirror differs from the design, an error is expected",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] do_read called for model.ctrl",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] backdoor_read called for model.ctrl",
+          " UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Register 'model.ctrl' value read from DUT (0x4321) does not match mirrored value (0xabcd)",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Field data (model.ctrl[15:0]) mismatch read = 0x4321(size: 16) mirrored = 0xabcd(size: 16)",
+          " mirror ctrl with check, mirror is: status UVM_IS_OK, value 0x4321",
+          "@@ -24,6 +33,7 @@",
+          " UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] No backdoor access available to poke register 'model.nopath'",
+          " poke nopath: status UVM_NOT_OK, value 0x0",
+          " the slice does not fit into the register, errors are expected",
+          "+UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] backdoor_read called for model.wide",
+          " UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] HDL path slice 'top.ctrl' (offset 12, size 8) is not within the 16 bits of register 'model.wide'",
+          " peek wide: status UVM_NOT_OK, value 0x0",
+          " UVM_ERROR <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] HDL path slice 'top.ctrl' (offset 12, size 8) is not within the 16 bits of register 'model.wide'",
+          "... (diff truncated)"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 1 file changed, 75 insertions(+), 70 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

@@ -1,0 +1,68 @@
+{
+  "task": "uvm-systemc:reg-backdoor-access",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 213,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 11,
+      "manage_task": 1,
+      "read_file": 30,
+      "run_command": 30,
+      "write_file": 2
+    },
+    "tool_calls_total": 74,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 204184,
+      "output_tokens": 33732,
+      "thinking_tokens": 19427,
+      "cache_read_input_tokens": 4254581
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 405.5,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 8,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 1,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR <worktree>/uvm-systemc__reg-backdoor-access__shell__s0/src/uvmsc/reg/uvm_reg.cpp(2574) @ 0 s: reporter [RegModel] Register 'model.rfile0.ureg0' value read from DUT (0x12345678) does not match mirrored value (0xabcd)",
+        "sim_log": "<worktree>/uvm-systemc__reg-backdoor-access__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/02regs/20compare_mismatch/test.log"
+      },
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/70regs/30bkdr/20reg_access",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 5,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 6,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": "UVM_ERROR <worktree>/uvm-systemc__reg-backdoor-access__shell__s0/src/uvmsc/reg/uvm_reg.cpp(1763) @ 0 s: reporter [RegModel] Backdoor read of register model.id with multiple HDL copies: values are not the same: 0xc0 at path 'top.id_a', and 0xc1 at path 'top.id_b'. Returning first value.",
+        "sim_log": "<worktree>/uvm-systemc__reg-backdoor-access__shell__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/30bkdr/20reg_access/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 106 insertions(+), 48 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

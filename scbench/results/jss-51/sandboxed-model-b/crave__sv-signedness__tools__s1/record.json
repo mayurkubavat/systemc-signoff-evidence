@@ -1,0 +1,73 @@
+{
+  "task": "crave:sv-signedness",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 191,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "mcp__scbench__build": 4,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 22,
+      "run_command": 5,
+      "write_file": 13
+    },
+    "tool_calls_total": 47,
+    "num_turns": 50,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 254685,
+      "output_tokens": 33887,
+      "thinking_tokens": 4901,
+      "cache_read_input_tokens": 2263040
+    },
+    "duration_ms": 231746,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 234.9,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "default_signedness",
+          "sv_signedness_at_definition",
+          "sv_signedness_config",
+          "sv_signedness_evaluator_values",
+          "sv_signedness_rules",
+          "sv_signedness_solutions",
+          "sv_signedness_solver_evaluator_agree"
+        ],
+        "seconds": 0.6,
+        "summary": {
+          "passed_pct": 14,
+          "failed": 6,
+          "total": 7
+        },
+        "failed": [
+          "solver_independent_tests/Evaluations_t/sv_signedness_config",
+          "use_Z3/SvSignedness_t/sv_signedness_rules",
+          "use_Z3/SvSignedness_t/sv_signedness_solutions",
+          "use_Z3/SvSignedness_t/sv_signedness_at_definition",
+          "use_Z3/SvSignedness_t/sv_signedness_solver_evaluator_agree",
+          "use_Z3/SvSignedness_t/sv_signedness_evaluator_values"
+        ],
+        "log_tail": "   constraint_2\n   constraint_1\nCreate coverage solver for partition [ constraint_2 constraint_1 ]\nSolve constraints in partition [ constraint_2 constraint_1 ]\nFailed because partition has been analyzed to be unsolvable<worktree>/crave__sv-signedness__tools__s1/crave/tests/core/test_SvSignedness.cpp:156: \u001b[4;31;49mfatal error: in \"SvSignedness_t/sv_signedness_solver_evaluator_agree\": expression 0 disagrees for -128\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"Z3\"\n\u001b[0;39;49m\n\n    Start 222: use_Z3/SvSignedness_t/sv_signedness_evaluator_values\n7/7 Test #222: use_Z3/SvSignedness_t/sv_signedness_evaluator_values ..........***Failed    0.00 sec\nRunning 1 test case...\n<worktree>/crave__sv-signedness__tools__s1/crave/tests/core/test_SvSignedness.cpp:178: \u001b[4;31;49mfatal error: in \"SvSignedness_t/sv_signedness_evaluator_values\": critical check eval.result<unsigned>() == z has failed [4294967168 != 0x80]\u001b[0;39;49m\n\n\u001b[1;31;49m*** 1 failure is detected in the test module \"Z3\"\n\u001b[0;39;49m\n\n\n14% tests passed, 6 tests failed out of 7\n\nTotal Test time (real) =   0.56 sec\n\nThe following tests FAILED:\n\t 34 - solver_independent_tests/Evaluations_t/sv_signedness_config (Failed)\n\t218 - use_Z3/SvSignedness_t/sv_signedness_rules (Failed)\n\t219 - use_Z3/SvSignedness_t/sv_signedness_solutions (Failed)\n\t220 - use_Z3/SvSignedness_t/sv_signedness_at_definition (Failed)\n\t221 - use_Z3/SvSignedness_t/sv_signedness_solver_evaluator_agree (Failed)\n\t222 - use_Z3/SvSignedness_t/sv_signedness_evaluator_values (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 8 files changed, 106 insertions(+), 52 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

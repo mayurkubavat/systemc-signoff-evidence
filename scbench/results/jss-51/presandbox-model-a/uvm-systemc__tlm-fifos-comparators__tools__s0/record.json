@@ -1,0 +1,433 @@
+{
+  "task": "uvm-systemc:tlm-fifos-comparators",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 0,
+    "events": 127,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 5,
+      "mcp__scbench__build": 2,
+      "read_file": 8,
+      "run_command": 15,
+      "write_file": 2
+    },
+    "tool_calls_total": 32,
+    "num_turns": 36,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 108083,
+      "output_tokens": 8116,
+      "thinking_tokens": 2325,
+      "cache_read_input_tokens": 646686
+    },
+    "duration_ms": 78785,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 81.6,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/01tlm_fifo",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-20fifos-01tlm_fifo",
+          "seconds": 4.6,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 33,
+              "col": 5,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 33,
+              "col": 5,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 34,
+              "col": 5,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 34,
+              "col": 5,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 62,
+              "col": 24,
+              "message": "virtual function 'get_type_name' has a different return type ('const char *') than the function it overrides (which has return type 'const std::string' (aka 'const basic_string<char>'))"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 31,
+              "col": 7,
+              "message": "missing '}' at end of definition of 'uvm::uvm_tlm_fifo'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 48,
+              "col": 5,
+              "message": "no template named 'tlm_put_export' in namespace 'tlm'; did you mean 'uvm_put_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 49,
+              "col": 5,
+              "message": "no template named 'tlm_blocking_put_export' in namespace 'tlm'; did you mean 'uvm_blocking_put_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 50,
+              "col": 10,
+              "message": "no template named 'tlm_nonblocking_put_export' in namespace 'tlm'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 51,
+              "col": 5,
+              "message": "no template named 'tlm_get_peek_export' in namespace 'tlm'; did you mean 'uvm_get_peek_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_INFO' in namespace 'uvm::uvm'; did you mean simply 'UVM_INFO'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_INFO' in namespace 'uvm::uvm'; did you mean simply 'UVM_INFO'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_MEDIUM' in namespace 'uvm::uvm'; did you mean simply 'UVM_MEDIUM'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_NONE' in namespace 'uvm::uvm'; did you mean simply 'UVM_NONE'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_MEDIUM' in namespace 'uvm::uvm'; did you mean simply 'UVM_MEDIUM'?"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/02analysis_fifo",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-20fifos-02analysis_fifo",
+          "seconds": 1.0,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 33,
+              "col": 5,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 33,
+              "col": 5,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 34,
+              "col": 5,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 34,
+              "col": 5,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 62,
+              "col": 24,
+              "message": "virtual function 'get_type_name' has a different return type ('const char *') than the function it overrides (which has return type 'const std::string' (aka 'const basic_string<char>'))"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 31,
+              "col": 7,
+              "message": "missing '}' at end of definition of 'uvm::uvm_tlm_fifo'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 48,
+              "col": 5,
+              "message": "no template named 'tlm_put_export' in namespace 'tlm'; did you mean 'uvm_put_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 49,
+              "col": 5,
+              "message": "no template named 'tlm_blocking_put_export' in namespace 'tlm'; did you mean 'uvm_blocking_put_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 50,
+              "col": 10,
+              "message": "no template named 'tlm_nonblocking_put_export' in namespace 'tlm'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 51,
+              "col": 5,
+              "message": "no template named 'tlm_get_peek_export' in namespace 'tlm'; did you mean 'uvm_get_peek_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_INFO' in namespace 'uvm::uvm'; did you mean simply 'UVM_INFO'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_INFO' in namespace 'uvm::uvm'; did you mean simply 'UVM_INFO'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_MEDIUM' in namespace 'uvm::uvm'; did you mean simply 'UVM_MEDIUM'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_NONE' in namespace 'uvm::uvm'; did you mean simply 'UVM_NONE'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_MEDIUM' in namespace 'uvm::uvm'; did you mean simply 'UVM_MEDIUM'?"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      },
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/03in_order_comparator",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-20fifos-03in_order_comparator",
+          "seconds": 1.1,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 33,
+              "col": 5,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 33,
+              "col": 5,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 34,
+              "col": 5,
+              "message": "no template named 'uvm_analysis_imp'; did you mean 'uvm_analysis_port'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 34,
+              "col": 5,
+              "message": "too many template arguments for class template 'uvm_analysis_port'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/comps/uvm_in_order_comparator.h",
+              "line": 62,
+              "col": 24,
+              "message": "virtual function 'get_type_name' has a different return type ('const char *') than the function it overrides (which has return type 'const std::string' (aka 'const basic_string<char>'))"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 31,
+              "col": 7,
+              "message": "missing '}' at end of definition of 'uvm::uvm_tlm_fifo'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 48,
+              "col": 5,
+              "message": "no template named 'tlm_put_export' in namespace 'tlm'; did you mean 'uvm_put_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 49,
+              "col": 5,
+              "message": "no template named 'tlm_blocking_put_export' in namespace 'tlm'; did you mean 'uvm_blocking_put_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 50,
+              "col": 10,
+              "message": "no template named 'tlm_nonblocking_put_export' in namespace 'tlm'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/tlm1/uvm_tlm_fifo.h",
+              "line": 51,
+              "col": 5,
+              "message": "no template named 'tlm_get_peek_export' in namespace 'tlm'; did you mean 'uvm_get_peek_export'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no type named 'uvm_severity' in namespace 'uvm::uvm'; did you mean simply 'uvm_severity'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_INFO' in namespace 'uvm::uvm'; did you mean simply 'UVM_INFO'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_INFO' in namespace 'uvm::uvm'; did you mean simply 'UVM_INFO'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_MEDIUM' in namespace 'uvm::uvm'; did you mean simply 'UVM_MEDIUM'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_NONE' in namespace 'uvm::uvm'; did you mean simply 'UVM_NONE'?"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__tlm-fifos-comparators__tools__s0/src/uvmsc/policy/uvm_recorder.h",
+              "line": 55,
+              "col": 3,
+              "message": "no member named 'UVM_MEDIUM' in namespace 'uvm::uvm'; did you mean simply 'UVM_MEDIUM'?"
+            }
+          ],
+          "error_count": 19,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 4 files changed, 5 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "fail"
+}

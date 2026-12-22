@@ -1,0 +1,130 @@
+{
+  "task": "fc4sc:default-bins",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 178,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 24,
+      "read_file": 15,
+      "run_command": 11,
+      "write_file": 1
+    },
+    "tool_calls_total": 51,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 356174,
+      "output_tokens": 19497,
+      "thinking_tokens": 3060,
+      "cache_read_input_tokens": 3520512
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 179.8,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "default_bin.array",
+          "default_bin.constructor",
+          "default_bin.not_crossed",
+          "default_bin.single",
+          "default_bin.wide_types_written_to_ucis_xml",
+          "default_bin.written_to_ucis_xml"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "all",
+          "seconds": 17.2,
+          "errors": [
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/includes/fc4sc_bin.hpp",
+              "line": 635,
+              "col": 40,
+              "message": "base 'bin_array' is marked 'final'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/includes/fc4sc_bin.hpp",
+              "line": 682,
+              "col": 16,
+              "message": "'add_to_cvp' marked 'override' but does not override any member functions"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 51,
+              "col": 3,
+              "message": "no viable overloaded '='"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 122,
+              "col": 36,
+              "message": "no template named 'default_bin_data_model' in namespace 'fc4sc'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 123,
+              "col": 21,
+              "message": "no member named 'value_hits' in 'fc4sc::bin_base_data_model'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/includes/fc4sc_bin.hpp",
+              "line": 635,
+              "col": 40,
+              "message": "base 'bin_array' is marked 'final'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/includes/fc4sc_bin.hpp",
+              "line": 682,
+              "col": 16,
+              "message": "'add_to_cvp' marked 'override' but does not override any member functions"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/test/fc4sc/default_bin_test.cpp",
+              "line": 212,
+              "col": 34,
+              "message": "calling a private constructor of class 'fc4sc::coverpoint<unsigned long long>'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/includes/fc4sc_bin.hpp",
+              "line": 312,
+              "col": 19,
+              "message": "too few template arguments for class template 'forbid_type'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/includes/fc4sc_bin.hpp",
+              "line": 312,
+              "col": 19,
+              "message": "too few template arguments for class template 'forbid_type'"
+            },
+            {
+              "file": "<worktree>/fc4sc__default-bins__shell__s0/includes/fc4sc_coverpoint.hpp",
+              "line": 512,
+              "col": 40,
+              "message": "no matching constructor for initialization of 'fc4sc::coverpoint<unsigned long long>'"
+            }
+          ],
+          "error_count": 11,
+          "warning_count": 0,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 5 files changed, 144 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

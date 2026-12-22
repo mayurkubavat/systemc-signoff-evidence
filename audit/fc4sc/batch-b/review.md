@@ -1,0 +1,2 @@
+# Review: batch B FC4SC (2026-11-16)
+Reviewer: independent reviewer; second independent review pending. fix/cross-all-hit-bins, feature/default-bins, feature/cross-bin-select, fix/interval-map-end-hint (ASan overflow from upstream f4bdce9). R1: pyucis counted ignore/illegal crossBins -> not written; default-bin ranges truncated -> full width; binsof message. R2: cross registered before ctor throw (use-after-free) -> register after bins built. development + all 134/134, ASan/UBSan clean, XML valid, pyucis matches.

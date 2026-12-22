@@ -1,0 +1,187 @@
+{
+  "task": "crave:sv-signedness",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 180,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 9,
+      "manage_task": 4,
+      "read_file": 15,
+      "run_command": 23,
+      "schedule": 1,
+      "write_file": 1
+    },
+    "tool_calls_total": 53,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 321315,
+      "output_tokens": 12045,
+      "thinking_tokens": 2360,
+      "cache_read_input_tokens": 2516992
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 273.1,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "default_signedness",
+          "sv_signedness_at_definition",
+          "sv_signedness_config",
+          "sv_signedness_evaluator_values",
+          "sv_signedness_rules",
+          "sv_signedness_solutions",
+          "sv_signedness_solver_evaluator_agree"
+        ],
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "crave/tests/all",
+          "seconds": 130.9,
+          "errors": [
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../ConstrainedRandom.hpp",
+              "line": 174,
+              "col": 27,
+              "message": "unknown type name 'Generator'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../ConstrainedRandom.hpp",
+              "line": 177,
+              "col": 3,
+              "message": "unknown type name 'Generator'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/VariableDefaultSolver.hpp",
+              "line": 38,
+              "col": 32,
+              "message": "expected class name"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/VariableDefaultSolver.hpp",
+              "line": 51,
+              "col": 17,
+              "message": "use of undeclared identifier 'SolverPtr'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/VariableCoverageSolver.hpp",
+              "line": 37,
+              "col": 33,
+              "message": "expected class name"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/VariableGeneratorMT.hpp",
+              "line": 32,
+              "col": 36,
+              "message": "unknown class name 'VariableGenerator'; did you mean 'VariableGeneratorMT'?"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/VariableGeneratorMT.hpp",
+              "line": 32,
+              "col": 36,
+              "message": "base class has incomplete type"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/VariableGeneratorMT.hpp",
+              "line": 42,
+              "col": 14,
+              "message": "unknown type name 'VarSolverPtr'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/../backend/VectorGenerator.hpp",
+              "line": 47,
+              "col": 22,
+              "message": "unknown type name 'VectorConstraintPtr'; did you mean 'ConstraintPtr'?"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/../backend/VectorGenerator.hpp",
+              "line": 48,
+              "col": 20,
+              "message": "unknown type name 'VariableGenerator'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/../backend/VectorGenerator.hpp",
+              "line": 55,
+              "col": 15,
+              "message": "unknown type name 'VectorConstraintPtr'; did you mean 'ConstraintPtr'?"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/../backend/VectorGenerator.hpp",
+              "line": 68,
+              "col": 20,
+              "message": "unknown type name 'VariableGenerator'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/../backend/VectorGenerator.hpp",
+              "line": 69,
+              "col": 32,
+              "message": "unknown type name 'VectorConstraintPtr'; did you mean 'ConstraintPtr'?"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/../backend/VectorGenerator.hpp",
+              "line": 72,
+              "col": 22,
+              "message": "unknown type name 'VectorConstraintPtr'; did you mean 'ConstraintPtr'?"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/Generator.hpp",
+              "line": 151,
+              "col": 3,
+              "message": "unknown type name 'ConstraintManager'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/Generator.hpp",
+              "line": 152,
+              "col": 3,
+              "message": "unknown type name 'ConstraintPartitioner'; did you mean 'ConstraintPartition'?"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/Generator.hpp",
+              "line": 162,
+              "col": 3,
+              "message": "unknown type name 'VariableGenerator'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/Generator.hpp",
+              "line": 163,
+              "col": 3,
+              "message": "unknown type name 'VariableCoverageGenerator'; did you mean 'VariableCoverageSolver'?"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/Generator.hpp",
+              "line": 50,
+              "col": 20,
+              "message": "unknown type name 'VariableGenerator'"
+            },
+            {
+              "file": "<worktree>/crave__sv-signedness__shell__s0/crave/src/lib/../crave/backend/../ir/../backend/Generator.hpp",
+              "line": 51,
+              "col": 7,
+              "message": "no matching constructor for initialization of 'VariableCoverageSolver'"
+            }
+          ],
+          "error_count": 100,
+          "warning_count": 59,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": [
+      " 7 files changed, 33 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

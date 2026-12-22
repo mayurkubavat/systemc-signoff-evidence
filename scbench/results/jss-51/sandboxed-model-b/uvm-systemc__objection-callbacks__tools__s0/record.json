@@ -1,0 +1,104 @@
+{
+  "task": "uvm-systemc:objection-callbacks",
+  "arm": "tools",
+  "seed": 0,
+  "model": "model-b",
+  "agent": {
+    "exit": 1,
+    "events": 189,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "define_subagent": 1,
+      "manage_subagents": 2,
+      "mcp__scbench__build": 2,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 1,
+      "read_file": 9,
+      "run_command": 30,
+      "schedule": 1,
+      "send_message": 4,
+      "write_file": 1
+    },
+    "tool_calls_total": 52,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 229388,
+      "output_tokens": 8313,
+      "thinking_tokens": 1783,
+      "cache_read_input_tokens": 1996800
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 226.4,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/40phasing/30objection_callbacks",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 1,
+          "UVM_WARNING": 1,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__objection-callbacks__tools__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/40phasing/30objection_callbacks/test.log",
+        "golden_diff": [
+          "--- 30objection_callbacks/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -1,44 +1,21 @@",
+          " SystemC Simulation",
+          "+UVM_WARNING @ 0 s: reporter [CBUNREG] Callback all_cb cannot be registered with object (*) because callback type uvm::uvm_callback is not registered with object type uvm_object",
+          " UVM_INFO @ 0 s: reporter [RNTST] Running test test...",
+          "-0 s: all_cb raised at 'test.c' from 'test.c' count 1 (busy)",
+          "-0 s: all_cb raised at 'test' from 'test.c' count 1 (busy)",
+          "-0 s: all_cb raised at 'uvm_top' from 'test.c' count 1 (busy)",
+          "-0 s: all_cb raised at 'test' from 'test' count 1",
+          "-0 s: all_cb raised at 'uvm_top' from 'test' count 1",
+          "-10 ns: all_cb dropped at 'test.c' from 'test.c' count 1 (done)",
+          "-10 ns: all_cb all_dropped at 'test.c' from 'test.c' count 1 (done)",
+          "-10 ns: all_cb dropped at 'test' from 'test.c' count 1 (done)",
+          "-10 ns: all_cb dropped at 'uvm_top' from 'test.c' count 1 (done)",
+          "-20 ns: all_cb raised at 'test' from 'test' count 2 (own objection)",
+          " 20 ns: own_cb raised at 'test' from 'test' count 2 (own objection)",
+          "-20 ns: all_cb raised at 'uvm_top' from 'test' count 2 (own objection)",
+          " 20 ns: own_cb raised at 'uvm_top' from 'test' count 2 (own objection)",
+          "-25 ns: all_cb dropped at 'test' from 'test' count 2 (own objection)",
+          " 25 ns: own_cb dropped at 'test' from 'test' count 2 (own objection)",
+          "-25 ns: all_cb all_dropped at 'test' from 'test' count 2 (own objection)",
+          " 25 ns: own_cb all_dropped at 'test' from 'test' count 2 (own objection)",
+          "-25 ns: all_cb dropped at 'uvm_top' from 'test' count 2 (own objection)",
+          " 25 ns: own_cb dropped at 'uvm_top' from 'test' count 2 (own objection)",
+          "-25 ns: all_cb all_dropped at 'uvm_top' from 'test' count 2 (own objection)",
+          " 25 ns: own_cb all_dropped at 'uvm_top' from 'test' count 2 (own objection)",
+          "-30 ns: all_cb raised at 'test' from 'test' count 1",
+          "-30 ns: all_cb raised at 'uvm_top' from 'test' count 1",
+          "-30 ns: all_cb dropped at 'test' from 'test' count 1",
+          "-30 ns: all_cb all_dropped at 'test' from 'test' count 1",
+          "-30 ns: all_cb dropped at 'uvm_top' from 'test' count 1",
+          "-30 ns: all_cb all_dropped at 'uvm_top' from 'test' count 1",
+          " 35 ns: no callback after it was deleted",
+          "-35 ns: all_cb dropped at 'test' from 'test' count 1",
+          "-35 ns: all_cb all_dropped at 'test' from 'test' count 1",
+          "-35 ns: all_cb dropped at 'uvm_top' from 'test' count 1",
+          "-35 ns: all_cb all_dropped at 'uvm_top' from 'test' count 1",
+          " UVM_INFO <removed by verify-uvm.pl> @ 35 ns: reporter [UVM/REPORT/SERVER]",
+          " --- UVM Report Summary ---",
+          "... (diff truncated)"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 37 insertions(+), 1 deletion(-)"
+    ]
+  },
+  "status": "fail"
+}

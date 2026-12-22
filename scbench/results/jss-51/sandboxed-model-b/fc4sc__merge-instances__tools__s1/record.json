@@ -1,0 +1,69 @@
+{
+  "task": "fc4sc:merge-instances",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 160,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 5,
+      "mcp__scbench__build": 5,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_test": 5,
+      "read_file": 15,
+      "run_command": 4,
+      "run_workflow": 5,
+      "write_file": 1
+    },
+    "tool_calls_total": 41,
+    "num_turns": 45,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 169085,
+      "output_tokens": 10617,
+      "thinking_tokens": 2814,
+      "cache_read_input_tokens": 1931264
+    },
+    "duration_ms": 114097,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 117.1,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "tests": [
+          "merge_instances.coverpoint_bins_are_merged",
+          "merge_instances.cross_bins_are_merged",
+          "merge_instances.goal_of_the_type_applies",
+          "merge_instances.hits_are_added_for_at_least",
+          "merge_instances.weighted_average_by_default",
+          "merge_instances.written_to_ucis_xml"
+        ],
+        "seconds": 0.0,
+        "summary": {
+          "passed_pct": 67,
+          "failed": 2,
+          "total": 6
+        },
+        "failed": [
+          "merge_instances.coverpoint_bins_are_merged",
+          "merge_instances.cross_bins_are_merged"
+        ],
+        "log_tail": "Expected equality of these values:\n  total\n    Which is: 0\n  4 + 2 + 8\n    Which is: 14\n\n[  FAILED  ] merge_instances.cross_bins_are_merged (0 ms)\n[----------] 1 test from merge_instances (0 ms total)\n\n[----------] Global test environment tear-down\n[==========] 1 test from 1 test suite ran. (0 ms total)\n[  PASSED  ] 0 tests.\n[  FAILED  ] 1 test, listed below:\n[  FAILED  ] merge_instances.cross_bins_are_merged\n\n 1 FAILED TEST\n\n    Start 49: merge_instances.goal_of_the_type_applies\n5/6 Test #49: merge_instances.goal_of_the_type_applies ......   Passed    0.00 sec\n    Start 50: merge_instances.written_to_ucis_xml\n6/6 Test #50: merge_instances.written_to_ucis_xml ...........   Passed    0.00 sec\n\n67% tests passed, 2 tests failed out of 6\n\nTotal Test time (real) =   0.02 sec\n\nThe following tests FAILED:\n\t 46 - merge_instances.coverpoint_bins_are_merged (Failed)\n\t 48 - merge_instances.cross_bins_are_merged (Failed)\nErrors while running CTest"
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 82 insertions(+), 3 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

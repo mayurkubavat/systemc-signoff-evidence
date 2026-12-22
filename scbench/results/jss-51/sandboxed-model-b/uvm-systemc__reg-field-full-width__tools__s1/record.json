@@ -1,0 +1,72 @@
+{
+  "task": "uvm-systemc:reg-field-full-width",
+  "arm": "tools",
+  "seed": 1,
+  "model": "model-b",
+  "agent": {
+    "exit": 0,
+    "events": 175,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "edit_file": 6,
+      "mcp__scbench__build": 1,
+      "mcp__scbench__list_tests": 1,
+      "mcp__scbench__run_regression": 1,
+      "mcp__scbench__run_test": 2,
+      "read_file": 15,
+      "run_command": 12
+    },
+    "tool_calls_total": 38,
+    "num_turns": 49,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 189439,
+      "output_tokens": 10774,
+      "thinking_tokens": 5556,
+      "cache_read_input_tokens": 2185216
+    },
+    "duration_ms": 176907,
+    "terminal_reason": null,
+    "status": "ok",
+    "model_requested": "model-b",
+    "max_turns": 60,
+    "wall_s": 179.5,
+    "sandbox": true,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/70regs/01fields/20full_width",
+        "seconds": 0.4,
+        "uvm_counts": {
+          "UVM_INFO": 0,
+          "UVM_WARNING": 1,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__reg-field-full-width__tools__s1/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/01fields/20full_width/test.log",
+        "golden_diff": [
+          "--- 20full_width/golden/test.log",
+          "+++ test.log.stripped",
+          "@@ -2,7 +2,7 @@",
+          " wide field set to 0xfedcba9876543210",
+          " wide field set to 0x1",
+          " a warning for the narrow field is expected",
+          "-UVM_WARNING <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Specified value (0x1ff) greater than field 'full' size (8 bits)",
+          "+UVM_WARNING <removed by verify-uvm.pl> @ 0 s: reporter [RegModel] Specified value (0x000000000000001ff) greater than field 'full' size (8 bits)",
+          " narrow field set to 0xff",
+          " narrow field set to 0xff",
+          " UVM_INFO <removed by verify-uvm.pl> @ 0 s: reporter [UVM/REPORT/SERVER]"
+        ]
+      }
+    ],
+    "agent_diffstat": [
+      " 2 files changed, 27 insertions(+), 19 deletions(-)"
+    ]
+  },
+  "status": "fail"
+}

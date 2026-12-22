@@ -1,0 +1,49 @@
+{
+  "task": "uvm-systemc:reg-deterministic-order",
+  "arm": "oracle",
+  "seed": 0,
+  "model": "default",
+  "agent": {
+    "mode": "oracle",
+    "project": "uvm-systemc",
+    "apply_rc": 0,
+    "apply_err": "",
+    "in_sandbox_passed": true,
+    "in_sandbox": [
+      {
+        "passed": true,
+        "stage": null,
+        "total": null,
+        "failed": null
+      }
+    ],
+    "seconds": 23.0,
+    "status": "ok",
+    "rc": 0,
+    "wall_s": 23.1,
+    "sandbox": true,
+    "graded_status": "pass"
+  },
+  "grade": {
+    "passed": true,
+    "tests": [
+      {
+        "passed": true,
+        "test": "uvm-systemc/unit_tests/70regs/02regs/30creation_order",
+        "seconds": 0.3,
+        "uvm_counts": {
+          "UVM_INFO": 0,
+          "UVM_WARNING": 0,
+          "UVM_ERROR": 0,
+          "UVM_FATAL": 0
+        },
+        "first_uvm_problem": null,
+        "sim_log": "<worktree>/uvm-systemc__reg-deterministic-order__oracle__s0/build-grade/tests/Testing/uvm-systemc/unit_tests/70regs/02regs/30creation_order/test.log"
+      }
+    ],
+    "agent_diffstat": [
+      " 7 files changed, 53 insertions(+), 15 deletions(-)"
+    ]
+  },
+  "status": "pass"
+}

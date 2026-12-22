@@ -1,0 +1,91 @@
+{
+  "task": "uvm-systemc:algorithmic-comparator",
+  "arm": "shell",
+  "seed": 0,
+  "model": "model-a",
+  "agent": {
+    "exit": 1,
+    "events": 181,
+    "non_json_lines": 0,
+    "tool_calls": {
+      "manage_task": 1,
+      "read_file": 20,
+      "run_command": 21,
+      "search_web": 16
+    },
+    "tool_calls_total": 58,
+    "num_turns": 60,
+    "total_cost_usd": null,
+    "usage": {
+      "input_tokens": 259711,
+      "output_tokens": 11496,
+      "thinking_tokens": 8148,
+      "cache_read_input_tokens": 2788595
+    },
+    "terminal_reason": "max_turns",
+    "status": "ok",
+    "model_requested": "model-a",
+    "max_turns": 60,
+    "wall_s": 234.1,
+    "graded_status": "fail"
+  },
+  "grade": {
+    "passed": false,
+    "tests": [
+      {
+        "passed": false,
+        "test": "uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator",
+        "stage": "build",
+        "build": {
+          "ok": false,
+          "stage": "build",
+          "target": "unit_tests-11tlm-20fifos-04algorithmic_comparator",
+          "seconds": 9.8,
+          "errors": [
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__shell__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 81,
+              "col": 11,
+              "message": "no template named 'uvm_algorithmic_comparator'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__shell__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 96,
+              "col": 5,
+              "message": "excess elements in scalar initializer"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__shell__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 97,
+              "col": 5,
+              "message": "cannot initialize a member subobject of type 'comp_type' (aka 'int') with an lvalue of type 'const char[25]'"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__shell__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 102,
+              "col": 27,
+              "message": "member reference base type 'comp_type' (aka 'int') is not a structure or union"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__shell__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 103,
+              "col": 26,
+              "message": "member reference base type 'comp_type' (aka 'int') is not a structure or union"
+            },
+            {
+              "file": "<worktree>/uvm-systemc__algorithmic-comparator__shell__s0/tests/tests/uvm-systemc/unit_tests/11tlm/20fifos/04algorithmic_comparator/test.cpp",
+              "line": 131,
+              "col": 39,
+              "message": "member reference base type 'comp_type' (aka 'int') is not a structure or union"
+            }
+          ],
+          "error_count": 6,
+          "warning_count": 1,
+          "linker_errors": []
+        }
+      }
+    ],
+    "agent_diffstat": []
+  },
+  "status": "fail"
+}

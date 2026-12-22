@@ -1,0 +1,2 @@
+# Review: fix/cross-xml-no-bins 53f0aa5, fix/cross-order 97bf5e2+3ca14ca (2026-11-16)
+Reviewer: independent reviewer; second independent review pending. No CRITICAL/HIGH/MEDIUM. LOW: pyucis counts the ignore placeholder as a bin (0% either way); overlapping bins now feed the other bin into the cross (one combination only, before and after). INFO: API order change needs a release note. fir gold file conflicts with c8a8298 in development sync (resolve with reorder, rerere).

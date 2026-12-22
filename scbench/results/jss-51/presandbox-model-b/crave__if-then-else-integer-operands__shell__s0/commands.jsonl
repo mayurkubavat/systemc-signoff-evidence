@@ -1,0 +1,78 @@
+{"tool": "run_command", "args": "ls -la"}
+{"tool": "run_command", "args": "rg -n \"if_then\" src tests"}
+{"tool": "run_command", "args": "rg -n \"if_then\" src crave"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s0/CMakeLists.txt"}
+{"tool": "read_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s0/CMakePresets.json"}
+{"tool": "run_command", "args": "echo \"SYSTEMC_HOME=$SYSTEMC_HOME\"; which cmake ninja ctest; ls -la build 2>/dev/null || echo \"no build dir\""}
+{"tool": "run_command", "args": "rg -n \"operator_if_then\" crave/src"}
+{"tool": "run_command", "args": "cmake --preset Default"}
+{"tool": "run_command", "args": "cmake --build build/Default -j 8"}
+{"tool": "run_command", "args": "ls -la <worktree>/prefix/"}
+{"tool": "run_command", "args": "ls -la <worktree>/prefix/crave/lib <worktree>/prefix/crave/include 2>/dev/null; ls -la /opt/homebrew/opt | grep -E \"z3|cudd\""}
+{"tool": "run_command", "args": "rg -n \"z3_ext|cudd_ext|Z3|CUDD\" crave/metaSMT/CMakeLists.txt"}
+{"tool": "read_file", "args": "40 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/metaSMT/cmake/buildZ3.cmake 1"}
+{"tool": "read_file", "args": "40 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/metaSMT/cmake/buildCUDD.cmake 1"}
+{"tool": "run_command", "args": "rg -n \"metasmt_resolve_local_source|Z3_ROOT|CUDD_ROOT|CRAVE_DEPS\" crave cmake"}
+{"tool": "read_file", "args": "100 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/metaSMT/cmake/MetaSMT_deps.cmake 1"}
+{"tool": "read_file", "args": "140 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/metaSMT/CMakeLists.txt 100"}
+{"tool": "run_command", "args": "ls -la <worktree>/; env | grep -iE \"crave|metasmt|systemc|z3|cudd|boost\""}
+{"tool": "run_command", "args": "ls -la <worktree>/crave/"}
+{"tool": "run_command", "args": "ls -la <worktree>/crave/build/crave/metaSMT/"}
+{"tool": "read_file", "args": "91 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/metaSMT/cmake/buildZ3.cmake 41"}
+{"tool": "read_file", "args": "73 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/metaSMT/cmake/buildCUDD.cmake 41"}
+{"tool": "run_command", "args": "ls -la build/Default/crave/metaSMT/z3_ext-prefix/src/z3_ext-stamp/ build/Default/crave/metaSMT/cudd_ext-prefix/src/cudd_ext-stamp/ <worktree>/crave/build/crave/metaSMT/z3_ext-prefix/src/z3_ext-stamp/"}
+{"tool": "run_command", "args": "cp <worktree>/prefix/crave/include/z3*.h <worktree>/prefix/crave/include/cudd* <worktree>/prefix/crave/include/dddmp.h build/Default/install/include/ && cp <worktree>/prefix/crave/lib/libz3* <worktree>/prefix/crave/lib/libcudd* build/Default/install/lib/ && mkdir -p build/Default/crave/metaSMT/z3_ext-prefix/src/z3_ext-stamp build/Default/cr\u2026"}
+{"tool": "run_command", "args": "cmake --build build/Default -j 8"}
+{"tool": "run_command", "args": "ninja -C build/Default -d explain z3_ext"}
+{"tool": "run_command", "args": "rg -n \"z3_ext-download|cudd_ext-download\" build/Default/build.ninja"}
+{"tool": "run_command", "args": "python3 -c '\np = \"build/Default/build.ninja\"\nlines = open(p).readlines()\nout = []\nin_ext = False\nfor l in lines:\n    if l.startswith(\"build crave/metaSMT/\") and (\"z3_ext\" in l or \"cudd_ext\" in l) and \"CUSTOM_COMMAND\" in l:\n        in_ext = True\n        out.append(l)\n    elif in_ext and l.startswith(\"  COMMAND = \"):\n        out.append(\"  COMMAND = :\\n\")\n        in_ext = False\n    else:\n        if l.strip() == \"\":\n            in_ext = False\n        out.append(l)\nopen(p, \"w\").writelines(out)\n' && cmake --build\u2026"}
+{"tool": "read_file", "args": "250 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/crave/ir/Context.hpp 120"}
+{"tool": "run_command", "args": "rg -n \"runtime_error|bitslice\" crave/src"}
+{"tool": "run_command", "args": "rg -n \"IfThenElse|visitIfThenElse\" crave/src crave/tests"}
+{"tool": "read_file", "args": "100 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/FixWidthVisitor.cpp 1"}
+{"tool": "read_file", "args": "260 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/FixWidthVisitor.cpp 180"}
+{"tool": "read_file", "args": "180 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/FixWidthVisitor.cpp 101"}
+{"tool": "run_command", "args": "rg -n \"isSigned|isBoolean|visitIfThenElse\" crave/src/lib/metaSMTNodeVisitorImpl.hpp"}
+{"tool": "read_file", "args": "575 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp 515"}
+{"tool": "run_command", "args": "rg -n \"isSigned|sign\" crave/src/lib crave/src/crave/ir"}
+{"tool": "read_file", "args": "360 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/EvalVisitor.cpp 320"}
+{"tool": "read_file", "args": "370 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp 290"}
+{"tool": "manage_task", "args": "status <id>/task-49"}
+{"tool": "run_command", "args": "rg -n \"FixWidthVisitor|fixWidth\" crave/src"}
+{"tool": "run_command", "args": "rg -n \"fixWidth\" crave/src"}
+{"tool": "manage_task", "args": "status <id>/task-49"}
+{"tool": "run_command", "args": "rg -n \"make_expression\" crave/src"}
+{"tool": "manage_task", "args": "status <id>/task-49"}
+{"tool": "run_command", "args": "ctest --test-dir build/Default --output-on-failure -R \"core|experimental\" -j 4"}
+{"tool": "run_command", "args": "ctest --test-dir build/Default -N | head -n 30"}
+{"tool": "run_command", "args": "ctest --test-dir build/Default/crave -N | head -n 30; ls build/Default/crave/tests/"}
+{"tool": "run_command", "args": "ctest --test-dir build/Default/crave/tests --output-on-failure -j 8"}
+{"tool": "read_file", "args": "100 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/tests/CMakeLists.txt 1"}
+{"tool": "read_file", "args": "60 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/tests/experimental/experimental_tests.cpp 1"}
+{"tool": "read_file", "args": "100 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/tests/core/test_Operators.cpp 1"}
+{"tool": "read_file", "args": "646 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/tests/core/test_Operators.cpp 580"}
+{"tool": "read_file", "args": "120 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/tests/CMakeLists.txt 100"}
+{"tool": "run_command", "args": "rg -n \"set_solver_backend|CUDD\" crave/tests crave/src/lib/ConstrainedRandomInit.cpp"}
+{"tool": "run_command", "args": "rg -n \"Ite\\(\" crave/metaSMT/src"}
+{"tool": "run_command", "args": "rg -n \"bitsize_traits<bool>|is_signed<bool>\" crave/src"}
+{"tool": "read_file", "args": "200 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp 130"}
+{"tool": "read_file", "args": "290 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp 200"}
+{"tool": "read_file", "args": "65 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/crave/ir/UserExpression.hpp 1"}
+{"tool": "read_file", "args": "235 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/EvalVisitor.cpp 180"}
+{"tool": "run_command", "args": "rg -n \"class crv_constraint|struct crv_constraint\" crave/src/crave/experimental"}
+{"tool": "read_file", "args": "100 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/crave/experimental/Constraint.hpp 59"}
+{"tool": "read_file", "args": "115 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/crave/ir/visitor/FixWidthVisitor.hpp 35"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/FixWidthVisitor.cpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/metaSMTNodeVisitorImpl.hpp"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s0/crave/src/lib/EvalVisitor.cpp"}
+{"tool": "read_file", "args": "520 <worktree>/crave__if-then-else-integer-operands__shell__s0/crave/tests/experimental/test_ExperimentalOperators.cpp 469"}
+{"tool": "run_command", "args": "rg -n \"set_solver_backend|get_solver_backend\" crave/src/crave/"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s0/crave/tests/core/test_Operators.cpp"}
+{"tool": "run_command", "args": "cmake --build build/Default --target use_Z3 -j 8 && ./build/Default/crave/tests/use_Z3 -t \"Operators_t/if_then*\""}
+{"tool": "run_command", "args": "rg -n \"backend_\" crave/src/lib/CraveSettings.cpp"}
+{"tool": "run_command", "args": "rg -n \"Cudd\" crave/src/lib/"}
+{"tool": "edit_file", "args": "<worktree>/crave__if-then-else-integer-operands__shell__s0/crave/tests/experimental/test_ExperimentalOperators.cpp"}
+{"tool": "run_command", "args": "cmake --build build/Default --target experimental_tests -j 8 && ./build/Default/crave/tests/experimental_tests -t \"Operators_t/if_then*\""}
+{"tool": "run_command", "args": "./build/Default/crave/tests/experimental_tests -t \"*/*if_then*\""}
